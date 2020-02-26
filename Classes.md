@@ -35,3 +35,18 @@ RPGツクールMVでは次のクラスが定義されています。
 |JsonEx|○||8907行目||
 |Decrypter|○||9149行目||
 |ResourceHandler|○||9269行目||
+
+## rpg_managers.js
+
+|クラス名|Static|継承元|定義箇所|説明|
+|-|-|-|-|-|
+|DataManager|○||5行目||
+|ConfigManager|○||459行目||
+|StorageManager|○||562行目||
+|ImageManager|○||784行目||
+|AudioManager|○||1095行目||
+|SoundManager|○||1516行目||
+|TextManager|○||1640行目||
+|SceneManager|○||1767行目||
+|BattleManager|○||2130行目||
+|PluginManager|○||2787行目||
