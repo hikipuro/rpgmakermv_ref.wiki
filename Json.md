@@ -15,3 +15,4 @@
 - [System.json](Json-System.json)
 - [MapInfos.json](Json-MapInfos.json)
 - [Event.json](Json-Event.json)
+- [$plugins](Json-Plugins)
