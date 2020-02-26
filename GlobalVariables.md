@@ -9,9 +9,9 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 
 |変数名            |型|説明|
 |-----------------|-|-|
-|$dataActors      |[Actors.json](Json-Actors.json)|DataManager.loadDatabase()で初期化|
-|$dataClasses     |                 |DataManager.loadDatabase()で初期化 (Classes.json)|
-|$dataSkills      |                 |DataManager.loadDatabase()で初期化 (Skills.json)|
+|$dataActors      |[Actors.json](Json-Actors.json)||
+|$dataClasses     |[Classes.json](Json-Classes.json)||
+|$dataSkills      |[Skills.json](Json-Skills.json)||
 |$dataItems       |                 |DataManager.loadDatabase()で初期化 (Items.json)|
 |$dataWeapons     |                 |DataManager.loadDatabase()で初期化 (Weapons.json)|
 |$dataArmors      |                 |DataManager.loadDatabase()で初期化 (Armors.json)|
@@ -38,3 +38,10 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$gameMap         |Game_Map         |DataManager.createGameObjects()で初期化|
 |$gamePlayer      |Game_Player      |DataManager.createGameObjects()で初期化|
 |$testEvent       |                 |DataManager.loadDatabase()で初期化 (Event.json もしくは Test_Event.json)|
+
+## DataManager.loadDatabase()で初期化される項目
+
+- $dataActors
+- $dataClasses
+- $dataSkills
+
