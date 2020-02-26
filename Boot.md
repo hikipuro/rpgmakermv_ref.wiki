@@ -71,7 +71,11 @@ main.js 内で次の処理を行います。
     - $plugins 変数の設定を読み込み、必要なプラグインファイル (.js) をロードする
     - 読み込まれたプラグインの設定内容を $plugins 変数の内容に変更する
 
+$plugins グローバル変数は plugins.js で定義されています。
+
+RPGツクールのプラグイン設定画面で設定された内容がそのまま書かれています。
+
 ### ブートシーンを読み込む
 
 main.js 内で次の処理を行います。
-- HTML のロードが完了後、 SceneManager.run(Scene_Boot) を呼び出す
+- HTML の準備が完了後、 SceneManager.run(Scene_Boot) を呼び出す
