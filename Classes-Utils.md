@@ -32,6 +32,7 @@
 |generateRuntimeId||
 |isSupportPassiveEvent||
 
+***
 
 ### isOptionValid
 
@@ -48,6 +49,8 @@
 - 含まれている場合: true
 - 含まれていない場合: false
 
+***
+
 ### isNwjs
 
 定義: isNwjs()
@@ -58,6 +61,8 @@
 
 - NW.js 上で実行されている場合: true
 - それ以外: false
+
+***
 
 ### isMobileDevice
 
@@ -80,6 +85,8 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 - モバイルデバイス上で実行されている場合: true
 - それ以外: false
 
+***
+
 ### isMobileSafari
 
 定義: isMobileSafari()
@@ -90,6 +97,8 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 
 - モバイルSafari上で実行されている場合: true
 - それ以外: false
+
+***
 
 ### isAndroidChrome
 
