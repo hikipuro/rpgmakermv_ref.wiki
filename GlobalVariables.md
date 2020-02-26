@@ -12,17 +12,17 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$dataActors      |[Actors.json](Json-Actors.json)||
 |$dataClasses     |[Classes.json](Json-Classes.json)||
 |$dataSkills      |[Skills.json](Json-Skills.json)||
-|$dataItems       |                 |DataManager.loadDatabase()で初期化 (Items.json)|
-|$dataWeapons     |                 |DataManager.loadDatabase()で初期化 (Weapons.json)|
-|$dataArmors      |                 |DataManager.loadDatabase()で初期化 (Armors.json)|
-|$dataEnemies     |                 |DataManager.loadDatabase()で初期化 (Enemies.json)|
-|$dataTroops      |                 |DataManager.loadDatabase()で初期化 (Troops.json)|
-|$dataStates      |                 |DataManager.loadDatabase()で初期化 (States.json)|
-|$dataAnimations  |                 |DataManager.loadDatabase()で初期化 (Animations.json)|
-|$dataTilesets    |                 |DataManager.loadDatabase()で初期化 (Tilesets.json)|
-|$dataCommonEvents|                 |DataManager.loadDatabase()で初期化 (CommonEvents.json)|
-|$dataSystem      |                 |DataManager.loadDatabase()で初期化 (System.json)|
-|$dataMapInfos    |                 |DataManager.loadDatabase()で初期化 (MapInfos.json)|
+|$dataItems       |[Items.json](Json-Items.json)||
+|$dataWeapons     |[Weapons.json](Json-Weapons.json)||
+|$dataArmors      |[Armors.json](Json-Armors.json)||
+|$dataEnemies     |[Enemies.json](Json-Enemies.json)||
+|$dataTroops      |[Troops.json](Json-Troops.json)||
+|$dataStates      |[States.json](Json-States.json)||
+|$dataAnimations  |[Animations.json](Json-Animations.json)||
+|$dataTilesets    |[Tilesets.json](Json-Tilesets.json)||
+|$dataCommonEvents|[CommonEvents.json](Json-CommonEvents.json)||
+|$dataSystem      |[System.json](Json-System.json)||
+|$dataMapInfos    |[MapInfos.json](Json-MapInfos.json)||
 |$dataMap         |                 |DataManager.makeEmptyMap()で初期化|
 |$gameTemp        |Game_Temp        |DataManager.createGameObjects()で初期化|
 |$gameSystem      |Game_System      |DataManager.createGameObjects()で初期化|
@@ -37,11 +37,22 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$gameTroop       |Game_Troop       |DataManager.createGameObjects()で初期化|
 |$gameMap         |Game_Map         |DataManager.createGameObjects()で初期化|
 |$gamePlayer      |Game_Player      |DataManager.createGameObjects()で初期化|
-|$testEvent       |                 |DataManager.loadDatabase()で初期化 (Event.json もしくは Test_Event.json)|
+|$testEvent       |[Event.json](Json-Event.json)|Event.json もしくは Test_Event.json|
 
 ## DataManager.loadDatabase()で初期化される項目
 
 - $dataActors
 - $dataClasses
 - $dataSkills
-
+- $dataItems
+- $dataWeapons
+- $dataArmors
+- $dataEnemies
+- $dataTroops
+- $dataStates
+- $dataAnimations
+- $dataTilesets
+- $dataCommonEvents
+- $dataSystem
+- $dataMapInfos
+- $testEvent
