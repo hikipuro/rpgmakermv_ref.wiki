@@ -9,7 +9,7 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 
 |変数名            |型|説明|
 |-----------------|-|-|
-|$dataActors      |                 |DataManager.loadDatabase()で初期化 (Actors.json)|
+|$dataActors      |[Actors.json](Json-Actors.json)|DataManager.loadDatabase()で初期化|
 |$dataClasses     |                 |DataManager.loadDatabase()で初期化 (Classes.json)|
 |$dataSkills      |                 |DataManager.loadDatabase()で初期化 (Skills.json)|
 |$dataItems       |                 |DataManager.loadDatabase()で初期化 (Items.json)|
