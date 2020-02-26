@@ -21,6 +21,7 @@
 |名前|説明|
 |-|-|
 |[isOptionValid](#isOptionValid)||
+|[isNwjs](#isNwjs)||
 
 ### isOptionValid
 
@@ -36,3 +37,14 @@
 
 - 含まれている場合: true
 - 含まれていない場合: false
+
+### isNwjs
+
+定義: isNwjs()
+
+実行プラットフォームが NW.js か確認する
+
+#### 戻り値
+
+- NW.js 上で実行されている場合: true
+- それ以外: false
