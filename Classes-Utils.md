@@ -20,8 +20,9 @@
 
 |名前|説明|
 |-|-|
-|[isOptionValid](#isOptionValid)||
-|[isNwjs](#isNwjs)||
+|[isOptionValid](#isOptionValid)|引数で指定されたオプション名が URL 末尾の location.search に含まれているか確認する|
+|[isNwjs](#isNwjs)|実行プラットフォームが NW.js か確認する|
+|[isMobileDevice](#isMobileDevice)|実行プラットフォームがモバイルデバイスか確認する|
 
 ### isOptionValid
 
@@ -47,4 +48,25 @@
 #### 戻り値
 
 - NW.js 上で実行されている場合: true
+- それ以外: false
+
+### isMobileDevice
+
+定義: isMobileDevice()
+
+実行プラットフォームがモバイルデバイスか確認する
+
+navigator.userAgent に次の文字列のいずれかが含まれる場合はモバイルデバイスとする
+- Android
+- webOS
+- iPhone
+- iPad
+- iPod
+- BlackBerry
+- IEMobile
+- Opera Mini
+
+#### 戻り値
+
+- モバイルデバイス上で実行されている場合: true
 - それ以外: false
