@@ -13,7 +13,7 @@ RPGツクールMVでは次のクラスが定義されています。
 |[CacheMap](Classes-CacheMap)|||394行目||
 |[ImageCache](Classes-ImageCache)|||464行目||
 |[RequestQueue](Classes-RequestQueue)|||569行目||
-|[Point](Classes-Point)||PIXI.Point|612行目||
+|[Point](Classes-Point)||[PIXI.Point](Classes-PIXI.Point)|612行目||
 |[Rectangle](Classes-Rectangle)||PIXI.Rectangle|646行目||
 |[Bitmap](Classes-Bitmap)|||704行目||
 |[Graphics](Classes-Graphics)|○||1710行目||
