@@ -26,4 +26,5 @@ Actors.json の構造
 ]
 ```
 
+- data/Actors.json に配置されている
 - インデックス 0 の項目は null (1 から始まる)
