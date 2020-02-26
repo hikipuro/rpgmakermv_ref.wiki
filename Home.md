@@ -16,3 +16,8 @@ RPGツクールMVのAPIを紹介します (非公式)。
 書き間違い等を見つけたかたは、 [Issues](//github.com/hikipuro/rpgmakermv_ref/issues) のページで教えていただけると助かります。
 
 軽微なミスでも気軽に報告してください。
+
+## リンク
+
+- [RPGツクールMV JavaScript 非公式リファレンス](https://katai5plate.github.io/RPGMV-CoreScript-Reference/)
+    - 当サイトよりも詳しく解説されています。
