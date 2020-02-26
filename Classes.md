@@ -117,7 +117,24 @@ RPGツクールMVでは次のクラスが定義されています。
 
 |クラス名|Static|継承元|定義箇所|説明|
 |-|-|-|-|-|
-||||行目||
+|Sprite_Base||Sprite|5行目||
+|Sprite_Button||Sprite|70行目||
+|Sprite_Character||Sprite_Base|179行目||
+|Sprite_Battler||Sprite_Base|447行目||
+|Sprite_Actor||Sprite_Battler|637行目||
+|Sprite_Enemy||Sprite_Battler|911行目||
+|Sprite_Animation||Sprite|1169行目||
+|Sprite_Damage||Sprite|1478行目||
+|Sprite_StateIcon||Sprite|1598行目||
+|Sprite_StateOverlay||Sprite_Base|1676行目||
+|Sprite_Weapon||Sprite_Base|1746行目||
+|Sprite_Balloon||Sprite_Base|1827行目||
+|Sprite_Picture||Sprite|1898行目||
+|Sprite_Timer||Sprite|1993行目||
+|Sprite_Destination||Sprite|2054行目||
+|Spriteset_Base||Sprite|2111行目||
+|Spriteset_Map||Spriteset_Base|2248行目||
+|Spriteset_Battle||Spriteset_Base|2419行目||
 
 ## rpg_windows.js
 
