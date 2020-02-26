@@ -4,17 +4,17 @@
 |-------------------------------------------|-|
 |[Actors.json](Json-Actors.json)            |データベースのアクター|
 |[Classes.json](Json-Classes.json)          |データベースの職業   |
-|[Skills.json](Json-Skills.json)            ||
-|[Items.json](Json-Items.json)              ||
-|[Weapons.json](Json-Weapons.json)          ||
-|[Armors.json](Json-Armors.json)            ||
-|[Enemies.json](Json-Enemies.json)          ||
-|[Troops.json](Json-Troops.json)            ||
-|[States.json](Json-States.json)            ||
-|[Animations.json](Json-Animations.json)    ||
-|[Tilesets.json](Json-Tilesets.json)        ||
-|[CommonEvents.json](Json-CommonEvents.json)||
-|[System.json](Json-System.json)            ||
+|[Skills.json](Json-Skills.json)            |データベースのスキル|
+|[Items.json](Json-Items.json)              |データベースのアイテム|
+|[Weapons.json](Json-Weapons.json)          |データベースの武器|
+|[Armors.json](Json-Armors.json)            |データベースの防具|
+|[Enemies.json](Json-Enemies.json)          |データベースの敵キャラ|
+|[Troops.json](Json-Troops.json)            |データベースの敵グループ|
+|[States.json](Json-States.json)            |データベースのステート|
+|[Animations.json](Json-Animations.json)    |データベースのアニメーション|
+|[Tilesets.json](Json-Tilesets.json)        |データベースのタイルセット|
+|[CommonEvents.json](Json-CommonEvents.json)|データベースのコモンイベント|
+|[System.json](Json-System.json)            |データベースのシステム|
 |[MapInfos.json](Json-MapInfos.json)        ||
 |[Event.json](Json-Event.json)              ||
 |[$plugins](Json-Plugins)                   ||
