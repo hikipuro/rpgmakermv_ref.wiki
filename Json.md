@@ -17,4 +17,4 @@
 |[System.json](Json-System.json)            |データベースのシステム・タイプ・用語|
 |[MapInfos.json](Json-MapInfos.json)        ||
 |[Event.json](Json-Event.json)              ||
-|[$plugins](Json-Plugins)                   ||
+|[$plugins](Json-Plugins)                   |プラグイン管理で設定したデータ|
