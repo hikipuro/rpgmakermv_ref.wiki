@@ -86,3 +86,41 @@ RPGツクールMVでは次のクラスが定義されています。
 |Game_Vehicle||Game_Character|8189行目||
 |Game_Event||Game_Character|8423行目||
 |Game_Interpreter|||8762行目||
+
+## rpg_scenes.js
+
+|クラス名|Static|継承元|定義箇所|説明|
+|-|-|-|-|-|
+|Scene_Base||Stage|7行目||
+|Scene_Boot||Scene_Base|331行目||
+|Scene_Title||Scene_Base|419行目||
+|Scene_Map||Scene_Base|532行目||
+|Scene_MenuBase||Scene_Base|893行目||
+|Scene_Menu||Scene_MenuBase|954行目||
+|Scene_ItemBase||Scene_MenuBase|1083行目||
+|Scene_Item||Scene_ItemBase|1214行目||
+|Scene_Skill||Scene_ItemBase|1295行目||
+|Scene_Equip||Scene_MenuBase|1400行目||
+|Scene_Status||Scene_MenuBase|1531行目||
+|Scene_Options||Scene_MenuBase|1572行目||
+|Scene_File||Scene_MenuBase|1604行目||
+|Scene_Save||Scene_File|1676行目||
+|Scene_Load||Scene_File|1725行目||
+|Scene_GameEnd||Scene_MenuBase|1790行目||
+|Scene_Shop||Scene_MenuBase|1833行目||
+|Scene_Name||Scene_MenuBase|2095行目||
+|Scene_Debug||Scene_MenuBase|2144行目||
+|Scene_Battle||Scene_Base|2222行目||
+|Scene_Gameover||Scene_Base|2627行目||
+
+## rpg_sprites.js
+
+|クラス名|Static|継承元|定義箇所|説明|
+|-|-|-|-|-|
+||||行目||
+
+## rpg_windows.js
+
+|クラス名|Static|継承元|定義箇所|説明|
+|-|-|-|-|-|
+||||行目||
