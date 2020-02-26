@@ -1,0 +1,1 @@
+Classes.json の構造
