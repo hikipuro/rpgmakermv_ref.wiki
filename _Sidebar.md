@@ -1,4 +1,5 @@
 - [ホーム](Home)
 - [クラス一覧](Classes)
+- [グローバル変数一覧](GlobalVariables)
 - [拡張メソッド一覧](ExtensionMethods)
 - [ライブラリ一覧](Libraries)
