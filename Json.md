@@ -14,7 +14,7 @@
 |[Animations.json](Json-Animations.json)    |データベースのアニメーション|
 |[Tilesets.json](Json-Tilesets.json)        |データベースのタイルセット|
 |[CommonEvents.json](Json-CommonEvents.json)|データベースのコモンイベント|
-|[System.json](Json-System.json)            |データベースのシステム|
+|[System.json](Json-System.json)            |データベースのシステム・タイプ・用語|
 |[MapInfos.json](Json-MapInfos.json)        ||
 |[Event.json](Json-Event.json)              ||
 |[$plugins](Json-Plugins)                   ||
