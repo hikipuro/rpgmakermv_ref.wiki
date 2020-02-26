@@ -3,3 +3,4 @@
 - [グローバル変数一覧](GlobalVariables)
 - [拡張メソッド一覧](ExtensionMethods)
 - [ライブラリ一覧](Libraries)
+- [起動時の処理](Boot)
