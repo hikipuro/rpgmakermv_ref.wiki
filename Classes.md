@@ -8,7 +8,7 @@ RPGツクールMVでは次のクラスが定義されています。
 
 |クラス名|Static|継承元|定義箇所|説明|
 |-|-|-|-|-|
-|Utils|○||155行目||
+|[Utils](Classes-Utils)|○||155行目||
 |CacheEntry|||313行目||
 |CacheMap|||394行目||
 |ImageCache|||464行目||
