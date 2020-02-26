@@ -40,16 +40,16 @@ RPGツクールMVでは次のクラスが定義されています。
 
 |クラス名|Static|継承元|定義箇所|説明|
 |-|-|-|-|-|
-|DataManager|○||5行目||
-|ConfigManager|○||459行目||
-|StorageManager|○||562行目||
-|ImageManager|○||784行目||
-|AudioManager|○||1095行目||
-|SoundManager|○||1516行目||
-|TextManager|○||1640行目||
-|SceneManager|○||1767行目||
-|BattleManager|○||2130行目||
-|PluginManager|○||2787行目||
+|[DataManager](Classes-DataManager)|○||5行目||
+|[ConfigManager](Classes-DataManager)|○||459行目||
+|[StorageManager](Classes-DataManager)|○||562行目||
+|[ImageManager](Classes-DataManager)|○||784行目||
+|[AudioManager](Classes-DataManager)|○||1095行目||
+|[SoundManager](Classes-DataManager)|○||1516行目||
+|[TextManager](Classes-DataManager)|○||1640行目||
+|[SceneManager](Classes-DataManager)|○||1767行目||
+|[BattleManager](Classes-DataManager)|○||2130行目||
+|[PluginManager](Classes-DataManager)|○||2787行目||
 
 ## rpg_objects.js
 
