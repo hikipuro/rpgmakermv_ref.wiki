@@ -9,50 +9,36 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 
 |変数名            |型|説明|
 |-----------------|-|-|
-|$dataActors      |[Actors.json](Json-Actors.json)||
-|$dataClasses     |[Classes.json](Json-Classes.json)||
-|$dataSkills      |[Skills.json](Json-Skills.json)||
-|$dataItems       |[Items.json](Json-Items.json)||
-|$dataWeapons     |[Weapons.json](Json-Weapons.json)||
-|$dataArmors      |[Armors.json](Json-Armors.json)||
-|$dataEnemies     |[Enemies.json](Json-Enemies.json)||
-|$dataTroops      |[Troops.json](Json-Troops.json)||
-|$dataStates      |[States.json](Json-States.json)||
-|$dataAnimations  |[Animations.json](Json-Animations.json)||
-|$dataTilesets    |[Tilesets.json](Json-Tilesets.json)||
-|$dataCommonEvents|[CommonEvents.json](Json-CommonEvents.json)||
-|$dataSystem      |[System.json](Json-System.json)||
-|$dataMapInfos    |[MapInfos.json](Json-MapInfos.json)||
-|$dataMap         |                 |DataManager.makeEmptyMap()で初期化|
-|$gameTemp        |Game_Temp        |DataManager.createGameObjects()で初期化|
-|$gameSystem      |Game_System      |DataManager.createGameObjects()で初期化|
-|$gameScreen      |Game_Screen      |DataManager.createGameObjects()で初期化|
-|$gameTimer       |Game_Timer       |DataManager.createGameObjects()で初期化|
-|$gameMessage     |Game_Message     |DataManager.createGameObjects()で初期化|
-|$gameSwitches    |Game_Switches    |DataManager.createGameObjects()で初期化|
-|$gameVariables   |Game_Variables   |DataManager.createGameObjects()で初期化|
-|$gameSelfSwitches|Game_SelfSwitches|DataManager.createGameObjects()で初期化|
-|$gameActors      |Game_Actors      |DataManager.createGameObjects()で初期化|
-|$gameParty       |Game_Party       |DataManager.createGameObjects()で初期化|
-|$gameTroop       |Game_Troop       |DataManager.createGameObjects()で初期化|
-|$gameMap         |Game_Map         |DataManager.createGameObjects()で初期化|
-|$gamePlayer      |Game_Player      |DataManager.createGameObjects()で初期化|
-|$testEvent       |[Event.json](Json-Event.json)|Event.json もしくは Test_Event.json|
+|$dataActors      |[Actors.json](Json-Actors.json)|※1|
+|$dataClasses     |[Classes.json](Json-Classes.json)|※1|
+|$dataSkills      |[Skills.json](Json-Skills.json)|※1|
+|$dataItems       |[Items.json](Json-Items.json)|※1|
+|$dataWeapons     |[Weapons.json](Json-Weapons.json)|※1|
+|$dataArmors      |[Armors.json](Json-Armors.json)|※1|
+|$dataEnemies     |[Enemies.json](Json-Enemies.json)|※1|
+|$dataTroops      |[Troops.json](Json-Troops.json)|※1|
+|$dataStates      |[States.json](Json-States.json)|※1|
+|$dataAnimations  |[Animations.json](Json-Animations.json)|※1|
+|$dataTilesets    |[Tilesets.json](Json-Tilesets.json)|※1|
+|$dataCommonEvents|[CommonEvents.json](Json-CommonEvents.json)|※1|
+|$dataSystem      |[System.json](Json-System.json)|※1|
+|$dataMapInfos    |[MapInfos.json](Json-MapInfos.json)|※1|
+|$dataMap         |                 |※2|
+|$gameTemp        |Game_Temp        |※3|
+|$gameSystem      |Game_System      |※3|
+|$gameScreen      |Game_Screen      |※3|
+|$gameTimer       |Game_Timer       |※3|
+|$gameMessage     |Game_Message     |※3|
+|$gameSwitches    |Game_Switches    |※3|
+|$gameVariables   |Game_Variables   |※3|
+|$gameSelfSwitches|Game_SelfSwitches|※3|
+|$gameActors      |Game_Actors      |※3|
+|$gameParty       |Game_Party       |※3|
+|$gameTroop       |Game_Troop       |※3|
+|$gameMap         |Game_Map         |※3|
+|$gamePlayer      |Game_Player      |※3|
+|$testEvent       |[Event.json](Json-Event.json)|※1 Event.json もしくは Test_Event.json|
 
-## DataManager.loadDatabase()で初期化される項目
-
-- $dataActors
-- $dataClasses
-- $dataSkills
-- $dataItems
-- $dataWeapons
-- $dataArmors
-- $dataEnemies
-- $dataTroops
-- $dataStates
-- $dataAnimations
-- $dataTilesets
-- $dataCommonEvents
-- $dataSystem
-- $dataMapInfos
-- $testEvent
+- ※1: DataManager.loadDatabase()で初期化される項目
+- ※2: DataManager.makeEmptyMap()で初期化される項目
+- ※3: DataManager.createGameObjects()で初期化される項目
