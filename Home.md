@@ -10,6 +10,6 @@ RPGツクールMVのAPIを紹介します (非公式)。
 
 ## その他
 
-書き間違い等を見つけたかたは、 [Issues](https://github.com/hikipuro/rpgmakermv_ref/issues) のページで教えていただけると助かります。
+書き間違い等を見つけたかたは、 [Issues](//github.com/hikipuro/rpgmakermv_ref/issues) のページで教えていただけると助かります。
 
 軽微なミスでも気軽に報告してください。
