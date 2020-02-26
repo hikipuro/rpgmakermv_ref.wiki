@@ -21,13 +21,13 @@ RPGツクールMVでは次のクラスが定義されています。
 |[TouchInput](Classes-TouchInput)|○||3442行目||
 |[Sprite](Classes-Sprite)||[PIXI.Sprite](Classes-PIXI.Sprite)|3937行目||
 |[Tilemap](Classes-Tilemap)||[PIXI.Container](Classes-PIXI.Container)|4515行目||
-|[ShaderTilemap](Classes-ShaderTilemap)||Tilemap|5480行目||
-|[TilingSprite](Classes-TilingSprite)||PIXI.extras.PictureTilingSprite|5898行目||
+|[ShaderTilemap](Classes-ShaderTilemap)||[Tilemap](Classes-Tilemap)|5480行目||
+|[TilingSprite](Classes-TilingSprite)||[PIXI.extras.PictureTilingSprite](Classes-PIXI.extras.PictureTilingSprite)|5898行目||
 |[ScreenSprite](Classes-ScreenSprite)||[PIXI.Container](Classes-PIXI.Container)|6131行目||
 |[Window](Classes-Window)||[PIXI.Container](Classes-PIXI.Container)|6251行目||
 |[WindowLayer](Classes-WindowLayer)||[PIXI.Container](Classes-PIXI.Container)|6938行目||
 |[Weather](Classes-Weather)||[PIXI.Container](Classes-PIXI.Container)|7235行目||
-|[ToneFilter](Classes-ToneFilter)||PIXI.filters.ColorMatrixFilter|7435行目||
+|[ToneFilter](Classes-ToneFilter)||[PIXI.filters.ColorMatrixFilter](Classes-PIXI.filters.ColorMatrixFilter)|7435行目||
 |[ToneSprite](Classes-ToneSprite)||[PIXI.Container](Classes-PIXI.Container)|7496行目||
 |[Stage](Classes-Stage)||[PIXI.Container](Classes-PIXI.Container)|7601行目||
 |[WebAudio](Classes-WebAudio)|||7662行目||
