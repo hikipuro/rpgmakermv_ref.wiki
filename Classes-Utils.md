@@ -23,6 +23,13 @@
 |[isOptionValid](#isOptionValid)|引数で指定されたオプション名が URL 末尾の location.search に含まれているか確認する|
 |[isNwjs](#isNwjs)|実行プラットフォームが NW.js か確認する|
 |[isMobileDevice](#isMobileDevice)|実行プラットフォームがモバイルデバイスか確認する|
+|[isMobileSafari](#isMobileSafari)|実行プラットフォームがモバイルSafariか確認する|
+|[isAndroidChrome](#isAndroidChrome)|実行プラットフォームがAndroid Chromeか確認する|
+|canReadGameFiles||
+|rgbToCssColor||
+|generateRuntimeId||
+|isSupportPassiveEvent||
+
 
 ### isOptionValid
 
@@ -69,4 +76,26 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 #### 戻り値
 
 - モバイルデバイス上で実行されている場合: true
+- それ以外: false
+
+### isMobileSafari
+
+定義: isMobileSafari()
+
+実行プラットフォームがモバイルSafariか確認する
+
+#### 戻り値
+
+- モバイルSafari上で実行されている場合: true
+- それ以外: false
+
+### isAndroidChrome
+
+定義: isAndroidChrome()
+
+実行プラットフォームがAndroid Chromeか確認する
+
+#### 戻り値
+
+- Android Chrome上で実行されている場合: true
 - それ以外: false
