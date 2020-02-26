@@ -8,6 +8,7 @@ RPGツクールMVのAPIを紹介します (非公式)。
 
 - [クラス一覧](Classes)
 - [拡張メソッド一覧](ExtensionMethods)
+- [ライブラリ一覧](Libraries)
 
 ## その他
 
