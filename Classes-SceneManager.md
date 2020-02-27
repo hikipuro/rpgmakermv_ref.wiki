@@ -22,7 +22,7 @@
 |[checkPluginErrors](#checkPluginErrors)||
 |[setupErrorHandlers](#setupErrorHandlers)||
 |[requestUpdate](#requestUpdate)|毎フレーム再描画する処理を開始する|
-|[update](#update)||
+|[update](#update)|毎フレーム再描画する処理|
 |[terminate](#terminate)||
 |[onError](#onError)||
 |[onKeyDown](#onKeyDown)||
@@ -76,6 +76,14 @@
 毎フレーム再描画する処理を開始する
 
 _stopped フィールドが false の場合のみ、 requestAnimationFrame(this.update.bind(this)) を呼び出す
+
+***
+
+### update
+
+定義: update()
+
+毎フレーム再描画する処理
 
 ***
 
