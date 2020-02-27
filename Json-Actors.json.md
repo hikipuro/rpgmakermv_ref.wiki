@@ -1,5 +1,8 @@
 Actors.json の構造
 
+- data/Actors.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -44,6 +47,3 @@ Actors.json の構造
 |nickname       |string           ||
 |note           |string           ||
 |profile        |string           ||
-
-- data/Actors.json に配置されている
-- インデックス 0 の項目は null (1 から始まる)
