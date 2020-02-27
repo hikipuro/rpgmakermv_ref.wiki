@@ -116,24 +116,24 @@ RPGツクールMVでは次のクラスが定義されています。
 
 |クラス名|Static|継承元|定義箇所|説明|
 |-|-|-|-|-|
-|[Sprite_Base](Classes-Sprite_Base)||Sprite|5行目||
-|[Sprite_Button](Classes-Sprite_Button)||Sprite|70行目||
-|[Sprite_Character](Classes-Sprite_Character)||Sprite_Base|179行目||
-|[Sprite_Battler](Classes-Sprite_Battler)||Sprite_Base|447行目||
-|[Sprite_Actor](Classes-Sprite_Actor)||Sprite_Battler|637行目||
-|[Sprite_Enemy](Classes-Sprite_Enemy)||Sprite_Battler|911行目||
-|[Sprite_Animation](Classes-Sprite_Animation)||Sprite|1169行目||
-|[Sprite_Damage](Classes-Sprite_Damage)||Sprite|1478行目||
-|[Sprite_StateIcon](Classes-Sprite_StateIcon)||Sprite|1598行目||
-|[Sprite_StateOverlay](Classes-Sprite_StateOverlay)||Sprite_Base|1676行目||
-|[Sprite_Weapon](Classes-Sprite_Weapon)||Sprite_Base|1746行目||
-|[Sprite_Balloon](Classes-Sprite_Balloon)||Sprite_Base|1827行目||
-|[Sprite_Picture](Classes-Sprite_Picture)||Sprite|1898行目||
-|[Sprite_Timer](Classes-Sprite_Timer)||Sprite|1993行目||
-|[Sprite_Destination](Classes-Sprite_Destination)||Sprite|2054行目||
-|[Spriteset_Base](Classes-Spriteset_Base)||Sprite|2111行目||
-|[Spriteset_Map](Classes-Spriteset_Map)||Spriteset_Base|2248行目||
-|[Spriteset_Battle](Classes-Spriteset_Battle)||Spriteset_Base|2419行目||
+|[Sprite_Base](Classes-Sprite_Base)||[Sprite](Classes-Sprite)|5行目||
+|[Sprite_Button](Classes-Sprite_Button)||[Sprite](Classes-Sprite)|70行目||
+|[Sprite_Character](Classes-Sprite_Character)||[Sprite_Base](Classes-Sprite_Base)|179行目||
+|[Sprite_Battler](Classes-Sprite_Battler)||[Sprite_Base](Classes-Sprite_Base)|447行目||
+|[Sprite_Actor](Classes-Sprite_Actor)||[Sprite_Battler](Classes-Sprite_Battler)|637行目||
+|[Sprite_Enemy](Classes-Sprite_Enemy)||[Sprite_Battler](Classes-Sprite_Battler)|911行目||
+|[Sprite_Animation](Classes-Sprite_Animation)||[Sprite](Classes-Sprite)|1169行目||
+|[Sprite_Damage](Classes-Sprite_Damage)||[Sprite](Classes-Sprite)|1478行目||
+|[Sprite_StateIcon](Classes-Sprite_StateIcon)||[Sprite](Classes-Sprite)|1598行目||
+|[Sprite_StateOverlay](Classes-Sprite_StateOverlay)||[Sprite_Base](Classes-Sprite_Base)|1676行目||
+|[Sprite_Weapon](Classes-Sprite_Weapon)||[Sprite_Base](Classes-Sprite_Base)|1746行目||
+|[Sprite_Balloon](Classes-Sprite_Balloon)||[Sprite_Base](Classes-Sprite_Base)|1827行目||
+|[Sprite_Picture](Classes-Sprite_Picture)||[Sprite](Classes-Sprite)|1898行目||
+|[Sprite_Timer](Classes-Sprite_Timer)||[Sprite](Classes-Sprite)|1993行目||
+|[Sprite_Destination](Classes-Sprite_Destination)||[Sprite](Classes-Sprite)|2054行目||
+|[Spriteset_Base](Classes-Spriteset_Base)||[Sprite](Classes-Sprite)|2111行目||
+|[Spriteset_Map](Classes-Spriteset_Map)||[Spriteset_Base](Classes-Spriteset_Base)|2248行目||
+|[Spriteset_Battle](Classes-Spriteset_Battle)||[Spriteset_Base](Classes-Spriteset_Base)|2419行目||
 
 ## rpg_windows.js
 
