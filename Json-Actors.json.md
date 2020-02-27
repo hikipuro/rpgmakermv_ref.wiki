@@ -29,6 +29,8 @@ Actors.json の構造
 ]
 ```
 
+![](https://hikipuro.github.io/rpgmakermv_ref/images/actor001.png)
+
 |項目            |型               |説明                          |
 |---------------|-----------------|-----------------------------|
 |id             |number           ||
