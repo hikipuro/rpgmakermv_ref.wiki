@@ -63,7 +63,6 @@ RPGツクールMVでは次のクラスが定義されています。
 |[Game_Variables](Classes-Game_Variables)|||542行目||
 |[Game_SelfSwitches](Classes-Game_SelfSwitches)|||577行目||
 |[Game_Screen](Classes-Game_Screen)|||611行目||
-|[Game_SelfSwitches](Classes-Game_SelfSwitches)|||577行目||
 |[Game_Picture](Classes-Game_Picture)|||928行目||
 |[Game_Item](Classes-Game_Item)|||1099行目||
 |[Game_Action](Classes-Game_Action)|||1183行目||
