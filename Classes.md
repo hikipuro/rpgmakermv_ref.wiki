@@ -90,27 +90,27 @@ RPGツクールMVでは次のクラスが定義されています。
 
 |クラス名|Static|継承元|定義箇所|説明|
 |-|-|-|-|-|
-|[Scene_Base](Classes-Scene_Base)||Stage|7行目||
-|[Scene_Boot](Classes-Scene_Boot)||Scene_Base|331行目||
-|[Scene_Title](Classes-Scene_Title)||Scene_Base|419行目||
-|[Scene_Map](Classes-Scene_Map)||Scene_Base|532行目||
-|[Scene_MenuBase](Classes-Scene_MenuBase)||Scene_Base|893行目||
-|[Scene_Menu](Classes-Scene_Menu)||Scene_MenuBase|954行目||
-|[Scene_ItemBase](Classes-Scene_ItemBase)||Scene_MenuBase|1083行目||
-|[Scene_Item](Classes-Scene_Item)||Scene_ItemBase|1214行目||
-|[Scene_Skill](Classes-Scene_Skill)||Scene_ItemBase|1295行目||
-|[Scene_Equip](Classes-Scene_Equip)||Scene_MenuBase|1400行目||
-|[Scene_Status](Classes-Scene_Status)||Scene_MenuBase|1531行目||
-|[Scene_Options](Classes-Scene_Options)||Scene_MenuBase|1572行目||
-|[Scene_File](Classes-Scene_File)||Scene_MenuBase|1604行目||
-|[Scene_Save](Classes-Scene_Save)||Scene_File|1676行目||
-|[Scene_Load](Classes-Scene_Load)||Scene_File|1725行目||
-|[Scene_GameEnd](Classes-Scene_GameEnd)||Scene_MenuBase|1790行目||
-|[Scene_Shop](Classes-Scene_Shop)||Scene_MenuBase|1833行目||
-|[Scene_Name](Classes-Scene_Name)||Scene_MenuBase|2095行目||
-|[Scene_Debug](Classes-Scene_Debug)||Scene_MenuBase|2144行目||
-|[Scene_Battle](Classes-Scene_Battle)||Scene_Base|2222行目||
-|[Scene_Gameover](Classes-Scene_Gameover)||Scene_Base|2627行目||
+|[Scene_Base](Classes-Scene_Base)||[Stage](Classes-Stage)|7行目||
+|[Scene_Boot](Classes-Scene_Boot)||[Scene_Base](Classes-Scene_Base)|331行目||
+|[Scene_Title](Classes-Scene_Title)||[Scene_Base](Classes-Scene_Base)|419行目||
+|[Scene_Map](Classes-Scene_Map)||[Scene_Base](Classes-Scene_Base)|532行目||
+|[Scene_MenuBase](Classes-Scene_MenuBase)||[Scene_Base](Classes-Scene_Base)|893行目||
+|[Scene_Menu](Classes-Scene_Menu)||[Scene_MenuBase](Classes-Scene_MenuBase)|954行目||
+|[Scene_ItemBase](Classes-Scene_ItemBase)||[Scene_MenuBase](Classes-Scene_MenuBase)|1083行目||
+|[Scene_Item](Classes-Scene_Item)||[Scene_ItemBase](Classes-Scene_ItemBase)|1214行目||
+|[Scene_Skill](Classes-Scene_Skill)||[Scene_ItemBase](Classes-Scene_ItemBase)|1295行目||
+|[Scene_Equip](Classes-Scene_Equip)||[Scene_MenuBase](Classes-Scene_MenuBase)|1400行目||
+|[Scene_Status](Classes-Scene_Status)||[Scene_MenuBase](Classes-Scene_MenuBase)|1531行目||
+|[Scene_Options](Classes-Scene_Options)||[Scene_MenuBase](Classes-Scene_MenuBase)|1572行目||
+|[Scene_File](Classes-Scene_File)||[Scene_MenuBase](Classes-Scene_MenuBase)|1604行目||
+|[Scene_Save](Classes-Scene_Save)||[Scene_File](Classes-Scene_File)|1676行目||
+|[Scene_Load](Classes-Scene_Load)||[Scene_File](Classes-Scene_File)|1725行目||
+|[Scene_GameEnd](Classes-Scene_GameEnd)||[Scene_MenuBase](Classes-Scene_MenuBase)|1790行目||
+|[Scene_Shop](Classes-Scene_Shop)||[Scene_MenuBase](Classes-Scene_MenuBase)|1833行目||
+|[Scene_Name](Classes-Scene_Name)||[Scene_MenuBase](Classes-Scene_MenuBase)|2095行目||
+|[Scene_Debug](Classes-Scene_Debug)||[Scene_MenuBase](Classes-Scene_MenuBase)|2144行目||
+|[Scene_Battle](Classes-Scene_Battle)||[Scene_Base](Classes-Scene_Base)|2222行目||
+|[Scene_Gameover](Classes-Scene_Gameover)||[Scene_Base](Classes-Scene_Base)|2627行目||
 
 ## rpg_sprites.js
 
