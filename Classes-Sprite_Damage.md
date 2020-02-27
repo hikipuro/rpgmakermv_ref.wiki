@@ -1,0 +1,5 @@
+# Sprite_Damage クラス
+
+(ver.1.6.2)
+
+定義場所: rpg_sprites.js
