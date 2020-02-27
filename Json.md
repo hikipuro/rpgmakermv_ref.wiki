@@ -16,5 +16,6 @@
 |[CommonEvents.json](Json-CommonEvents.json)|データベースのコモンイベント|
 |[System.json](Json-System.json)            |データベースのシステム・タイプ・用語|
 |[MapInfos.json](Json-MapInfos.json)        ||
+|[Map000.json](Json-Map000.json)            ||
 |[Event.json](Json-Event.json)              ||
 |[$plugins](Json-Plugins)                   |プラグイン管理で設定したデータ|
