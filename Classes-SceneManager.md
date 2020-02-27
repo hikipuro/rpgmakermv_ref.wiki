@@ -69,6 +69,16 @@
 
 ***
 
+### requestUpdate
+
+定義: requestUpdate()
+
+毎フレーム再描画する処理を開始する
+
+_stopped フィールドが false の場合のみ、 requestAnimationFrame(this.update.bind(this)) を呼び出す
+
+***
+
 ### goto
 
 定義: goto(sceneClass)
