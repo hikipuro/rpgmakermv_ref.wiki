@@ -9,7 +9,7 @@
 
 |名前|説明|
 |-|-|
-|[run](#run)||
+|[run](#run)|引数で指定されたシーンを開始する|
 |[initialize](#initialize)||
 |[initGraphics](#initGraphics)||
 |[preferableRendererType](#preferableRendererType)||
@@ -61,6 +61,8 @@
 
 定義: run(sceneClass)
 
+引数で指定されたシーンを開始する
+
 |引数|型|説明|
 |-|-|-|
-|sceneClass|||
+|sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
