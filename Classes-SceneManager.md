@@ -21,7 +21,7 @@
 |[initNwjs](#initNwjs)||
 |[checkPluginErrors](#checkPluginErrors)||
 |[setupErrorHandlers](#setupErrorHandlers)||
-|[requestUpdate](#requestUpdate)||
+|[requestUpdate](#requestUpdate)|毎フレーム再描画する処理を開始する|
 |[update](#update)||
 |[terminate](#terminate)||
 |[onError](#onError)||
