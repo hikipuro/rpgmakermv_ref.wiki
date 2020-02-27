@@ -7,6 +7,11 @@
 **クラスの属性**
 - 継承元: [PIXI.Rectangle](Classes-PIXI.Rectangle)
 
+## フィールド
+
+|名前|初期値|説明|
+|-|-|-|
+|emptyRectangle|new Rectangle(0, 0, 0, 0)|(Static) 空の矩形|
 
 ## メソッド
 
