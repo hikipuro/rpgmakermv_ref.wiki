@@ -65,14 +65,14 @@
 |[goto](#goto)|現在のシーンを停止し、引数で指定されたシーンを次のシーンとする|
 |[push](#push)||
 |[pop](#pop)||
-|[exit](#exit)||
+|[exit](#exit)|ゲームを終了する|
 |[clearStack](#clearStack)||
-|[stop](#stop)||
+|[stop](#stop)|ゲームを停止する|
 |[prepareNextScene](#prepareNextScene)||
 |[snap](#snap)||
 |[snapForBackground](#snapForBackground)||
 |[backgroundBitmap](#backgroundBitmap)||
-|[resume](#resume)||
+|[resume](#resume)|ゲームを再開する|
 |[_getTimeInMsWithoutMobileSafari](#_getTimeInMsWithoutMobileSafari)|経過時間をミリ秒で返す|
 
 ***
@@ -118,6 +118,28 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 |引数|型|説明|
 |-|-|-|
 |sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+
+### exit
+
+定義: exit()
+
+ゲームを終了する
+
+***
+
+### stop
+
+定義: stop()
+
+ゲームを停止する
+
+***
+
+### resume
+
+定義: resume()
+
+ゲームを再開する
 
 ***
 
