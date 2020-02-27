@@ -17,7 +17,7 @@ Actors.json の構造
     "maxLevel": 99,
     "name": "ハロルド",
     "nickname": "",
-    "note": "aaaa",
+    "note": "",
     "profile": ""
   },
   .
@@ -25,6 +25,25 @@ Actors.json の構造
   .
 ]
 ```
+
+|項目            |型               |説明                          |
+|---------------|-----------------|-----------------------------|
+|id             |number           ||
+|battlerName    |string           ||
+|characterIndex |number           ||
+|characterName  |string           ||
+|classId        |number           ||
+|equips         |Array.\<number\> ||
+|faceIndex      |number           ||
+|faceName       |string           ||
+|faceIndex      |number           ||
+|traits         |array            ||
+|initialLevel   |number           ||
+|maxLevel       |number           ||
+|name           |string           ||
+|nickname       |string           ||
+|note           |string           ||
+|profile        |string           ||
 
 - data/Actors.json に配置されている
 - インデックス 0 の項目は null (1 から始まる)
