@@ -1,3 +1,5 @@
+![](https://hikipuro.github.io/rpgmakermv_ref/images/actor001.png)
+
 Actors.json の構造
 
 - data/Actors.json に配置されている
@@ -15,7 +17,16 @@ Actors.json の構造
     "equips": [1, 1, 2, 3, 0],
     "faceIndex": 0,
     "faceName": "Actor1",
-    "traits": [],
+    "traits": [
+      {
+        "code": 51,
+        "dataId": 2,
+        "value": 1
+      },
+      .
+      .
+      .
+    ],
     "initialLevel": 1,
     "maxLevel": 99,
     "name": "ハロルド",
@@ -29,9 +40,7 @@ Actors.json の構造
 ]
 ```
 
-![](https://hikipuro.github.io/rpgmakermv_ref/images/actor001.png)
-
-|項目            |型               |説明                          |
+|項目            |型               |説明                         |
 |---------------|-----------------|-----------------------------|
 |id             |number           ||
 |battlerName    |string           ||
@@ -42,7 +51,10 @@ Actors.json の構造
 |faceIndex      |number           ||
 |faceName       |string           ||
 |faceIndex      |number           ||
-|traits         |array            ||
+|traits         |Array.\<object\> ||
+|traits.code    |number           ||
+|traits.dataId  |number           ||
+|traits.value   |number           ||
 |initialLevel   |number           ||
 |maxLevel       |number           ||
 |name           |string           ||
