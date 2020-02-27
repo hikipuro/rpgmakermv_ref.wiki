@@ -4,6 +4,25 @@
 
 定義場所: rpg_managers.js
 
+## フィールド
+
+|名前|初期値|説明|
+|-|-|-|
+|_scene|null||
+|_nextScene|null||
+|_stack|[]||
+|_stopped|false||
+|_sceneStarted|false||
+|_exiting|false||
+|_previousClass|null||
+|_backgroundBitmap|null||
+|_screenWidth|816||
+|_screenHeight|624||
+|_boxWidth|816||
+|_boxHeight|624||
+|_deltaTime|1.0 / 60.0||
+|_currentTime|||
+|_accumulator|0.0||
 
 ## メソッド
 
@@ -54,6 +73,7 @@
 |[snapForBackground](#snapForBackground)||
 |[backgroundBitmap](#backgroundBitmap)||
 |[resume](#resume)||
+|[_getTimeInMsWithoutMobileSafari](#_getTimeInMsWithoutMobileSafari)|経過時間をミリ秒で返す|
 
 ***
 
@@ -98,3 +118,11 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 |引数|型|説明|
 |-|-|-|
 |sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+
+***
+
+### _getTimeInMsWithoutMobileSafari
+
+定義: _getTimeInMsWithoutMobileSafari()
+
+経過時間をミリ秒で返す
