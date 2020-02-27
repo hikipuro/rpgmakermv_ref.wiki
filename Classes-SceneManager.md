@@ -43,7 +43,7 @@
 |[isCurrentSceneStarted](#isCurrentSceneStarted)||
 |[isNextScene](#isNextScene)||
 |[isPreviousScene](#isPreviousScene)||
-|[goto](#goto)||
+|[goto](#goto)|現在のシーンを停止し、引数で指定されたシーンを次のシーンとする|
 |[push](#push)||
 |[pop](#pop)||
 |[exit](#exit)||
@@ -62,6 +62,20 @@
 定義: run(sceneClass)
 
 引数で指定されたシーンを開始する
+
+|引数|型|説明|
+|-|-|-|
+|sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+
+***
+
+### goto
+
+定義: goto(sceneClass)
+
+現在のシーンを停止し、引数で指定されたシーンを次のシーンとする
+
+_nextScene フィールドに sceneClass 引数のインスタンスがセットされる
 
 |引数|型|説明|
 |-|-|-|
