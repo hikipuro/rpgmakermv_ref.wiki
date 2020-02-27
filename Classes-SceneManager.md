@@ -46,8 +46,8 @@
 |[onError](#onError)||
 |[onKeyDown](#onKeyDown)||
 |[catchException](#catchException)||
-|[tickStart](#tickStart)||
-|[tickEnd](#tickEnd)||
+|[tickStart](#tickStart)|処理時間の計測を開始|
+|[tickEnd](#tickEnd)|処理時間の計測を終了|
 |[updateInputData](#updateInputData)||
 |[updateMain](#updateMain)||
 |[updateManagers](#updateManagers)||
@@ -104,6 +104,26 @@ _stopped フィールドが false の場合のみ、 requestAnimationFrame(this.
 定義: update()
 
 毎フレーム再描画する処理
+
+***
+
+### tickStart
+
+定義: tickStart()
+
+処理時間の計測を開始
+
+処理時間は FPSMeter (外部ライブラリ) で表示される
+
+***
+
+### tickEnd
+
+定義: tickEnd()
+
+処理時間の計測を終了
+
+処理時間は FPSMeter (外部ライブラリ) で表示される
 
 ***
 
