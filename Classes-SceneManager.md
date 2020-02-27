@@ -36,7 +36,7 @@
 |[checkWebGL](#checkWebGL)||
 |[checkFileAccess](#checkFileAccess)||
 |[initAudio](#initAudio)||
-|[initInput](#initInput)||
+|[initInput](#initInput)|キー入力処理を初期化する|
 |[initNwjs](#initNwjs)||
 |[checkPluginErrors](#checkPluginErrors)||
 |[setupErrorHandlers](#setupErrorHandlers)||
@@ -89,6 +89,14 @@
 
 ***
 
+### initInput
+
+定義: initInput()
+
+キー入力処理を初期化する
+
+***
+
 ### requestUpdate
 
 定義: requestUpdate()
@@ -138,6 +146,8 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 |引数|型|説明|
 |-|-|-|
 |sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+
+***
 
 ### exit
 
