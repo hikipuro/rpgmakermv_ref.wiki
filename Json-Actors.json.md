@@ -51,8 +51,8 @@ Actors.json の構造
 |faceIndex      |number           |顔の番号|
 |faceName       |string           |顔の名前|
 |traits         |Array.\<object\> |特徴|
-|traits.code    |number           |特徴の種類|
-|traits.dataId  |number           |特徴のタイプ|
+|traits.code    |number           |特徴のタイプ|
+|traits.dataId  |number           |特徴のデータID|
 |traits.value   |number           |特徴の値|
 |initialLevel   |number           |初期レベル|
 |maxLevel       |number           |最大レベル|
