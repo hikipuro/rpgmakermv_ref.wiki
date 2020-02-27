@@ -4,6 +4,9 @@
 
 定義場所: rpg_core.js
 
+**クラスの属性**
+- 継承元: [PIXI.Rectangle](Classes-PIXI.Rectangle)
+
 
 ## メソッド
 
