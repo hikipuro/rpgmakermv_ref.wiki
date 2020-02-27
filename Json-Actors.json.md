@@ -42,22 +42,21 @@ Actors.json の構造
 
 |項目            |型               |説明                         |
 |---------------|-----------------|-----------------------------|
-|id             |number           ||
-|battlerName    |string           ||
-|characterIndex |number           ||
-|characterName  |string           ||
-|classId        |number           ||
-|equips         |Array.\<number\> ||
-|faceIndex      |number           ||
-|faceName       |string           ||
-|faceIndex      |number           ||
-|traits         |Array.\<object\> ||
-|traits.code    |number           ||
-|traits.dataId  |number           ||
-|traits.value   |number           ||
-|initialLevel   |number           ||
-|maxLevel       |number           ||
-|name           |string           ||
-|nickname       |string           ||
-|note           |string           ||
-|profile        |string           ||
+|id             |number           |アクターのID                  |
+|battlerName    |string           |[SV] 戦闘キャラ|
+|characterIndex |number           |歩行キャラの番号|
+|characterName  |string           |歩行キャラの名前|
+|classId        |number           |職業のID|
+|equips         |Array.\<number\> |初期装備|
+|faceIndex      |number           |顔の番号|
+|faceName       |string           |顔の名前|
+|traits         |Array.\<object\> |特徴|
+|traits.code    |number           |特徴の種類|
+|traits.dataId  |number           |特徴のタイプ|
+|traits.value   |number           |特徴の値|
+|initialLevel   |number           |初期レベル|
+|maxLevel       |number           |最大レベル|
+|name           |string           |名前|
+|nickname       |string           |二つ名|
+|note           |string           |メモ|
+|profile        |string           |プロフィール|
