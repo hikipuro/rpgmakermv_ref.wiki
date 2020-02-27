@@ -54,3 +54,13 @@
 |[snapForBackground](#snapForBackground)||
 |[backgroundBitmap](#backgroundBitmap)||
 |[resume](#resume)||
+
+***
+
+### run
+
+定義: run(sceneClass)
+
+|引数|型|説明|
+|-|-|-|
+|sceneClass|||
