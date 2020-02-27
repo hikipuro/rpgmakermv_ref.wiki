@@ -68,22 +68,22 @@ RPGツクールMVでは次のクラスが定義されています。
 |[Game_Action](Classes-Game_Action)|||1183行目||
 |[Game_ActionResult](Classes-Game_ActionResult)|||1980行目||
 |[Game_BattlerBase](Classes-Game_BattlerBase)|||2085行目||
-|[Game_Battler](Classes-Game_Battler)||Game_BattlerBase|2844行目||
-|[Game_Actor](Classes-Game_Actor)||Game_Battler|3387行目||
-|[Game_Enemy](Classes-Game_Enemy)||Game_Battler|4281行目||
+|[Game_Battler](Classes-Game_Battler)||[Game_BattlerBase](Classes-Game_BattlerBase)|2844行目||
+|[Game_Actor](Classes-Game_Actor)||[Game_Battler](Classes-Game_Battler)|3387行目||
+|[Game_Enemy](Classes-Game_Enemy)||[Game_Battler](Classes-Game_Battler)|4281行目||
 |[Game_Actors](Classes-Game_Actors)|||4571行目||
 |[Game_Unit](Classes-Game_Unit)|||4594行目||
-|[Game_Party](Classes-Game_Party)||Game_Unit|4741行目||
-|[Game_Troop](Classes-Game_Troop)||Game_Unit|5194行目||
+|[Game_Party](Classes-Game_Party)||[Game_Unit](Classes-Game_Unit)|4741行目||
+|[Game_Troop](Classes-Game_Troop)||[Game_Unit](Classes-Game_Unit)|5194行目||
 |[Game_Map](Classes-Game_Map)|||5397行目||
 |[Game_CommonEvent](Classes-Game_CommonEvent)|||6191行目||
 |[Game_CharacterBase](Classes-Game_CharacterBase)|||6238行目||
-|[Game_Character](Classes-Game_Character)||Game_CharacterBase|6829行目||
-|[Game_Player](Classes-Game_Player)||Game_Character|7389行目||
-|[Game_Follower](Classes-Game_Follower)||Game_Character|8010行目||
+|[Game_Character](Classes-Game_Character)||[Game_CharacterBase](Classes-Game_CharacterBase)|6829行目||
+|[Game_Player](Classes-Game_Player)||[Game_Character](Classes-Game_Character)|7389行目||
+|[Game_Follower](Classes-Game_Follower)||[Game_Character](Classes-Game_Character)|8010行目||
 |[Game_Followers](Classes-Game_Followers)|||8068行目||
-|[Game_Vehicle](Classes-Game_Vehicle)||Game_Character|8189行目||
-|[Game_Event](Classes-Game_Event)||Game_Character|8423行目||
+|[Game_Vehicle](Classes-Game_Vehicle)||[Game_Character](Classes-Game_Character)|8189行目||
+|[Game_Event](Classes-Game_Event)||[Game_Character](Classes-Game_Character)|8423行目||
 |[Game_Interpreter](Classes-Game_Interpreter)|||8762行目||
 
 ## rpg_scenes.js
