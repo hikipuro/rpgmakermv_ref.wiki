@@ -43,3 +43,24 @@ Items.json の構造
   .
 ]
 ```
+
+|項目             |型               |説明                         |
+|----------------|-----------------|-----------------------------|
+|id              |number           |アイテムのID                    |
+|animationId     |number           |                    |
+|consumable      |boolean          |                    |
+|damage          |object           |                    |
+|description     |string           |                    |
+|effects         |Array.\<object\> |                    |
+|hitType         |number           |                    |
+|iconIndex       |number           |                    |
+|itypeId         |number           |                    |
+|name            |string           |                    |
+|note            |string           |                    |
+|occasion        |number           |                    |
+|price           |number           |                    |
+|repeats         |number           |                    |
+|scope           |number           |                    |
+|speed           |number           |                    |
+|successRate     |number           |                    |
+|tpGain          |number           |                    |
