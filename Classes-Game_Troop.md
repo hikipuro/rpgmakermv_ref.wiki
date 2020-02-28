@@ -2,4 +2,31 @@
 
 (ver.1.6.2)
 
+敵グループと戦闘シーンに関連するデータを扱う
+
 定義場所: rpg_objects.js
+
+
+## メソッド
+
+|名前|説明|
+|-|-|
+|[initialize](#initialize)||
+|[isEventRunning](#isEventRunning)||
+|[updateInterpreter](#updateInterpreter)||
+|[turnCount](#turnCount)||
+|[members](#members)||
+|[clear](#clear)||
+|[troop](#troop)||
+|[setup](#setup)||
+|[makeUniqueNames](#makeUniqueNames)||
+|[letterTable](#letterTable)||
+|[enemyNames](#enemyNames)||
+|[meetsConditions](#meetsConditions)||
+|[setupBattleEvent](#setupBattleEvent)||
+|[increaseTurn](#increaseTurn)||
+|[expTotal](#expTotal)||
+|[goldTotal](#goldTotal)||
+|[goldRate](#goldRate)||
+|[makeDropItems](#makeDropItems)||
+
