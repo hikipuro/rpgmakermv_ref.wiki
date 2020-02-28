@@ -1,5 +1,9 @@
 Tilesets.json の構造
 
+- データベースのタイルセットのデータ
+- data/Tilesets.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -16,5 +20,3 @@ Tilesets.json の構造
   .
 ]
 ```
-
-- data/Tilesets.json に配置されている
