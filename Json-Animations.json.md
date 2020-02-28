@@ -1,5 +1,9 @@
 Animations.json の構造
 
+- データベースのアニメーションのデータ
+- data/Animations.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -47,5 +51,3 @@ Animations.json の構造
   .
 ]
 ```
-
-- data/Animations.json に配置されている
