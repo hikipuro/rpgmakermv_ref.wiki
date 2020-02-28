@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Sprite_Battler](Classes-Sprite_Battler)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
