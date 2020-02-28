@@ -6,6 +6,9 @@ Game_Actor と Game_Enemy の親クラス。スプライトとアクションを
 
 定義場所: rpg_objects.js
 
+**クラスの属性**
+- 継承元: [Game_BattlerBase](Classes-Game_BattlerBase)
+
 ## メソッド
 
 |名前|説明|
