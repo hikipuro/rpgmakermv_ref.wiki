@@ -19,12 +19,17 @@ Items.json の構造
       "variance": 20
     },
     "description": "",
-    "effects": [{
-      "code": 11,
-      "dataId": 0,
-      "value1": 0,
-      "value2": 500
-    }],
+    "effects": [
+      {
+        "code": 11,
+        "dataId": 0,
+        "value1": 0,
+        "value2": 500
+      },
+      .
+      .
+      .
+    ],
     "hitType": 0,
     "iconIndex": 176,
     "itypeId": 1,
