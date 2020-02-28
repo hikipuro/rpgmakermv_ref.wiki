@@ -48,9 +48,9 @@ Classes.json の構造
 |項目            |型                         |説明                         |
 |---------------|---------------------------|-----------------------------|
 |id             |number                     |職業のID                      |
-|expParams      |Array.\<number\>           |経験値曲線                    |
+|expParams      |Array.\<number\>           |基本設定:経験値曲線             |
 |traits         |Array.\<object\>           |特徴                         |
 |learnings      |Array.\<object\>           |習得するスキル                  |
-|name           |string                     |名前                         |
+|name           |string                     |基本設定:名前                  |
 |note           |string                     |メモ                          |
 |params         |Array.\<Array.\<number\>\> |能力値曲線                    |
