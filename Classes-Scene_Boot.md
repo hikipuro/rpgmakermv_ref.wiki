@@ -14,7 +14,7 @@
 |[initialize](#initialize)||
 |[create](#create)||
 |[loadSystemWindowImage](#loadSystemWindowImage)||
-|[Scene_Boot.loadSystemImages](#Scene_Boot.loadSystemImages)||
+|[loadSystemImages](#loadSystemImages)||
 |[isReady](#isReady)||
 |[isGameFontLoaded](#isGameFontLoaded)||
 |[start](#start)||
