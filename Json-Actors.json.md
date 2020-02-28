@@ -44,20 +44,20 @@ Actors.json の構造
 |項目            |型               |説明                         |
 |---------------|-----------------|-----------------------------|
 |id             |number           |アクターのID                  |
-|battlerName    |string           |[SV] 戦闘キャラ|
-|characterIndex |number           |歩行キャラの番号|
-|characterName  |string           |歩行キャラの名前|
-|classId        |number           |職業のID|
+|battlerName    |string           |画像:[SV] 戦闘キャラ|
+|characterIndex |number           |画像:歩行キャラの番号|
+|characterName  |string           |画像:歩行キャラの名前|
+|classId        |number           |基本設定:職業|
 |equips         |Array.\<number\> |初期装備|
-|faceIndex      |number           |顔の番号|
-|faceName       |string           |顔の名前|
+|faceIndex      |number           |画像:顔の番号|
+|faceName       |string           |画像:顔の名前|
 |traits         |Array.\<object\> |特徴|
 |traits.code    |number           |特徴のタイプ|
 |traits.dataId  |number           |特徴のデータID|
 |traits.value   |number           |特徴の値|
-|initialLevel   |number           |初期レベル|
-|maxLevel       |number           |最大レベル|
-|name           |string           |名前|
-|nickname       |string           |二つ名|
+|initialLevel   |number           |基本設定:初期レベル|
+|maxLevel       |number           |基本設定:最大レベル|
+|name           |string           |基本設定:名前|
+|nickname       |string           |基本設定:二つ名|
 |note           |string           |メモ|
-|profile        |string           |プロフィール|
+|profile        |string           |基本設定:プロフィール|
