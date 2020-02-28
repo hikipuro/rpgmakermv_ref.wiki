@@ -2,4 +2,19 @@
 
 (ver.1.6.2)
 
+タイマーを扱う
+
 定義場所: rpg_objects.js
+
+
+## メソッド
+
+|名前|説明|
+|-|-|
+|[initialize](#initialize)||
+|[update](#update)||
+|[start](#start)||
+|[stop](#stop)||
+|[isWorking](#isWorking)||
+|[seconds](#seconds)||
+|[onExpire](#onExpire)||
