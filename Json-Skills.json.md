@@ -18,12 +18,17 @@ Skills.json の構造
       "variance": 20
     },
     "description": "",
-    "effects": [{
-      "code": 21,
-      "dataId": 0,
-      "value1": 1,
-      "value2": 0
-    }],
+    "effects": [
+      {
+        "code": 21,
+        "dataId": 0,
+        "value1": 1,
+        "value2": 0
+      },
+      .
+      .
+      .
+    ],
     "hitType": 1,
     "iconIndex": 76,
     "message1": "の攻撃！",
