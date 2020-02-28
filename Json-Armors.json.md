@@ -1,5 +1,9 @@
 Armors.json の構造
 
+- データベースの防具のデータ
+- data/Armors.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -24,5 +28,3 @@ Armors.json の構造
   .
 ]
 ```
-
-- data/Armors.json に配置されている
