@@ -9,11 +9,16 @@ CommonEvents.json の構造
   null,
   {
     "id": 1,
-    "list": [{
-      "code": 0,
-      "indent": 0,
-      "parameters": []
-    }],
+    "list": [
+      {
+        "code": 0,
+        "indent": 0,
+        "parameters": []
+      },
+      .
+      .
+      .
+    ],
     "name": "",
     "switchId": 1,
     "trigger": 0
@@ -23,3 +28,11 @@ CommonEvents.json の構造
   .
 ]
 ```
+
+|項目          |型               |説明                         |
+|-------------|-----------------|-----------------------------|
+|id           |number           |コモンイベントのID               |
+|list         |Array.\<object\> |               |
+|name         |string           |               |
+|switchId     |number           |               |
+|trigger      |number           |               |
