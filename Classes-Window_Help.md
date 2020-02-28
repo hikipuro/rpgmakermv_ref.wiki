@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Window_Base](Classes-Window_Base)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
