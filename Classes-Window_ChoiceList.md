@@ -4,6 +4,9 @@
 
 定義場所: rpg_windows.js
 
+**クラスの属性**
+- 継承元: [Window_Command](Classes-Window_Command)
+
 ## メソッド
 
 |名前|説明|
