@@ -1,5 +1,9 @@
 Enemies.json の構造
 
+- データベースの敵キャラのデータ
+- data/Enemies.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -51,5 +55,3 @@ Enemies.json の構造
   .
 ]
 ```
-
-- data/Enemies.json に配置されている
