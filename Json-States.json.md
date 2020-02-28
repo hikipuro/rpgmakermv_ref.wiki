@@ -1,5 +1,9 @@
 States.json の構造
 
+- データベースのステートのデータ
+- data/States.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -37,5 +41,3 @@ States.json の構造
   .
 ]
 ```
-
-- data/States.json に配置されている
