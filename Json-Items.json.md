@@ -1,5 +1,9 @@
 Items.json の構造
 
+- データベースのアイテムのデータ
+- data/Items.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -39,5 +43,3 @@ Items.json の構造
   .
 ]
 ```
-
-- data/Items.json に配置されている
