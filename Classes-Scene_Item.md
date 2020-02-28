@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Scene_ItemBase](Classes-Scene_ItemBase)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
