@@ -30,14 +30,45 @@ States.json の構造
     "removeByWalking": false,
     "restriction": 4,
     "stepsToRemove": 100,
-    "traits": [{
-      "code": 23,
-      "dataId": 9,
-      "value": 0
-    }]
+    "traits": [
+      {
+        "code": 23,
+        "dataId": 9,
+        "value": 0
+      },
+      .
+      .
+      .
+    ]
   },
   .
   .
   .
 ]
 ```
+
+|項目                |型               |説明                         |
+|-------------------|-----------------|-----------------------------|
+|id                 |number           |ステートのID                   |
+|autoRemovalTiming  |number           |                   |
+|chanceByDamage     |number           |                   |
+|iconIndex          |number           |                   |
+|maxTurns           |number           |                   |
+|message1           |string           |                   |
+|message2           |string           |                   |
+|message3           |string           |                   |
+|message4           |string           |                   |
+|minTurns           |number           |                   |
+|motion             |number           |                   |
+|name               |string           |                   |
+|note               |string           |                   |
+|overlay            |number           |                   |
+|priority           |number           |                   |
+|releaseByDamage    |boolean          |                   |
+|removeAtBattleEnd  |boolean          |                   |
+|removeByDamage     |boolean          |                   |
+|removeByRestriction|boolean          |                   |
+|removeByWalking    |boolean          |                   |
+|restriction        |number           |                   |
+|stepsToRemove      |number           |                   |
+|traits             |Array.\<object\> |                   |
