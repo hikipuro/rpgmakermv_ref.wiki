@@ -3,3 +3,6 @@
 (ver.1.6.2)
 
 定義場所: rpg_core.js
+
+**クラスの属性**
+- 継承元: [PIXI.filters.ColorMatrixFilter](Classes-PIXI.filters.ColorMatrixFilter)
