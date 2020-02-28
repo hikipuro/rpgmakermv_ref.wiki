@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Spriteset_Base](Classes-Spriteset_Base)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
