@@ -19,46 +19,15 @@ System.json の構造
     "startY": 0
   },
   "armorTypes": ["", "一般防具", "魔法防具", "軽装防具", "重装防具", "小型盾", "大型盾"],
-  "attackMotions": [{
-    "type": 0,
-    "weaponImageId": 0
-  }, {
-    "type": 1,
-    "weaponImageId": 1
-  }, {
-    "type": 1,
-    "weaponImageId": 2
-  }, {
-    "type": 1,
-    "weaponImageId": 3
-  }, {
-    "type": 1,
-    "weaponImageId": 4
-  }, {
-    "type": 1,
-    "weaponImageId": 5
-  }, {
-    "type": 1,
-    "weaponImageId": 6
-  }, {
-    "type": 2,
-    "weaponImageId": 7
-  }, {
-    "type": 2,
-    "weaponImageId": 8
-  }, {
-    "type": 2,
-    "weaponImageId": 9
-  }, {
-    "type": 0,
-    "weaponImageId": 10
-  }, {
-    "type": 0,
-    "weaponImageId": 11
-  }, {
-    "type": 0,
-    "weaponImageId": 12
-  }],
+  "attackMotions": [
+    {
+      "type": 0,
+      "weaponImageId": 0
+    },
+    .
+    .
+    .
+  ],
   "battleBgm": {
     "name": "Battle1",
     "pan": 0,
@@ -92,7 +61,7 @@ System.json の構造
   "editMapId": 3,
   "elements": ["", "物理", "炎", "氷", "雷", "水", "土", "風", "光", "闇"],
   "equipTypes": ["", "武器", "盾", "頭", "身体", "装飾品"],
-  "gameTitle": "数学のゲーム(仮)",
+  "gameTitle": "ゲームタイトル",
   "gameoverMe": {
     "name": "Gameover1",
     "pan": 0,
@@ -125,127 +94,17 @@ System.json の構造
     "startY": 0
   },
   "skillTypes": ["", "魔法", "必殺技"],
-  "sounds": [{
-    "name": "Cursor2",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Decision1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Cancel2",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Buzzer1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Equip1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Save",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Load",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Battle1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Run",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Attack3",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Damage4",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Collapse1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Collapse2",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Collapse3",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Damage5",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Collapse4",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Recovery",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Miss",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Evasion1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Evasion2",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Reflection",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Shop1",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Item3",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }, {
-    "name": "Item3",
-    "pan": 0,
-    "pitch": 100,
-    "volume": 90
-  }],
+  "sounds": [
+    {
+      "name": "Cursor2",
+      "pan": 0,
+      "pitch": 100,
+      "volume": 90
+    },
+    .
+    .
+    .
+  ],
   "startMapId": 1,
   "startX": 8,
   "startY": 6,
@@ -308,23 +167,16 @@ System.json の構造
       "victory": "%1の勝利！"
     }
   },
-  "testBattlers": [{
-    "actorId": 1,
-    "equips": [1, 1, 2, 3, 0],
-    "level": 1
-  }, {
-    "actorId": 2,
-    "equips": [2, 1, 2, 3, 0],
-    "level": 1
-  }, {
-    "actorId": 3,
-    "equips": [3, 0, 2, 3, 4],
-    "level": 1
-  }, {
-    "actorId": 4,
-    "equips": [4, 0, 2, 3, 4],
-    "level": 1
-  }],
+  "testBattlers": [
+    {
+      "actorId": 1,
+      "equips": [1, 1, 2, 3, 0],
+      "level": 1
+    },
+    .
+    .
+    .
+  ],
   "testTroopId": 4,
   "title1Name": "Book",
   "title2Name": "",
