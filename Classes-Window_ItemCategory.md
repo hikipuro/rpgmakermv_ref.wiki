@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Window_HorzCommand](Classes-Window_HorzCommand)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
