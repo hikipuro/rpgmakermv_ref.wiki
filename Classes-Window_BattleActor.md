@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [Window_BattleStatus](Classes-Window_BattleStatus)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
