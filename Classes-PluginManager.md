@@ -2,4 +2,19 @@
 
 (ver.1.6.2)
 
+プラグインの管理
+
 定義場所: rpg_managers.js
+
+
+## メソッド
+
+|名前|説明|
+|-|-|
+|[setup](#setup)||
+|[checkErrors](#checkErrors)||
+|[parameters](#parameters)||
+|[setParameters](#setParameters)||
+|[loadScript](#loadScript)||
+|[onError](#onError)||
+
