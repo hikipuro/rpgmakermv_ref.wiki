@@ -1,5 +1,9 @@
 Skills.json の構造
 
+- データベースのスキルのデータ
+- data/Skills.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -43,5 +47,3 @@ Skills.json の構造
   .
 ]
 ```
-
-- data/Skills.json に配置されている
