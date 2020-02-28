@@ -37,14 +37,14 @@ Weapons.json の構造
 
 |項目             |型               |説明                         |
 |----------------|-----------------|-----------------------------|
-|id              |number           |武器のID                   |
-|animationId     |number           |                   |
-|description     |string           |                   |
+|id              |number           |武器のID                      |
+|animationId     |number           |基本設定:アニメーション           |
+|description     |string           |基本設定:説明                  |
 |etypeId         |number           |                   |
-|traits          |Array.\<object\> |                   |
-|iconIndex       |number           |                   |
-|name            |string           |                   |
-|note            |string           |                   |
-|params          |Array.\<number\> |                   |
-|price           |number           |                   |
-|wtypeId         |number           |                   |
+|traits          |Array.\<object\> |特徴                         |
+|iconIndex       |number           |基本設定:アイコン                |
+|name            |string           |基本設定:名前                  |
+|note            |string           |メモ                          |
+|params          |Array.\<number\> |能力値変化量                   |
+|price           |number           |基本設定:価格                  |
+|wtypeId         |number           |基本設定:武器タイプ             |
