@@ -20,3 +20,12 @@ Tilesets.json の構造
   .
 ]
 ```
+
+|項目          |型               |説明                         |
+|-------------|-----------------|-----------------------------|
+|id           |number           |タイルセットのID                 |
+|flags        |Array.\<number\> |                 |
+|mode         |number           |                 |
+|name         |string           |                 |
+|note         |string           |                 |
+|tilesetNames |Array.\<string\> |                 |
