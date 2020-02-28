@@ -33,21 +33,38 @@ Animations.json の構造
     ],
     "name": "打撃/物理",
     "position": 1,
-    "timings": [{
-      "flashColor": [255, 255, 255, 255],
-      "flashDuration": 2,
-      "flashScope": 1,
-      "frame": 0,
-      "se": {
-        "name": "Blow3",
-        "pan": 0,
-        "pitch": 100,
-        "volume": 90
-      }
-    }]
+    "timings": [
+      {
+        "flashColor": [255, 255, 255, 255],
+        "flashDuration": 2,
+        "flashScope": 1,
+        "frame": 0,
+        "se": {
+          "name": "Blow3",
+          "pan": 0,
+          "pitch": 100,
+          "volume": 90
+        }
+      },
+      .
+      .
+      .
+    ]
   },
   .
   .
   .
 ]
 ```
+
+|項目            |型               |説明                         |
+|---------------|-----------------|-----------------------------|
+|id             |number           |アニメーションのID               |
+|animation1Hue  |number           |               |
+|animation1Name |string           |               |
+|animation2Hue  |number           |               |
+|animation2Name |string           |               |
+|frames         |Array.\<Array.\<Array.\<number\>\>\> |               |
+|name           |string           |               |
+|position       |number           |               |
+|timings        |Array.\<object\>  |               |
