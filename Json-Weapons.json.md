@@ -1,5 +1,9 @@
 Weapons.json の構造
 
+- データベースの武器のデータ
+- data/Weapons.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -29,5 +33,3 @@ Weapons.json の構造
   .
 ]
 ```
-
-- data/Weapons.json に配置されている
