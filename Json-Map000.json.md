@@ -1,5 +1,7 @@
 Map[3桁の数値].json の構造
 
+- data/Map[3桁の数値].json に配置されている
+
 ```js
 {
   "autoplayBgm": false,
@@ -45,4 +47,29 @@ Map[3桁の数値].json の構造
 }
 ```
 
-- data/Map[3桁の数値].json に配置されている
+|項目              |型               |説明                         |
+|-----------------|-----------------|-----------------------------|
+|autoplayBgm      |boolean          |                     |
+|autoplayBgs      |boolean          |                     |
+|battleback1Name  |string           |                     |
+|battleback2Name  |string           |                     |
+|bgm              |object           |                     |
+|bgs              |object           |                     |
+|disableDashing   |boolean          |                     |
+|displayName      |string           |                     |
+|encounterList    |Array            |                     |
+|encounterStep    |number           |                     |
+|height           |number           |                     |
+|note             |string           |                     |
+|parallaxLoopX    |boolean          |                     |
+|parallaxLoopY    |boolean          |                     |
+|parallaxName     |string           |                     |
+|parallaxShow     |boolean          |                     |
+|parallaxSx       |number           |                     |
+|parallaxSy       |number           |                     |
+|scrollType       |number           |                     |
+|specifyBattleback|boolean          |                     |
+|tilesetId        |number           |                     |
+|width            |number           |                     |
+|data             |Array.\<number\> |                     |
+|events           |Array.\<object\> |                     |
