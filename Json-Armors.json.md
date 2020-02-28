@@ -12,11 +12,16 @@ Armors.json の構造
     "atypeId": 5,
     "description": "",
     "etypeId": 2,
-    "traits": [{
-      "code": 22,
-      "dataId": 1,
-      "value": 0
-    }],
+    "traits": [
+      {
+        "code": 22,
+        "dataId": 1,
+        "value": 0
+      },
+      .
+      .
+      .
+    ],
     "iconIndex": 128,
     "name": "盾",
     "note": "",
@@ -28,3 +33,16 @@ Armors.json の構造
   .
 ]
 ```
+
+|項目             |型               |説明                         |
+|----------------|-----------------|-----------------------------|
+|id              |number           |防具のID                      |
+|atypeId         |number           |                      |
+|description     |string           |                      |
+|etypeId         |number           |                      |
+|traits          |Array.\<object\> |                      |
+|iconIndex       |number           |                      |
+|name            |string           |                      |
+|note            |string           |                      |
+|params          |Array.\<number\> |                      |
+|price           |number           |                      |
