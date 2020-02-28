@@ -47,3 +47,28 @@ Skills.json の構造
   .
 ]
 ```
+
+|項目             |型               |説明                         |
+|----------------|-----------------|-----------------------------|
+|id              |number           |スキルのID                    |
+|animationId     |number           |スキルのID                    |
+|damage          |object           |スキルのID                    |
+|description     |string           |スキルのID                    |
+|effects         |Array.\<object\> |スキルのID                    |
+|hitType         |number           |スキルのID                    |
+|iconIndex       |number           |スキルのID                    |
+|message1        |string           |スキルのID                    |
+|message2        |string           |スキルのID                    |
+|mpCost          |number           |スキルのID                    |
+|name            |string           |スキルのID                    |
+|note            |string           |スキルのID                    |
+|occasion        |number           |スキルのID                    |
+|repeats         |number           |スキルのID                    |
+|requiredWtypeId1|number           |スキルのID                    |
+|requiredWtypeId2|number           |スキルのID                    |
+|scope           |number           |スキルのID                    |
+|speed           |number           |スキルのID                    |
+|stypeId         |number           |スキルのID                    |
+|successRate     |number           |スキルのID                    |
+|tpCost          |number           |スキルのID                    |
+|tpGain          |number           |スキルのID                    |
