@@ -1,5 +1,9 @@
 Troops.json の構造
 
+- データベースの敵グループのデータ
+- data/Troops.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -45,5 +49,3 @@ Troops.json の構造
   .
 ]
 ```
-
-- data/Troops.json に配置されている
