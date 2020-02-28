@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+Scene_Item と Scene_Skill の親クラス
+
 定義場所: rpg_scenes.js
 
 **クラスの属性**
@@ -11,4 +13,22 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[create](#create)||
+|[createActorWindow](#createActorWindow)||
+|[item](#item)||
+|[user](#user)||
+|[isCursorLeft](#isCursorLeft)||
+|[showSubWindow](#showSubWindow)||
+|[hideSubWindow](#hideSubWindow)||
+|[onActorOk](#onActorOk)||
+|[onActorCancel](#onActorCancel)||
+|[determineItem](#determineItem)||
+|[useItem](#useItem)||
+|[activateItemWindow](#activateItemWindow)||
+|[itemTargetActors](#itemTargetActors)||
+|[canUse](#canUse)||
+|[isItemEffectsValid](#isItemEffectsValid)||
+|[applyItem](#applyItem)||
+|[checkCommonEvent](#checkCommonEvent)||
 
