@@ -2,4 +2,17 @@
 
 (ver.1.6.2)
 
+用語とメッセージを扱う
+
 定義場所: rpg_managers.js
+
+
+## メソッド
+
+|名前|説明|
+|-|-|
+|[basic](#basic)||
+|[param](#param)||
+|[command](#command)||
+|[message](#message)||
+|[getter](#getter)||
