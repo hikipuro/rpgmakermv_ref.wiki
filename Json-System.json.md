@@ -346,3 +346,52 @@ System.json の構造
   "windowTone": [0, 0, 0, 0]
 }
 ```
+
+|項目              |型               |説明                         |
+|-----------------|-----------------|-----------------------------|
+|airship          |object           |               |
+|armorTypes       |Array.\<string\> |               |
+|attackMotions    |Array.\<object\> |               |
+|battleBgm        |object           |               |
+|battleback1Name  |string           |               |
+|battleback2Name  |string           |               |
+|battlerHue       |number           |               |
+|battlerName      |string           |               |
+|boat             |object           |               |
+|currencyUnit     |string           |               |
+|defeatMe         |object           |               |
+|editMapId        |number           |               |
+|elements         |Array.\<string\> |               |
+|equipTypes       |Array.\<string\> |               |
+|gameTitle        |string           |               |
+|gameoverMe       |object           |               |
+|locale           |string           |               |
+|magicSkills      |Array.\<number\> |               |
+|menuCommands     |Array            |               |
+|optDisplayTp     |boolean          |               |
+|optDrawTitle     |boolean          |               |
+|optExtraExp      |boolean          |               |
+|optFloorDeath    |boolean          |               |
+|optFollowers     |boolean          |               |
+|optSideView      |boolean          |               |
+|optSlipDeath     |boolean          |               |
+|optTransparent   |boolean          |               |
+|partyMembers     |Array.\<number\> |               |
+|ship             |object           |               |
+|skillTypes       |Array.\<string\> |               |
+|sounds           |Array.\<object\> |               |
+|startMapId       |number           |               |
+|startX           |number           |               |
+|startY           |number           |               |
+|switches         |Array.\<string\> |               |
+|terms            |object           |               |
+|testBattlers     |Array.\<object\> |               |
+|testTroopId      |number           |               |
+|title1Name       |string           |               |
+|title2Name       |string           |               |
+|titleBgm         |object           |               |
+|variables        |Array.\<string\> |               |
+|versionId        |number           |               |
+|victoryMe        |object           |               |
+|weaponTypes      |Array.\<string\> |               |
+|windowTone       |Array.\<number\> |               |
