@@ -6,6 +6,9 @@
 
 定義場所: rpg_objects.js
 
+**クラスの属性**
+- 継承元: [Game_Character](Classes-Game_Character)
+
 
 ## メソッド
 
