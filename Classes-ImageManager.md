@@ -4,6 +4,9 @@
 
 定義場所: rpg_managers.js
 
+**クラスの属性**
+- Static クラス
+
 
 ## メソッド
 
