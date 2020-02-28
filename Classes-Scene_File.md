@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+Scene_Save と Scene_Load の親クラス
+
 定義場所: rpg_scenes.js
 
 **クラスの属性**
@@ -11,4 +13,15 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[create](#create)||
+|[start](#start)||
+|[savefileId](#savefileId)||
+|[createHelpWindow](#createHelpWindow)||
+|[createListWindow](#createListWindow)||
+|[mode](#mode)||
+|[activateListWindow](#activateListWindow)||
+|[helpWindowText](#helpWindowText)||
+|[firstSavefileIndex](#firstSavefileIndex)||
+|[onSavefileOk](#onSavefileOk)||
 
