@@ -1,5 +1,9 @@
 Classes.json の構造
 
+- データベースの職業のデータ
+- data/Classes.json に配置されている
+- インデックス 0 の項目は null (1 から始まる)
+
 ```js
 [
   null,
@@ -29,7 +33,10 @@ Classes.json の構造
     "name": "勇者",
     "note": "",
     "params": [
-      [1,]
+      [1, 450, 500, ...],
+      .
+      .
+      .
     ]
   },
   .
@@ -38,8 +45,15 @@ Classes.json の構造
 ]
 ```
 
-- データベースの職業タブのデータ
-- data/Classes.json に配置されている
-
 - expParams: 経験値曲線
 - traits: 
+
+|項目            |型                         |説明                         |
+|---------------|---------------------------|-----------------------------|
+|id             |number                     |職業のID                      |
+|expParams      |Array.\<number\>           |経験値曲線                    |
+|traits         |Array.\<object\>           |特徴                         |
+|learnings      |Array.\<object\>           |習得するスキル                  |
+|name           |string                     |名前                         |
+|note           |string                     |メモ                          |
+|params         |Array.\<Array.\<number\>\> |能力値曲線                    |
