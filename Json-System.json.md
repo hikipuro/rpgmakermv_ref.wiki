@@ -1,5 +1,8 @@
 System.json の構造
 
+- データベースのシステム・タイプ・用語のデータ
+- data/System.json に配置されている
+
 ```js
 {
   "airship": {
@@ -343,5 +346,3 @@ System.json の構造
   "windowTone": [0, 0, 0, 0]
 }
 ```
-
-- data/System.json に配置されている
