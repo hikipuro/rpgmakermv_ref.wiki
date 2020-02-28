@@ -1,5 +1,8 @@
 $plugins の構造
 
+- プラグイン管理のデータ
+- js/plugins.js に配置されている
+
 ```js
 [
   {
@@ -26,5 +29,3 @@ $plugins の構造
 |status     |boolean |プラグイン有効: true, 無効: false|
 |description|string  |プラグインの説明                 |
 |parameters |object  |プラグインの設定内容              |
-
-- js/plugins.js に配置されている
