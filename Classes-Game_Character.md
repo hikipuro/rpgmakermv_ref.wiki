@@ -6,6 +6,9 @@ Game_Player, Game_Follower, GameVehicle, Game_Event の親クラス
 
 定義場所: rpg_objects.js
 
+**クラスの属性**
+- 継承元: [Game_CharacterBase](Classes-Game_CharacterBase)
+
 
 ## メソッド
 
