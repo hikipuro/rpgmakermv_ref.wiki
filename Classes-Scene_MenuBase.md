@@ -11,4 +11,14 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[create](#create)||
+|[actor](#actor)||
+|[updateActor](#updateActor)||
+|[createBackground](#createBackground)||
+|[setBackgroundOpacity](#setBackgroundOpacity)||
+|[createHelpWindow](#createHelpWindow)||
+|[nextActor](#nextActor)||
+|[previousActor](#previousActor)||
+|[onActorChange](#onActorChange)||
 
