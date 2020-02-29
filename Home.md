@@ -23,6 +23,12 @@ RPGツクールMVのAPIを紹介します (非公式)。
 
 検索結果画面の左のメニューから "Wikis" を選ぶと Wiki の検索結果が表示されます。
 
+## Wiki 全体のダウンロード
+
+右のメニューの、 "Clone this wiki locally" の URL を git clone するとダウンロードできます。
+
+全てのページが Markdown 形式で記述されています。
+
 ## その他
 
 書き間違い等を見つけたかたは、 [Issues](//github.com/hikipuro/rpgmakermv_ref/issues) のページで教えていただけると助かります。
