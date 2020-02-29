@@ -26,7 +26,7 @@
 |[isReady](#isReady)                            ||
 |[isGameFontLoaded](#isGameFontLoaded)          ||
 |[start](#start)                                ||
-|[updateDocumentTitle](#updateDocumentTitle)    ||
+|[updateDocumentTitle](#updateDocumentTitle)    |ページのタイトルを更新する|
 |[checkPlayerLocation](#checkPlayerLocation)    ||
 
 
