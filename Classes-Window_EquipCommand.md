@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+装備画面のコマンド選択
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,8 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[maxCols](#maxCols)||
+|[makeCommandList](#makeCommandList)||
 
