@@ -30,3 +30,100 @@
 |[onFormationOk](#onFormationOk)||
 |[onFormationCancel](#onFormationCancel)||
 
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### create
+
+定義: create()
+
+***
+
+### start
+
+定義: start()
+
+***
+
+### createCommandWindow
+
+定義: createCommandWindow()
+
+***
+
+### createGoldWindow
+
+定義: createGoldWindow()
+
+***
+
+### createStatusWindow
+
+定義: createStatusWindow()
+
+***
+
+### commandItem
+
+定義: commandItem()
+
+***
+
+### commandPersonal
+
+定義: commandPersonal()
+
+***
+
+### commandFormation
+
+定義: commandFormation()
+
+***
+
+### commandOptions
+
+定義: commandOptions()
+
+***
+
+### commandSave
+
+定義: commandSave()
+
+***
+
+### commandGameEnd
+
+定義: commandGameEnd()
+
+***
+
+### onPersonalOk
+
+定義: onPersonalOk()
+
+***
+
+### onPersonalCancel
+
+定義: onPersonalCancel()
+
+***
+
+### onFormationOk
+
+定義: onFormationOk()
+
+***
+
+### onFormationCancel
+
+定義: onFormationCancel()
+
+
