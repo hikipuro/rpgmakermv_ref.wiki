@@ -11,4 +11,12 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[onRemoveAsAChild](#onRemoveAsAChild)||
+|[move](#move)||
+|[update](#update)||
+|[renderCanvas](#renderCanvas)||
+|[_canvasClearWindowRect](#_canvasClearWindowRect)||
+|[renderWebGL](#renderWebGL)||
+|[_maskWindow](#_maskWindow)||
 
