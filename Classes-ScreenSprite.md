@@ -11,4 +11,9 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[ScreenSprite.warnYep](#ScreenSprite.warnYep)||
+|[setBlack](#setBlack)||
+|[setWhite](#setWhite)||
+|[setColor](#setColor)||
 
