@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [PIXI.extras.PictureTilingSprite](Classes-PIXI.extras.PictureTilingSprite)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
