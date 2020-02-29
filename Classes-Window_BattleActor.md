@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+戦闘画面の選択されたアクターの表示
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,8 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[show](#show)||
+|[hide](#hide)||
+|[select](#select)||
+|[actor](#actor)||
