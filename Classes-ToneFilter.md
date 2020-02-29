@@ -11,4 +11,7 @@
 
 |名前|説明|
 |-|-|
+|[adjustHue](#adjustHue)||
+|[adjustSaturation](#adjustSaturation)||
+|[adjustTone](#adjustTone)||
 
