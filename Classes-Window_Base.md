@@ -14,10 +14,6 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)||
-|[Window_Base._iconWidth](#Window_Base._iconWidth)||
-|[Window_Base._iconHeight](#Window_Base._iconHeight)||
-|[Window_Base._faceWidth](#Window_Base._faceWidth)||
-|[Window_Base._faceHeight](#Window_Base._faceHeight)||
 |[lineHeight](#lineHeight)||
 |[standardFontFace](#standardFontFace)||
 |[standardFontSize](#standardFontSize)||
