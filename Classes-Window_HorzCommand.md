@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+水平方向のコマンドの付いたウインドウ
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,7 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[numVisibleRows](#numVisibleRows)||
+|[maxCols](#maxCols)||
+|[itemTextAlign](#itemTextAlign)||
