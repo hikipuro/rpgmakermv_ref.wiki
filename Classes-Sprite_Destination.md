@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+タッチ入力の行き先の場所を表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,9 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[update](#update)||
+|[createBitmap](#createBitmap)||
+|[updatePosition](#updatePosition)||
+|[updateAnimation](#updateAnimation)||
 
