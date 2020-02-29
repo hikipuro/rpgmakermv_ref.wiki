@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+装備画面のパラメータ変化
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,16 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[windowHeight](#windowHeight)||
+|[numVisibleRows](#numVisibleRows)||
+|[setActor](#setActor)||
+|[refresh](#refresh)||
+|[setTempActor](#setTempActor)||
+|[drawItem](#drawItem)||
+|[drawParamName](#drawParamName)||
+|[drawCurrentParam](#drawCurrentParam)||
+|[drawRightArrow](#drawRightArrow)||
+|[drawNewParam](#drawNewParam)||
 
