@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+アニメーションの表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,32 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[initMembers](#initMembers)||
+|[setup](#setup)||
+|[remove](#remove)||
+|[setupRate](#setupRate)||
+|[setupDuration](#setupDuration)||
+|[update](#update)||
+|[updateFlash](#updateFlash)||
+|[updateScreenFlash](#updateScreenFlash)||
+|[absoluteX](#absoluteX)||
+|[absoluteY](#absoluteY)||
+|[updateHiding](#updateHiding)||
+|[isPlaying](#isPlaying)||
+|[loadBitmaps](#loadBitmaps)||
+|[isReady](#isReady)||
+|[createSprites](#createSprites)||
+|[createCellSprites](#createCellSprites)||
+|[createScreenFlashSprite](#createScreenFlashSprite)||
+|[updateMain](#updateMain)||
+|[updatePosition](#updatePosition)||
+|[updateFrame](#updateFrame)||
+|[currentFrameIndex](#currentFrameIndex)||
+|[updateAllCellSprites](#updateAllCellSprites)||
+|[updateCellSprite](#updateCellSprite)||
+|[processTimingData](#processTimingData)||
+|[startFlash](#startFlash)||
+|[startScreenFlash](#startScreenFlash)||
+|[startHiding](#startHiding)||
 
