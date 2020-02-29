@@ -11,4 +11,14 @@
 
 |名前|説明|
 |-|-|
+|[stringify](#stringify)||
+|[_restoreCircularReference](#_restoreCircularReference)||
+|[parse](#parse)||
+|[_linkCircularReference](#_linkCircularReference)||
+|[_cleanMetadata](#_cleanMetadata)||
+|[makeDeepCopy](#makeDeepCopy)||
+|[_encode](#_encode)||
+|[_decode](#_decode)||
+|[_getConstructorName](#_getConstructorName)||
+|[_resetPrototype](#_resetPrototype)||
 
