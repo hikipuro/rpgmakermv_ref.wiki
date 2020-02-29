@@ -11,4 +11,17 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[update](#update)||
+|[_createBitmaps](#_createBitmaps)||
+|[_createDimmer](#_createDimmer)||
+|[_updateDimmer](#_updateDimmer)||
+|[_updateAllSprites](#_updateAllSprites)||
+|[_addSprite](#_addSprite)||
+|[_removeSprite](#_removeSprite)||
+|[_updateSprite](#_updateSprite)||
+|[_updateRainSprite](#_updateRainSprite)||
+|[_updateStormSprite](#_updateStormSprite)||
+|[_updateSnowSprite](#_updateSnowSprite)||
+|[_rebornSprite](#_rebornSprite)||
 
