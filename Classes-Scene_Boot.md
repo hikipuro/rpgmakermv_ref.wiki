@@ -27,7 +27,7 @@
 |[isGameFontLoaded](#isGameFontLoaded)          ||
 |[start](#start)                                ||
 |[updateDocumentTitle](#updateDocumentTitle)    |ページのタイトルを更新する|
-|[checkPlayerLocation](#checkPlayerLocation)    ||
+|[checkPlayerLocation](#checkPlayerLocation)    |プレイヤーの初期位置がセットされているか確認|
 
 ***
 
@@ -86,3 +86,7 @@ document.title = $dataSystem.gameTitle;
 ### checkPlayerLocation
 
 定義: checkPlayerLocation()
+
+プレイヤーの初期位置がセットされているか確認
+
+初期位置がセットされていない場合、例外を投げる
