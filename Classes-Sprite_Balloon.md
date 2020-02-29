@@ -18,7 +18,8 @@
 |[loadBitmap](#loadBitmap)||
 |[setup](#setup)||
 |[update](#update)||
-|[animationWait](#animationWait)||
-|[updateIcon](#updateIcon)||
 |[updateFrame](#updateFrame)||
-
+|[speed](#speed)||
+|[waitTime](#waitTime)||
+|[frameIndex](#frameIndex)||
+|[isPlaying](#isPlaying)||
