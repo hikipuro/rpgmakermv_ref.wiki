@@ -8,4 +8,9 @@
 
 |名前|説明|
 |-|-|
+|[checkTTL](#checkTTL)||
+|[getItem](#getItem)||
+|[clear](#clear)||
+|[setItem](#setItem)||
+|[update](#update)||
 
