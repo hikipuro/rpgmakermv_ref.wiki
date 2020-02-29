@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+イベントコマンドの選択肢
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,20 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[start](#start)||
+|[selectDefault](#selectDefault)||
+|[updatePlacement](#updatePlacement)||
+|[updateBackground](#updateBackground)||
+|[windowWidth](#windowWidth)||
+|[numVisibleRows](#numVisibleRows)||
+|[maxChoiceWidth](#maxChoiceWidth)||
+|[textWidthEx](#textWidthEx)||
+|[contentsHeight](#contentsHeight)||
+|[makeCommandList](#makeCommandList)||
+|[drawItem](#drawItem)||
+|[isCancelEnabled](#isCancelEnabled)||
+|[isOkTriggered](#isOkTriggered)||
+|[callOkHandler](#callOkHandler)||
+|[callCancelHandler](#callCancelHandler)||
 
