@@ -14,8 +14,6 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)||
-|[Window_MenuCommand._lastCommandSymbol](#Window_MenuCommand._lastCommandSymbol)||
-|[Window_MenuCommand.initCommandPosition](#Window_MenuCommand.initCommandPosition)||
 |[windowWidth](#windowWidth)||
 |[numVisibleRows](#numVisibleRows)||
 |[makeCommandList](#makeCommandList)||
