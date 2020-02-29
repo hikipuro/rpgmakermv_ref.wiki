@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+スキル画面のスキル使用者のステータス
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,7 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[setActor](#setActor)||
+|[refresh](#refresh)||
 
