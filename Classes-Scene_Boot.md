@@ -106,7 +106,9 @@
 
 ページのタイトルを更新する
 
+```js
 document.title = $dataSystem.gameTitle;
+```
 
 ***
 
