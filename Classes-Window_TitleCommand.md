@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+タイトル画面のニューゲーム、コンティニュー選択
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,12 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[initCommandPosition](#initCommandPosition)||
+|[windowWidth](#windowWidth)||
+|[updatePlacement](#updatePlacement)||
+|[makeCommandList](#makeCommandList)||
+|[isContinueEnabled](#isContinueEnabled)||
+|[processOk](#processOk)||
+|[selectLast](#selectLast)||
 
