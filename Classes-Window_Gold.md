@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+パーティのゴールド表示
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,11 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[windowHeight](#windowHeight)||
+|[refresh](#refresh)||
+|[value](#value)||
+|[currencyUnit](#currencyUnit)||
+|[open](#open)||
 
