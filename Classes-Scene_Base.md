@@ -37,3 +37,141 @@
 |[fadeOutAll](#fadeOutAll)||
 |[fadeSpeed](#fadeSpeed)||
 |[slowFadeSpeed](#slowFadeSpeed)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### attachReservation
+
+定義: attachReservation()
+
+***
+
+### detachReservation
+
+定義: detachReservation()
+
+***
+
+### create
+
+定義: create()
+
+***
+
+### isActive
+
+定義: isActive()
+
+***
+
+### isReady
+
+定義: isReady()
+
+***
+
+### start
+
+定義: start()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### stop
+
+定義: stop()
+
+***
+
+### isBusy
+
+定義: isBusy()
+
+***
+
+### terminate
+
+定義: terminate()
+
+***
+
+### createWindowLayer
+
+定義: createWindowLayer()
+
+***
+
+### addWindow
+
+定義: addWindow()
+
+***
+
+### startFadeIn
+
+定義: startFadeIn()
+
+***
+
+### startFadeOut
+
+定義: startFadeOut()
+
+***
+
+### createFadeSprite
+
+定義: createFadeSprite()
+
+***
+
+### updateFade
+
+定義: updateFade()
+
+***
+
+### updateChildren
+
+定義: updateChildren()
+
+***
+
+### popScene
+
+定義: popScene()
+
+***
+
+### checkGameover
+
+定義: checkGameover()
+
+***
+
+### fadeOutAll
+
+定義: fadeOutAll()
+
+***
+
+### fadeSpeed
+
+定義: fadeSpeed()
+
+***
+
+### slowFadeSpeed
+
+定義: slowFadeSpeed()
