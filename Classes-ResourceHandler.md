@@ -6,3 +6,12 @@
 
 **クラスの属性**
 - Static クラス
+
+## メソッド
+
+|名前|説明|
+|-|-|
+|[createLoader](#createLoader)||
+|[exists](#exists)||
+|[retry](#retry)||
+
