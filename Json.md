@@ -21,4 +21,5 @@
 |[$plugins](Json-Plugins)                   |プラグイン管理で設定したデータ|
 |[config.rpgsave](Json-config.rpgsave)      |セーブデータの全体の設定|
 |[global.rpgsave](Json-global.rpgsave)      |セーブデータの全体の設定|
+|[file0.rpgsave](Json-file0.rpgsave)        |個別のセーブデータ|
 
