@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+マップ画面のマップ名表示
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,14 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[windowHeight](#windowHeight)||
+|[update](#update)||
+|[updateFadeIn](#updateFadeIn)||
+|[updateFadeOut](#updateFadeOut)||
+|[open](#open)||
+|[close](#close)||
+|[refresh](#refresh)||
+|[drawBackground](#drawBackground)||
 
