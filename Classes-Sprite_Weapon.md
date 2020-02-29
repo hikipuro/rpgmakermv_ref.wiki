@@ -15,10 +15,10 @@
 |-|-|
 |[initialize](#initialize)||
 |[initMembers](#initMembers)||
-|[loadBitmap](#loadBitmap)||
 |[setup](#setup)||
 |[update](#update)||
 |[animationWait](#animationWait)||
-|[updateIcon](#updateIcon)||
+|[updatePattern](#updatePattern)||
+|[loadBitmap](#loadBitmap)||
 |[updateFrame](#updateFrame)||
-
+|[isPlaying](#isPlaying)||
