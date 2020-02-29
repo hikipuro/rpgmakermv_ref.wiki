@@ -11,4 +11,18 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[_renderCanvas_PIXI](#_renderCanvas_PIXI)||
+|[_renderWebGL_PIXI](#_renderWebGL_PIXI)||
+|[_renderCanvas](#_renderCanvas)||
+|[_renderWebGL](#_renderWebGL)||
+|[update](#update)||
+|[move](#move)||
+|[setFrame](#setFrame)||
+|[updateTransform](#updateTransform)||
+|[updateTransformTS](#updateTransformTS)||
+|[_onBitmapLoad](#_onBitmapLoad)||
+|[_refresh](#_refresh)||
+|[_speedUpCustomBlendModes](#_speedUpCustomBlendModes)||
+|[_renderWebGL](#_renderWebGL)||
 
