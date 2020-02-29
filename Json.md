@@ -19,3 +19,6 @@
 |[Map000.json](Json-Map000.json)            ||
 |[Event.json](Json-Event.json)              ||
 |[$plugins](Json-Plugins)                   |プラグイン管理で設定したデータ|
+|[config.rpgsave](Json-config.rpgsave)      |セーブデータの全体の設定|
+|[global.rpgsave](Json-global.rpgsave)      |セーブデータの全体の設定|
+
