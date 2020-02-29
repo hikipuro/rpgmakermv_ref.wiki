@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+戦闘画面のアクターのコマンド表示
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,15 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[numVisibleRows](#numVisibleRows)||
+|[makeCommandList](#makeCommandList)||
+|[addAttackCommand](#addAttackCommand)||
+|[addSkillCommands](#addSkillCommands)||
+|[addGuardCommand](#addGuardCommand)||
+|[addItemCommand](#addItemCommand)||
+|[setup](#setup)||
+|[processOk](#processOk)||
+|[selectLast](#selectLast)||
 
