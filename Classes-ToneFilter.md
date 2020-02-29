@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [PIXI.filters.ColorMatrixFilter](Classes-PIXI.filters.ColorMatrixFilter)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
