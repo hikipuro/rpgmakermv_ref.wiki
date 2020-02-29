@@ -10,12 +10,16 @@ RPGツクールMVのAPIを紹介します (非公式)。
 - [グローバル変数一覧](GlobalVariables)
 - [JSONデータ一覧](Json)
 - [拡張メソッド一覧](ExtensionMethods)
-
 - [フォルダ構成](System-Folders)
 - [ライブラリ一覧](Libraries)
 - [システム画像一覧](System-Images)
 - [起動時の処理](Boot)
 
+## Wiki 内の検索
+
+当 Wiki 内を検索するには、画面左上の Github の検索ボックスへ次のように入力してください。
+
+- repo:hikipuro/rpgmakermv_ref (検索したい単語等)
 
 ## その他
 
