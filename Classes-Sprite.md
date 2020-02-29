@@ -11,4 +11,21 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[update](#update)||
+|[move](#move)||
+|[setFrame](#setFrame)||
+|[getBlendColor](#getBlendColor)||
+|[setBlendColor](#setBlendColor)||
+|[getColorTone](#getColorTone)||
+|[setColorTone](#setColorTone)||
+|[_onBitmapLoad](#_onBitmapLoad)||
+|[_refresh](#_refresh)||
+|[_isInBitmapRect](#_isInBitmapRect)||
+|[_needsTint](#_needsTint)||
+|[_createTinter](#_createTinter)||
+|[_executeTint](#_executeTint)||
+|[_renderCanvas](#_renderCanvas)||
+|[_speedUpCustomBlendModes](#_speedUpCustomBlendModes)||
+|[_renderWebGL](#_renderWebGL)||
 
