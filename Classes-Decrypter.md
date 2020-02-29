@@ -11,4 +11,12 @@
 
 |名前|説明|
 |-|-|
+|[checkImgIgnore](#checkImgIgnore)||
+|[decryptImg](#decryptImg)||
+|[decryptHTML5Audio](#decryptHTML5Audio)||
+|[cutArrayHeader](#cutArrayHeader)||
+|[decryptArrayBuffer](#decryptArrayBuffer)||
+|[createBlobUrl](#createBlobUrl)||
+|[extToEncryptExt](#extToEncryptExt)||
+|[readEncryptionkey](#readEncryptionkey)||
 
