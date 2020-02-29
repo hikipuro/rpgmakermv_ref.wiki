@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+キャラクタの表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,34 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[initMembers](#initMembers)||
+|[setCharacter](#setCharacter)||
+|[update](#update)||
+|[updateVisibility](#updateVisibility)||
+|[isTile](#isTile)||
+|[tilesetBitmap](#tilesetBitmap)||
+|[updateBitmap](#updateBitmap)||
+|[isImageChanged](#isImageChanged)||
+|[setTileBitmap](#setTileBitmap)||
+|[setCharacterBitmap](#setCharacterBitmap)||
+|[updateFrame](#updateFrame)||
+|[updateTileFrame](#updateTileFrame)||
+|[updateCharacterFrame](#updateCharacterFrame)||
+|[characterBlockX](#characterBlockX)||
+|[characterBlockY](#characterBlockY)||
+|[characterPatternX](#characterPatternX)||
+|[characterPatternY](#characterPatternY)||
+|[patternWidth](#patternWidth)||
+|[patternHeight](#patternHeight)||
+|[updateHalfBodySprites](#updateHalfBodySprites)||
+|[createHalfBodySprites](#createHalfBodySprites)||
+|[updatePosition](#updatePosition)||
+|[updateAnimation](#updateAnimation)||
+|[updateOther](#updateOther)||
+|[setupAnimation](#setupAnimation)||
+|[setupBalloon](#setupBalloon)||
+|[startBalloon](#startBalloon)||
+|[updateBalloon](#updateBalloon)||
+|[endBalloon](#endBalloon)||
+|[isBalloonPlaying](#isBalloonPlaying)||
