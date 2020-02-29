@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+ボタンの表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,16 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[update](#update)||
+|[updateFrame](#updateFrame)||
+|[setColdFrame](#setColdFrame)||
+|[setHotFrame](#setHotFrame)||
+|[setClickHandler](#setClickHandler)||
+|[callClickHandler](#callClickHandler)||
+|[processTouch](#processTouch)||
+|[isActive](#isActive)||
+|[isButtonTouched](#isButtonTouched)||
+|[canvasToLocalX](#canvasToLocalX)||
+|[canvasToLocalY](#canvasToLocalY)||
 
