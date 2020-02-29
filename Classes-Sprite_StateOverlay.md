@@ -20,6 +20,5 @@
 |[update](#update)||
 |[animationWait](#animationWait)||
 |[updatePattern](#updatePattern)||
-|[updateIcon](#updateIcon)||
 |[updateFrame](#updateFrame)||
 
