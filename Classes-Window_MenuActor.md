@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+アイテムとスキルを使用する対象のアクター選択
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,8 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[processOk](#processOk)||
+|[selectLast](#selectLast)||
+|[selectForItem](#selectForItem)||
 
