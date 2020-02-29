@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+オプション画面
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,23 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[windowHeight](#windowHeight)||
+|[updatePlacement](#updatePlacement)||
+|[makeCommandList](#makeCommandList)||
+|[addGeneralOptions](#addGeneralOptions)||
+|[addVolumeOptions](#addVolumeOptions)||
+|[drawItem](#drawItem)||
+|[statusWidth](#statusWidth)||
+|[statusText](#statusText)||
+|[isVolumeSymbol](#isVolumeSymbol)||
+|[booleanStatusText](#booleanStatusText)||
+|[volumeStatusText](#volumeStatusText)||
+|[processOk](#processOk)||
+|[cursorRight](#cursorRight)||
+|[cursorLeft](#cursorLeft)||
+|[volumeOffset](#volumeOffset)||
+|[changeValue](#changeValue)||
+|[getConfigValue](#getConfigValue)||
+|[setConfigValue](#setConfigValue)||
