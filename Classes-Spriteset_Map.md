@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+マップ画面のスプライトセット
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,21 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[createLowerLayer](#createLowerLayer)||
+|[update](#update)||
+|[hideCharacters](#hideCharacters)||
+|[createParallax](#createParallax)||
+|[createTilemap](#createTilemap)||
+|[loadTileset](#loadTileset)||
+|[createCharacters](#createCharacters)||
+|[createShadow](#createShadow)||
+|[createDestination](#createDestination)||
+|[createWeather](#createWeather)||
+|[updateTileset](#updateTileset)||
+|[_canvasReAddParallax](#_canvasReAddParallax)||
+|[updateParallax](#updateParallax)||
+|[updateTilemap](#updateTilemap)||
+|[updateShadow](#updateShadow)||
+|[updateWeather](#updateWeather)||
 
