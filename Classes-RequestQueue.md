@@ -8,4 +8,8 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[enqueue](#enqueue)||
+|[update](#update)||
+|[raisePriority](#raisePriority)||
+|[clear](#clear)||
