@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
