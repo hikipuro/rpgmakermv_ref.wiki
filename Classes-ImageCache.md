@@ -8,4 +8,13 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[add](#add)||
+|[get](#get)||
+|[reserve](#reserve)||
+|[releaseReservation](#releaseReservation)||
+|[_truncateCache](#_truncateCache)||
+|[_mustBeHeld](#_mustBeHeld)||
+|[isReady](#isReady)||
+|[getErrorBitmap](#getErrorBitmap)||
 
