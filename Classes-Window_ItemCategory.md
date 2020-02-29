@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+アイテム画面、ショップ画面でのアイテムのカテゴリ選択
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,9 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[maxCols](#maxCols)||
+|[update](#update)||
+|[makeCommandList](#makeCommandList)||
+|[setItemWindow](#setItemWindow)||
