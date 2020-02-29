@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+アニメーションを表示するためのクラス
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,11 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[update](#update)||
+|[hide](#hide)||
+|[show](#show)||
+|[updateVisibility](#updateVisibility)||
+|[updateAnimationSprites](#updateAnimationSprites)||
+|[startAnimation](#startAnimation)||
+|[isAnimationPlaying](#isAnimationPlaying)||
