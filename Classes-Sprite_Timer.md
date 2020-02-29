@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+タイマーの表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,11 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[createBitmap](#createBitmap)||
+|[update](#update)||
+|[updateBitmap](#updateBitmap)||
+|[redraw](#redraw)||
+|[timerText](#timerText)||
+|[updatePosition](#updatePosition)||
+|[updateVisibility](#updateVisibility)||
