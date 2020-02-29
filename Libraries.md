@@ -16,3 +16,14 @@ RPGツクールMVで使用されているJavaScriptライブラリの一覧
 ## 使用されているフォント
 
 - [M+ 1M](https://github.com/rayshan/mplus-fonts)
+
+## PIXI の設定
+
+rpg_core.js 5495 行目
+
+```js
+PIXI.glCore.VertexArrayObject.FORCE_NATIVE = true;
+PIXI.settings.GC_MODE = PIXI.GC_MODES.AUTO;
+PIXI.tilemap.TileRenderer.SCALE_MODE = PIXI.SCALE_MODES.NEAREST;
+PIXI.tilemap.TileRenderer.DO_CLEAR = true;
+```
