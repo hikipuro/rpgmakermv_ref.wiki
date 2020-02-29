@@ -29,4 +29,60 @@
 |[updateDocumentTitle](#updateDocumentTitle)    |ページのタイトルを更新する|
 |[checkPlayerLocation](#checkPlayerLocation)    ||
 
+***
 
+### initialize
+
+定義: initialize()
+
+***
+
+### create
+
+定義: create()
+
+***
+
+### loadSystemWindowImage
+
+定義: loadSystemWindowImage()
+
+***
+
+### loadSystemImages
+
+定義: loadSystemImages()
+
+***
+
+### isReady
+
+定義: isReady()
+
+***
+
+### isGameFontLoaded
+
+定義: isGameFontLoaded()
+
+***
+
+### start
+
+定義: start()
+
+***
+
+### updateDocumentTitle
+
+定義: updateDocumentTitle()
+
+ページのタイトルを更新する
+
+document.title = $dataSystem.gameTitle;
+
+***
+
+### checkPlayerLocation
+
+定義: checkPlayerLocation()
