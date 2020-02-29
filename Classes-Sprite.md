@@ -6,3 +6,9 @@
 
 **クラスの属性**
 - 継承元: [PIXI.Sprite](Classes-PIXI.Sprite)
+
+## メソッド
+
+|名前|説明|
+|-|-|
+
