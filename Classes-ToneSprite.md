@@ -11,4 +11,8 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[clear](#clear)||
+|[setTone](#setTone)||
+|[_renderCanvas](#_renderCanvas)||
+|[_renderWebGL](#_renderWebGL)||
