@@ -4,3 +4,12 @@
 
 定義場所: rpg_core.js
 
+## メソッド
+
+|名前|説明|
+|-|-|
+|[free](#free)||
+|[allocate](#allocate)||
+|[setTimeToLive](#setTimeToLive)||
+|[isStillAlive](#isStillAlive)||
+|[touch](#touch)||
