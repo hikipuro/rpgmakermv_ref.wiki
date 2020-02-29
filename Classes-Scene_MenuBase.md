@@ -22,3 +22,64 @@
 |[previousActor](#previousActor)||
 |[onActorChange](#onActorChange)||
 
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### create
+
+定義: create()
+
+***
+
+### actor
+
+定義: actor()
+
+***
+
+### updateActor
+
+定義: updateActor()
+
+***
+
+### createBackground
+
+定義: createBackground()
+
+***
+
+### setBackgroundOpacity
+
+定義: setBackgroundOpacity()
+
+***
+
+### createHelpWindow
+
+定義: createHelpWindow()
+
+***
+
+### nextActor
+
+定義: nextActor()
+
+***
+
+### previousActor
+
+定義: previousActor()
+
+***
+
+### onActorChange
+
+定義: onActorChange()
+
+
