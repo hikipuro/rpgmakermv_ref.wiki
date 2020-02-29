@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+ゲームオーバー画面
+
 定義場所: rpg_scenes.js
 
 **クラスの属性**
@@ -11,4 +13,13 @@
 
 |名前|説明|
 |-|-|
-
+|[initialize](#initialize)||
+|[create](#create)||
+|[start](#start)||
+|[update](#update)||
+|[stop](#stop)||
+|[terminate](#terminate)||
+|[playGameoverMusic](#playGameoverMusic)||
+|[createBackground](#createBackground)||
+|[isTriggered](#isTriggered)||
+|[gotoTitle](#gotoTitle)||
