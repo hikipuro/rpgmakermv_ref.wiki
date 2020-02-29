@@ -14,7 +14,7 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[create](#create)||
 |[start](#start)||
 |[update](#update)||
@@ -29,5 +29,96 @@
 |[commandContinue](#commandContinue)||
 |[commandOptions](#commandOptions)||
 |[playTitleMusic](#playTitleMusic)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+コンストラクタから呼ばれる
+***
+
+### create
+
+定義: create()
+
+***
+
+### start
+
+定義: start()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### isBusy
+
+定義: isBusy()
+
+***
+
+### terminate
+
+定義: terminate()
+
+***
+
+### createBackground
+
+定義: createBackground()
+
+***
+
+### createForeground
+
+定義: createForeground()
+
+***
+
+### drawGameTitle
+
+定義: drawGameTitle()
+
+***
+
+### centerSprite
+
+定義: centerSprite()
+
+***
+
+### createCommandWindow
+
+定義: createCommandWindow()
+
+***
+
+### commandNewGame
+
+定義: commandNewGame()
+
+***
+
+### commandContinue
+
+定義: commandContinue()
+
+***
+
+### commandOptions
+
+定義: commandOptions()
+
+***
+
+### playTitleMusic
+
+定義: playTitleMusic()
 
 
