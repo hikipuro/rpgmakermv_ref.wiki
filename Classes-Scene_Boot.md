@@ -95,9 +95,9 @@
 
 シーンの開始
 
-- 戦闘テストで開始された場合は Scene_Battle に移動
-- イベントテストで開始された場合は Scene_Map に移動
-- それ以外の場合は Scene_Title に移動
+- 戦闘テストで開始された場合は [Scene_Battle](Classes-Scene_Battle) に移動
+- イベントテストで開始された場合は [Scene_Map](Classes-Scene_Map) に移動
+- それ以外の場合は [Scene_Title](Classes-Scene_Title) に移動
 
 ***
 
