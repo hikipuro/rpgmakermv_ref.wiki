@@ -20,12 +20,12 @@
 |名前                                            |説明|
 |-----------------------------------------------|-|
 |[initialize](#initialize)                      |初期化|
-|[create](#create)                              ||
-|[loadSystemWindowImage](#loadSystemWindowImage)||
-|[loadSystemImages](#loadSystemImages)          ||
-|[isReady](#isReady)                            ||
-|[isGameFontLoaded](#isGameFontLoaded)          ||
-|[start](#start)                                ||
+|[create](#create)                              |シーンを作成する|
+|[loadSystemWindowImage](#loadSystemWindowImage)|ウインドウ描画用画像をロードする|
+|[loadSystemImages](#loadSystemImages)          |システム画像をロードする|
+|[isReady](#isReady)                            |準備できたか確認|
+|[isGameFontLoaded](#isGameFontLoaded)          |ゲーム内で使用するフォントがロードされているか確認|
+|[start](#start)                                |シーンの開始|
 |[updateDocumentTitle](#updateDocumentTitle)    |ページのタイトルを更新する|
 |[checkPlayerLocation](#checkPlayerLocation)    |プレイヤーの初期位置がセットされているか確認|
 
@@ -35,11 +35,15 @@
 
 定義: initialize()
 
+コンストラクタから呼ばれる
+
 ***
 
 ### create
 
 定義: create()
+
+シーンを作成する
 
 ***
 
@@ -47,11 +51,15 @@
 
 定義: loadSystemWindowImage()
 
+ウインドウ描画用画像をロードする
+
 ***
 
 ### loadSystemImages
 
 定義: loadSystemImages()
+
+システム画像をロードする
 
 ***
 
@@ -59,17 +67,36 @@
 
 定義: isReady()
 
+準備できたか確認
+
+#### 戻り値
+
+- 準備できている場合: true
+- 準備できていない場合: false
+
 ***
 
 ### isGameFontLoaded
 
 定義: isGameFontLoaded()
 
+ゲーム内で使用するフォントがロードされているか確認
+
+#### 戻り値
+
+- ロードされている場合: true
+- ロードされていない場合: false
+
 ***
 
 ### start
 
 定義: start()
+
+シーンの開始
+
+- 戦闘テスト、イベントテストの場合はテストを開始する
+- それ以外の場合はゲームを開始する
 
 ***
 
