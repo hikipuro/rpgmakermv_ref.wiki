@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+Spriteset_Map と Spriteset_Battle の親クラス
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,20 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[createLowerLayer](#createLowerLayer)||
+|[createUpperLayer](#createUpperLayer)||
+|[update](#update)||
+|[createBaseSprite](#createBaseSprite)||
+|[createToneChanger](#createToneChanger)||
+|[createWebGLToneChanger](#createWebGLToneChanger)||
+|[createCanvasToneChanger](#createCanvasToneChanger)||
+|[createPictures](#createPictures)||
+|[createTimer](#createTimer)||
+|[createScreenSprites](#createScreenSprites)||
+|[updateScreenSprites](#updateScreenSprites)||
+|[updateToneChanger](#updateToneChanger)||
+|[updateWebGLToneChanger](#updateWebGLToneChanger)||
+|[updateCanvasToneChanger](#updateCanvasToneChanger)||
+|[updatePosition](#updatePosition)||
 
