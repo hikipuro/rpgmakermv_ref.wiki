@@ -11,4 +11,13 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[create](#create)||
+|[createRangeWindow](#createRangeWindow)||
+|[createEditWindow](#createEditWindow)||
+|[createDebugHelpWindow](#createDebugHelpWindow)||
+|[onRangeOk](#onRangeOk)||
+|[onEditCancel](#onEditCancel)||
+|[refreshHelpWindow](#refreshHelpWindow)||
+|[helpText](#helpText)||
 
