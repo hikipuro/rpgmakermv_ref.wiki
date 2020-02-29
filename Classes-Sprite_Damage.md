@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+ダメージのポップアップ表示
+
 定義場所: rpg_sprites.js
 
 **クラスの属性**
@@ -11,4 +13,17 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[setup](#setup)||
+|[setupCriticalEffect](#setupCriticalEffect)||
+|[digitWidth](#digitWidth)||
+|[digitHeight](#digitHeight)||
+|[createMiss](#createMiss)||
+|[createDigits](#createDigits)||
+|[createChildSprite](#createChildSprite)||
+|[update](#update)||
+|[updateChild](#updateChild)||
+|[updateFlash](#updateFlash)||
+|[updateOpacity](#updateOpacity)||
+|[isPlaying](#isPlaying)||
 
