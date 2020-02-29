@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+戦闘画面の最初のパーティ全体のコマンド表示 (戦闘・逃げる)
+
 定義場所: rpg_windows.js
 
 **クラスの属性**
@@ -11,4 +13,9 @@
 
 |名前|説明|
 |-|-|
+|[initialize](#initialize)||
+|[windowWidth](#windowWidth)||
+|[numVisibleRows](#numVisibleRows)||
+|[makeCommandList](#makeCommandList)||
+|[setup](#setup)||
 
