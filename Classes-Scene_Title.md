@@ -15,7 +15,7 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[create](#create)||
+|[create](#create)|シーンを作成する|
 |[start](#start)||
 |[update](#update)||
 |[isBusy](#isBusy)||
@@ -36,12 +36,23 @@
 
 定義: initialize()
 
-コンストラクタから呼ばれる
+初期化。コンストラクタから呼ばれる
+
 ***
 
 ### create
 
 定義: create()
+
+シーンを作成する
+
+```js
+Scene_Base.prototype.create.call(this);
+this.createBackground();
+this.createForeground();
+this.createWindowLayer();
+this.createCommandWindow();
+```
 
 ***
 
