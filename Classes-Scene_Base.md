@@ -13,10 +13,10 @@
 
 |名前                 |型       |初期値                    |説明|
 |--------------------|---------|-------------------------|-|
-|_active             |boolean  |false                    ||
-|_fadeSign           |number   |0                        ||
-|_fadeDuration       |number   |0                        ||
-|_fadeSprite         |         |null                     ||
+|_active             |boolean  |false                    |シーンがアクティブかどうか|
+|_fadeSign           |number   |0                        |フェードイン・アウトの方向 (フェードイン: 1, フェードアウト: -1)|
+|_fadeDuration       |number   |0                        |フェードイン・アウトの残り時間 (フレーム数)|
+|_fadeSprite         |[ScreenSprite](Classes-ScreenSprite)|null|フェードイン・アウトで使用するスプライト|
 |_imageReservationId |number   |Utils.generateRuntimeId()||
 
 ## メソッド
@@ -36,8 +36,8 @@
 |[terminate](#terminate)|シーンを終了する|
 |[createWindowLayer](#createWindowLayer)|ウインドウレイヤーを作成する|
 |[addWindow](#addWindow)|ウインドウを追加する|
-|[startFadeIn](#startFadeIn)||
-|[startFadeOut](#startFadeOut)||
+|[startFadeIn](#startFadeIn)|画面をフェードイン|
+|[startFadeOut](#startFadeOut)|画面をフェードアウト|
 |[createFadeSprite](#createFadeSprite)||
 |[updateFade](#updateFade)||
 |[updateChildren](#updateChildren)||
@@ -185,13 +185,22 @@ Scene_Base では空の実装。継承先で実装する
 
 ### startFadeIn
 
-定義: startFadeIn()
+定義: startFadeIn(duration, white)
+
+画面をフェードイン
+
+|引数|型|デフォルト値|説明|
+|-|-|-|-|
+|duration|number|30|フェードインの時間|
+|white|boolean|false|白: true, 黒: false|
 
 ***
 
 ### startFadeOut
 
 定義: startFadeOut()
+
+画面をフェードアウト
 
 ***
 
