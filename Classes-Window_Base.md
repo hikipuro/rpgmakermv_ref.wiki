@@ -119,8 +119,8 @@
 |[refreshDimmerBitmap](#refreshDimmerBitmap)||
 |[dimColor1](#dimColor1)||
 |[dimColor2](#dimColor2)||
-|[canvasToLocalX](#canvasToLocalX)||
-|[canvasToLocalY](#canvasToLocalY)||
+|[canvasToLocalX](#canvasToLocalX)|Canvas 座標からローカル座標へ変換 (X)|
+|[canvasToLocalY](#canvasToLocalY)|Canvas 座標からローカル座標へ変換 (Y)|
 |[reserveFaceImages](#reserveFaceImages)||
 
 ***
@@ -717,13 +717,25 @@ this.windowskin = ImageManager.loadSystem('Window');
 
 ### canvasToLocalX
 
-定義: canvasToLocalX()
+定義: canvasToLocalX(x)
+
+Canvas 座標からローカル座標へ変換 (X)
+
+|引数|型     |説明|
+|---|-------|-|
+|x  |number |Canvas の X 座標|
 
 ***
 
 ### canvasToLocalY
 
-定義: canvasToLocalY()
+定義: canvasToLocalY(y)
+
+Canvas 座標からローカル座標へ変換 (Y)
+
+|引数|型     |説明|
+|---|-------|-|
+|y  |number |Canvas の Y 座標|
 
 ***
 
