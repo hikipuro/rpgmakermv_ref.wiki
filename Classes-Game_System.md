@@ -57,3 +57,262 @@
 |[saveWalkingBgm](#saveWalkingBgm)||
 |[replayWalkingBgm](#replayWalkingBgm)||
 |[saveWalkingBgm2](#saveWalkingBgm2)||
+
+***
+
+### isJapanese
+
+定義: isJapanese()
+
+***
+
+### isChinese
+
+定義: isChinese()
+
+***
+
+### isKorean
+
+定義: isKorean()
+
+***
+
+### isCJK
+
+定義: isCJK()
+
+***
+
+### isRussian
+
+定義: isRussian()
+
+***
+
+### isSideView
+
+定義: isSideView()
+
+***
+
+### isSaveEnabled
+
+定義: isSaveEnabled()
+
+***
+
+### disableSave
+
+定義: disableSave()
+
+***
+
+### enableSave
+
+定義: enableSave()
+
+***
+
+### isMenuEnabled
+
+定義: isMenuEnabled()
+
+***
+
+### disableMenu
+
+定義: disableMenu()
+
+***
+
+### enableMenu
+
+定義: enableMenu()
+
+***
+
+### isEncounterEnabled
+
+定義: isEncounterEnabled()
+
+***
+
+### disableEncounter
+
+定義: disableEncounter()
+
+***
+
+### enableEncounter
+
+定義: enableEncounter()
+
+***
+
+### isFormationEnabled
+
+定義: isFormationEnabled()
+
+***
+
+### disableFormation
+
+定義: disableFormation()
+
+***
+
+### enableFormation
+
+定義: enableFormation()
+
+***
+
+### battleCount
+
+定義: battleCount()
+
+***
+
+### winCount
+
+定義: winCount()
+
+***
+
+### escapeCount
+
+定義: escapeCount()
+
+***
+
+### saveCount
+
+定義: saveCount()
+
+***
+
+### versionId
+
+定義: versionId()
+
+***
+
+### windowTone
+
+定義: windowTone()
+
+***
+
+### setWindowTone
+
+定義: setWindowTone()
+
+***
+
+### battleBgm
+
+定義: battleBgm()
+
+***
+
+### setBattleBgm
+
+定義: setBattleBgm()
+
+***
+
+### victoryMe
+
+定義: victoryMe()
+
+***
+
+### setVictoryMe
+
+定義: setVictoryMe()
+
+***
+
+### defeatMe
+
+定義: defeatMe()
+
+***
+
+### setDefeatMe
+
+定義: setDefeatMe()
+
+***
+
+### onBattleStart
+
+定義: onBattleStart()
+
+***
+
+### onBattleWin
+
+定義: onBattleWin()
+
+***
+
+### onBattleEscape
+
+定義: onBattleEscape()
+
+***
+
+### onBeforeSave
+
+定義: onBeforeSave()
+
+***
+
+### onAfterLoad
+
+定義: onAfterLoad()
+
+***
+
+### playtime
+
+定義: playtime()
+
+***
+
+### playtimeText
+
+定義: playtimeText()
+
+***
+
+### saveBgm
+
+定義: saveBgm()
+
+***
+
+### replayBgm
+
+定義: replayBgm()
+
+***
+
+### saveWalkingBgm
+
+定義: saveWalkingBgm()
+
+***
+
+### replayWalkingBgm
+
+定義: replayWalkingBgm()
+
+***
+
+### saveWalkingBgm2
+
+定義: saveWalkingBgm2()
+
