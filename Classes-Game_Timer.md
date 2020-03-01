@@ -4,7 +4,7 @@
 
 タイマーを扱う
 
-定義場所: rpg_objects.js
+定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 
 ## メソッド
