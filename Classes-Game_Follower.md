@@ -9,6 +9,10 @@
 **クラスの属性**
 - 継承元: [Game_Character](Classes-Game_Character)
 
+**関連項目**
+- [Game_Followers](Classes-Game_Followers)
+
+
 
 ## メソッド
 
