@@ -6,6 +6,9 @@
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
+**関連項目**
+- [Game_Screen](Classes-Game_Screen)
+
 ## メソッド
 
 |名前|説明|
