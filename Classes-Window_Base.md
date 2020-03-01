@@ -436,6 +436,10 @@ img/system/Window.png の次の座標から色を取得する
 
 定義: translucentOpacity()
 
+#### 戻り値
+
+(number) 160
+
 ***
 
 ### changeTextColor
