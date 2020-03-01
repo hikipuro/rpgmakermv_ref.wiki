@@ -12,7 +12,7 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[_setupCssFontLoading](#_setupCssFontLoading)||
 |[canUseCssFontLoading](#canUseCssFontLoading)||
 |[tickStart](#tickStart)||
@@ -84,4 +84,445 @@
 |[_isFullScreen](#_isFullScreen)||
 |[_requestFullScreen](#_requestFullScreen)||
 |[_cancelFullScreen](#_cancelFullScreen)||
+
+***
+
+### initialize
+
+定義: initialize(width, height, type)
+
+初期化
+
+|引数|型|デフォルト値|説明|
+|-|-|-|-|
+|width|number|800|ゲーム画面の幅|
+|height|number|600|ゲーム画面の高さ|
+|type|string|'auto'|レンダラーのタイプ 'canvas', 'webgl', 'auto' のいずれか|
+
+***
+
+### _setupCssFontLoading
+
+定義: _setupCssFontLoading()
+
+***
+
+### canUseCssFontLoading
+
+定義: canUseCssFontLoading()
+
+***
+
+### tickStart
+
+定義: tickStart()
+
+***
+
+### tickEnd
+
+定義: tickEnd()
+
+***
+
+### render
+
+定義: render()
+
+***
+
+### isWebGL
+
+定義: isWebGL()
+
+***
+
+### hasWebGL
+
+定義: hasWebGL()
+
+***
+
+### canUseDifferenceBlend
+
+定義: canUseDifferenceBlend()
+
+***
+
+### canUseSaturationBlend
+
+定義: canUseSaturationBlend()
+
+***
+
+### setLoadingImage
+
+定義: setLoadingImage()
+
+***
+
+### startLoading
+
+定義: startLoading()
+
+***
+
+### updateLoading
+
+定義: updateLoading()
+
+***
+
+### endLoading
+
+定義: endLoading()
+
+***
+
+### printLoadingError
+
+定義: printLoadingError()
+
+***
+
+### eraseLoadingError
+
+定義: eraseLoadingError()
+
+***
+
+### printError
+
+定義: printError()
+
+***
+
+### showFps
+
+定義: showFps()
+
+***
+
+### hideFps
+
+定義: hideFps()
+
+***
+
+### loadFont
+
+定義: loadFont()
+
+***
+
+### isFontLoaded
+
+定義: isFontLoaded()
+
+***
+
+### playVideo
+
+定義: playVideo()
+
+***
+
+### _playVideo
+
+定義: _playVideo()
+
+***
+
+### isVideoPlaying
+
+定義: isVideoPlaying()
+
+***
+
+### canPlayVideoType
+
+定義: canPlayVideoType()
+
+***
+
+### setVideoVolume
+
+定義: setVideoVolume()
+
+***
+
+### pageToCanvasX
+
+定義: pageToCanvasX()
+
+***
+
+### pageToCanvasY
+
+定義: pageToCanvasY()
+
+***
+
+### isInsideCanvas
+
+定義: isInsideCanvas()
+
+***
+
+### callGC
+
+定義: callGC()
+
+***
+
+### _createAllElements
+
+定義: _createAllElements()
+
+***
+
+### _updateAllElements
+
+定義: _updateAllElements()
+
+***
+
+### _updateRealScale
+
+定義: _updateRealScale()
+
+***
+
+### _makeErrorHtml
+
+定義: _makeErrorHtml()
+
+***
+
+### _defaultStretchMode
+
+定義: _defaultStretchMode()
+
+***
+
+### _testCanvasBlendModes
+
+定義: _testCanvasBlendModes()
+
+***
+
+### _modifyExistingElements
+
+定義: _modifyExistingElements()
+
+***
+
+### _createErrorPrinter
+
+定義: _createErrorPrinter()
+
+***
+
+### _updateErrorPrinter
+
+定義: _updateErrorPrinter()
+
+***
+
+### _createCanvas
+
+定義: _createCanvas()
+
+***
+
+### _updateCanvas
+
+定義: _updateCanvas()
+
+***
+
+### _createVideo
+
+定義: _createVideo()
+
+***
+
+### _updateVideo
+
+定義: _updateVideo()
+
+***
+
+### _createUpperCanvas
+
+定義: _createUpperCanvas()
+
+***
+
+### _updateUpperCanvas
+
+定義: _updateUpperCanvas()
+
+***
+
+### _clearUpperCanvas
+
+定義: _clearUpperCanvas()
+
+***
+
+### _paintUpperCanvas
+
+定義: _paintUpperCanvas()
+
+***
+
+### _createRenderer
+
+定義: _createRenderer()
+
+***
+
+### _updateRenderer
+
+定義: _updateRenderer()
+
+***
+
+### _createFPSMeter
+
+定義: _createFPSMeter()
+
+***
+
+### _createModeBox
+
+定義: _createModeBox()
+
+***
+
+### _createGameFontLoader
+
+定義: _createGameFontLoader()
+
+***
+
+### _createFontLoader
+
+定義: _createFontLoader()
+
+***
+
+### _centerElement
+
+定義: _centerElement()
+
+***
+
+### _disableTextSelection
+
+定義: _disableTextSelection()
+
+***
+
+### _disableContextMenu
+
+定義: _disableContextMenu()
+
+***
+
+### _applyCanvasFilter
+
+定義: _applyCanvasFilter()
+
+***
+
+### _onVideoLoad
+
+定義: _onVideoLoad()
+
+***
+
+### _onVideoError
+
+定義: _onVideoError()
+
+***
+
+### _onVideoEnd
+
+定義: _onVideoEnd()
+
+***
+
+### _updateVisibility
+
+定義: _updateVisibility()
+
+***
+
+### _isVideoVisible
+
+定義: _isVideoVisible()
+
+***
+
+### _setupEventHandlers
+
+定義: _setupEventHandlers()
+
+***
+
+### _onWindowResize
+
+定義: _onWindowResize()
+
+***
+
+### _onKeyDown
+
+定義: _onKeyDown()
+
+***
+
+### _onTouchEnd
+
+定義: _onTouchEnd()
+
+***
+
+### _switchFPSMeter
+
+定義: _switchFPSMeter()
+
+***
+
+### _switchStretchMode
+
+定義: _switchStretchMode()
+
+***
+
+### _switchFullScreen
+
+定義: _switchFullScreen()
+
+***
+
+### _isFullScreen
+
+定義: _isFullScreen()
+
+***
+
+### _requestFullScreen
+
+定義: _requestFullScreen()
+
+***
+
+### _cancelFullScreen
+
+定義: _cancelFullScreen()
+
 
