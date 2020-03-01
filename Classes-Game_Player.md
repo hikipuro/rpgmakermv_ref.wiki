@@ -11,6 +11,7 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [Game_Followers](Classes-Game_Followers)
 
 
 ## メソッド
