@@ -295,7 +295,7 @@ slowFadeSpeed() の速度でフェードアウト
 
 #### 戻り値
 
-数値の 24 で固定
+(number) 24
 
 ***
 
@@ -307,4 +307,4 @@ slowFadeSpeed() の速度でフェードアウト
 
 #### 戻り値
 
-fadeSpeed() * 2
+(number) fadeSpeed() * 2
