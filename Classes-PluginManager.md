@@ -11,6 +11,7 @@
 
 **関連項目**
 - [ShaderTilemap](Classes-ShaderTilemap)
+- [SceneManager](Classes-SceneManager)
 
 ## フィールド
 
