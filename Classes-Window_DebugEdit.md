@@ -26,3 +26,76 @@
 |[updateSwitch](#updateSwitch)||
 |[updateVariable](#updateVariable)||
 
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### maxItems
+
+定義: maxItems()
+
+***
+
+### refresh
+
+定義: refresh()
+
+***
+
+### drawItem
+
+定義: drawItem()
+
+***
+
+### itemName
+
+定義: itemName()
+
+***
+
+### itemStatus
+
+定義: itemStatus()
+
+***
+
+### setMode
+
+定義: setMode()
+
+***
+
+### setTopId
+
+定義: setTopId()
+
+***
+
+### currentId
+
+定義: currentId()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### updateSwitch
+
+定義: updateSwitch()
+
+***
+
+### updateVariable
+
+定義: updateVariable()
+
+
