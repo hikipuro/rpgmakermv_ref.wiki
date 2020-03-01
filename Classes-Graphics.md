@@ -15,11 +15,11 @@
 |[initialize](#initialize)|初期化|
 |[_setupCssFontLoading](#_setupCssFontLoading)||
 |[canUseCssFontLoading](#canUseCssFontLoading)||
-|[tickStart](#tickStart)||
-|[tickEnd](#tickEnd)||
-|[render](#render)||
-|[isWebGL](#isWebGL)||
-|[hasWebGL](#hasWebGL)||
+|[tickStart](#tickStart)|毎フレームの処理開始|
+|[tickEnd](#tickEnd)|毎フレームの処理終了|
+|[render](#render)|ステージを描画する|
+|[isWebGL](#isWebGL)|レンダリングタイプが WebGL か確認|
+|[hasWebGL](#hasWebGL)|実行中のブラウザが WebGL をサポートしているか確認|
 |[canUseDifferenceBlend](#canUseDifferenceBlend)||
 |[canUseSaturationBlend](#canUseSaturationBlend)||
 |[setLoadingImage](#setLoadingImage)||
@@ -117,17 +117,31 @@
 
 定義: tickStart()
 
+毎フレームの処理開始
+
+FPSMeter 用
+
 ***
 
 ### tickEnd
 
 定義: tickEnd()
 
+毎フレームの処理終了
+
+FPSMeter 用
+
 ***
 
 ### render
 
-定義: render()
+定義: render(stage)
+
+ステージを描画する
+
+|引数|型|説明|
+|-|-|-|
+|stage|Stage|描画するステージ|
 
 ***
 
@@ -135,11 +149,25 @@
 
 定義: isWebGL()
 
+レンダリングタイプが WebGL か確認
+
+#### 戻り値
+
+- WebGL: true
+- それ以外: false
+
 ***
 
 ### hasWebGL
 
 定義: hasWebGL()
+
+実行中のブラウザが WebGL をサポートしているか確認
+
+#### 戻り値
+
+- サポートしている: true
+- それ以外: false
 
 ***
 
