@@ -16,10 +16,10 @@
 |-|-|
 |[initialize](#initialize)|初期化|
 |[create](#create)|シーンを作成する|
-|[start](#start)||
+|[start](#start)|シーンを開始する|
 |[update](#update)||
 |[isBusy](#isBusy)||
-|[terminate](#terminate)||
+|[terminate](#terminate)|シーンを終了する|
 |[createBackground](#createBackground)||
 |[createForeground](#createForeground)||
 |[drawGameTitle](#drawGameTitle)||
@@ -28,7 +28,7 @@
 |[commandNewGame](#commandNewGame)||
 |[commandContinue](#commandContinue)||
 |[commandOptions](#commandOptions)||
-|[playTitleMusic](#playTitleMusic)||
+|[playTitleMusic](#playTitleMusic)|タイトル音楽を再生する|
 
 ***
 
@@ -60,6 +60,8 @@ this.createCommandWindow();
 
 定義: start()
 
+シーンを開始する
+
 ***
 
 ### update
@@ -77,6 +79,8 @@ this.createCommandWindow();
 ### terminate
 
 定義: terminate()
+
+シーンを終了する
 
 ***
 
@@ -131,5 +135,13 @@ this.createCommandWindow();
 ### playTitleMusic
 
 定義: playTitleMusic()
+
+タイトル音楽を再生する
+
+```js
+AudioManager.playBgm($dataSystem.titleBgm);
+AudioManager.stopBgs();
+AudioManager.stopMe();
+```
 
 
