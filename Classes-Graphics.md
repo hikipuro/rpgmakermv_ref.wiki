@@ -141,7 +141,7 @@ FPSMeter 用
 
 |引数|型|説明|
 |-|-|-|
-|stage|Stage|描画するステージ|
+|stage|[Stage](Classes-Stage)|描画するステージ|
 
 ***
 
