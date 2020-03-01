@@ -11,5 +11,13 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
+
+***
+
+### initialize
+
+定義: initialize()
+
+初期化。コンストラクタから呼ばれる
 
