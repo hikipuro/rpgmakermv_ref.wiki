@@ -40,9 +40,9 @@
 |[startFadeOut](#startFadeOut)|画面をフェードアウト|
 |[createFadeSprite](#createFadeSprite)|フェードイン・アウト用のスプライトを作成|
 |[updateFade](#updateFade)|フェードイン・アウトの色を更新|
-|[updateChildren](#updateChildren)||
-|[popScene](#popScene)||
-|[checkGameover](#checkGameover)||
+|[updateChildren](#updateChildren)|子要素を更新|
+|[popScene](#popScene)|シーンのスタックからポップして 1 つ前のシーンに戻す|
+|[checkGameover](#checkGameover)|ゲームオーバーの確認|
 |[fadeOutAll](#fadeOutAll)||
 |[fadeSpeed](#fadeSpeed)||
 |[slowFadeSpeed](#slowFadeSpeed)||
@@ -231,17 +231,32 @@ Scene_Base では空の実装。継承先で実装する
 
 定義: updateChildren()
 
+子要素を更新する。 [update](#update)() から毎フレーム呼ばれる
+
+- 子要素の update() を呼び出す
+
 ***
 
 ### popScene
 
 定義: popScene()
 
+シーンのスタックからポップして 1 つ前のシーンに戻す
+
+```js
+SceneManager.pop();
+```
+
 ***
 
 ### checkGameover
 
 定義: checkGameover()
+
+ゲームオーバーの確認。ゲームオーバー時は [Scene_Gameover](Classes-Scene_Gameover) に遷移する
+
+- $gameParty.isAllDead() が true の場合のみ
+  - SceneManager.goto(Scene_Gameover) を呼び出す
 
 ***
 
