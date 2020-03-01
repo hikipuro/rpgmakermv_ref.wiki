@@ -45,7 +45,7 @@
 |[isClosed](#isClosed)|ウインドウが完全に閉じているか確認|
 |[setCursorRect](#setCursorRect)|コマンドカーソルの位置を設定|
 |[setTone](#setTone)|背景色を変更|
-|[addChildToBack](#addChildToBack)||
+|[addChildToBack](#addChildToBack)|背景とコンテンツの間に子要素を追加|
 |[updateTransform](#updateTransform)||
 |[_createAllParts](#_createAllParts)||
 |[_onWindowskinLoad](#_onWindowskinLoad)||
@@ -129,7 +129,9 @@ return this._openness <= 0;
 
 ### addChildToBack
 
-定義: addChildToBack()
+定義: addChildToBack(child)
+
+背景とコンテンツの間に子要素を追加
 
 ***
 
