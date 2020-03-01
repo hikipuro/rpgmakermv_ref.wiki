@@ -14,7 +14,7 @@
 |名前|型|初期値|説明|
 |-|-|-|-|
 |_path|string|"js/plugins/"|(Static) |
-|_scripts|Array|[]|(Static) |
+|_scripts|Array.\<string\>|[]|(Static) |
 |_errorUrls|Array|[]|(Static) |
 |_parameters|object|{}|(Static) |
 
