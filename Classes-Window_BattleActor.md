@@ -4,7 +4,7 @@
 
 戦闘画面の対象アクター選択
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_BattleStatus](Classes-Window_BattleStatus)
