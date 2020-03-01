@@ -33,7 +33,7 @@
 |[update](#update)||
 |[stop](#stop)|シーンを停止する|
 |[isBusy](#isBusy)|シーンが処理中か確認|
-|[terminate](#terminate)||
+|[terminate](#terminate)|シーンを終了する|
 |[createWindowLayer](#createWindowLayer)||
 |[addWindow](#addWindow)||
 |[startFadeIn](#startFadeIn)||
@@ -153,6 +153,10 @@ return this._fadeDuration > 0;
 ### terminate
 
 定義: terminate()
+
+シーンを終了する。他のシーンに遷移する前に呼ばれる
+
+Scene_Base では空の実装。継承先で実装する
 
 ***
 
