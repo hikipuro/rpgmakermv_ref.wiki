@@ -29,7 +29,7 @@
 |[updateLoading](#updateLoading)|ローディング画像の状態を更新|
 |[endLoading](#endLoading)|ローディング画像の表示を終了|
 |[printLoadingError](#printLoadingError)|ロードエラーメッセージを画面に表示|
-|[eraseLoadingError](#eraseLoadingError)||
+|[eraseLoadingError](#eraseLoadingError)|ロードエラーメッセージを画面から消去|
 |[printError](#printError)||
 |[showFps](#showFps)||
 |[hideFps](#hideFps)||
@@ -238,6 +238,8 @@ FPSMeter 用
 ### eraseLoadingError
 
 定義: eraseLoadingError()
+
+ロードエラーメッセージを画面から消去
 
 ***
 
