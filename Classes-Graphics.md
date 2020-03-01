@@ -38,8 +38,8 @@
 |[playVideo](#playVideo)|動画を再生する|
 |[_playVideo](#_playVideo)|動画を再生する|
 |[isVideoPlaying](#isVideoPlaying)|動画が再生中か確認|
-|[canPlayVideoType](#canPlayVideoType)|再生可能な形式か確認|
-|[setVideoVolume](#setVideoVolume)||
+|[canPlayVideoType](#canPlayVideoType)|再生可能な動画形式か確認|
+|[setVideoVolume](#setVideoVolume)|動画の音量を設定|
 |[pageToCanvasX](#pageToCanvasX)||
 |[pageToCanvasY](#pageToCanvasY)||
 |[isInsideCanvas](#isInsideCanvas)||
@@ -332,7 +332,13 @@ Graphics.canPlayVideoType('video/webm')
 
 ### setVideoVolume
 
-定義: setVideoVolume()
+定義: setVideoVolume(value)
+
+動画の音量を設定
+
+|引数|型|説明|
+|-|-|-|
+|value|number|動画の音量 (0 - 1)|
 
 ***
 
