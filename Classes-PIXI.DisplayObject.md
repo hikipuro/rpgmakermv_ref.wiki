@@ -2,10 +2,10 @@
 
 (ver.1.6.2)
 
-PixiJS (外部ライブラリ) の [Container クラス](https://pixijs.download/v4.5.4/docs/PIXI.DisplayObject.html)
+PixiJS (外部ライブラリ) の [DisplayObject クラス](https://pixijs.download/v4.5.4/docs/PIXI.DisplayObject.html)
 
 **クラスの属性**
-- 継承元: [PIXI.DisplayObject](Classes-PIXI.DisplayObject)
+- 継承元: [EventEmitter](Classes-EventEmitter)
 
 ## フィールド
 
