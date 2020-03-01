@@ -32,9 +32,9 @@
 |[load](#load)|設定データの読み込み|
 |[save](#save)|設定データの保存|
 |[makeData](#makeData)|設定データの作成|
-|[applyData](#applyData)||
-|[readFlag](#readFlag)||
-|[readVolume](#readVolume)||
+|[applyData](#applyData)|設定データの適用|
+|[readFlag](#readFlag)|オブジェクトから boolean の値を読み込む|
+|[readVolume](#readVolume)|オブジェクトから音量の数値を読み込む|
 
 ***
 
@@ -72,18 +72,43 @@ save() から呼び出される
 
 ### applyData
 
-定義: applyData()
+定義: applyData(config)
+
+設定データの適用。引数で渡されたデータを適用する
+
+load() から呼び出される
+
+|名前|型|説明|
+|-|-|-|
+|config|object|設定データ|
 
 ***
 
 ### readFlag
 
-定義: readFlag()
+定義: readFlag(config, name)
+
+オブジェクトから boolean の値を読み込む
+
+applyData() から呼び出される
+
+|名前|型|説明|
+|-|-|-|
+|config|object|設定データ|
+|name|string|項目の名前|
 
 ***
 
 ### readVolume
 
-定義: readVolume()
+定義: readVolume(config, name)
 
+オブジェクトから音量の数値を読み込む。読み込まれた値は 0 から 100 の範囲に丸められる
+
+applyData() から呼び出される
+
+|名前|型|説明|
+|-|-|-|
+|config|object|設定データ|
+|name|string|項目の名前|
 
