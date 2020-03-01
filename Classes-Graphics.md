@@ -82,10 +82,10 @@
 |[_onTouchEnd](#_onTouchEnd)||
 |[_switchFPSMeter](#_switchFPSMeter)|FPSMeter の表示を切り替え (F2)|
 |[_switchStretchMode](#_switchStretchMode)|ゲーム画面の引き伸ばしモードを切り替え (F3)|
-|[_switchFullScreen](#_switchFullScreen)||
-|[_isFullScreen](#_isFullScreen)||
-|[_requestFullScreen](#_requestFullScreen)||
-|[_cancelFullScreen](#_cancelFullScreen)||
+|[_switchFullScreen](#_switchFullScreen)|フルスクリーンモードを切り替え (F4)|
+|[_isFullScreen](#_isFullScreen)|フルスクリーン表示か確認|
+|[_requestFullScreen](#_requestFullScreen)|フルスクリーン表示への切り替えリクエストを送る|
+|[_cancelFullScreen](#_cancelFullScreen)|フルスクリーン表示をやめる|
 
 ***
 
@@ -578,11 +578,20 @@ FPSMeter の表示を切り替え (F2 キーの処理)
 
 定義: _switchFullScreen()
 
+フルスクリーンモードを切り替え (F4 キーの処理)
+
+次の状態を巡回する
+
+- ウインドウ表示
+- フルスクリーン表示
+
 ***
 
 ### _isFullScreen
 
 定義: _isFullScreen()
+
+フルスクリーン表示か確認
 
 ***
 
@@ -590,10 +599,12 @@ FPSMeter の表示を切り替え (F2 キーの処理)
 
 定義: _requestFullScreen()
 
+フルスクリーン表示への切り替えリクエストを送る
+
 ***
 
 ### _cancelFullScreen
 
 定義: _cancelFullScreen()
 
-
+フルスクリーン表示をやめる
