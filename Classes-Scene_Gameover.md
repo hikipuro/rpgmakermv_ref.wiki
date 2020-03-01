@@ -23,3 +23,64 @@
 |[createBackground](#createBackground)||
 |[isTriggered](#isTriggered)||
 |[gotoTitle](#gotoTitle)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### create
+
+定義: create()
+
+***
+
+### start
+
+定義: start()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### stop
+
+定義: stop()
+
+***
+
+### terminate
+
+定義: terminate()
+
+***
+
+### playGameoverMusic
+
+定義: playGameoverMusic()
+
+***
+
+### createBackground
+
+定義: createBackground()
+
+***
+
+### isTriggered
+
+定義: isTriggered()
+
+***
+
+### gotoTitle
+
+定義: gotoTitle()
+
