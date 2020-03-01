@@ -6,6 +6,9 @@
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
+**関連項目**
+- [グローバル変数一覧](GlobalVariables)
+
 ## フィールド
 
 |名前           |初期値|説明|
