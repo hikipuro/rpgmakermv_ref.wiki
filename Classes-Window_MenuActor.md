@@ -4,7 +4,7 @@
 
 アイテムとスキルを使用する対象のアクター選択
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_MenuStatus](Classes-Window_MenuStatus)
