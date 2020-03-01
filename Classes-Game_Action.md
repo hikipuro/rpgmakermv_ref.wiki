@@ -6,6 +6,8 @@
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
+**関連項目**
+- [BattleManager](Classes-BattleManager)
 
 ## メソッド
 
