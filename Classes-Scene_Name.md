@@ -4,7 +4,7 @@
 
 名前入力画面
 
-定義場所: rpg_scenes.js
+定義場所: [rpg_scenes.js](Classes#rpg_scenesjs)
 
 **クラスの属性**
 - 継承元: [Scene_MenuBase](Classes-Scene_MenuBase)
