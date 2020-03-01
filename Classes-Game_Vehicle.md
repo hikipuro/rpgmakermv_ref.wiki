@@ -4,7 +4,7 @@
 
 乗り物を扱う
 
-定義場所: rpg_objects.js
+定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **クラスの属性**
 - 継承元: [Game_Character](Classes-Game_Character)
