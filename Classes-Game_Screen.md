@@ -8,6 +8,7 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [Game_Picture](Classes-Game_Picture)
 
 
 ## メソッド
