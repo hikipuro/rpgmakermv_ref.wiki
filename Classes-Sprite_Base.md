@@ -21,3 +21,52 @@
 |[updateAnimationSprites](#updateAnimationSprites)||
 |[startAnimation](#startAnimation)||
 |[isAnimationPlaying](#isAnimationPlaying)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### hide
+
+定義: hide()
+
+***
+
+### show
+
+定義: show()
+
+***
+
+### updateVisibility
+
+定義: updateVisibility()
+
+***
+
+### updateAnimationSprites
+
+定義: updateAnimationSprites()
+
+***
+
+### startAnimation
+
+定義: startAnimation()
+
+***
+
+### isAnimationPlaying
+
+定義: isAnimationPlaying()
+
