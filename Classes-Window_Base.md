@@ -153,11 +153,19 @@
 
 定義: standardFontSize()
 
+#### 戻り値
+
+数値の 28 で固定
+
 ***
 
 ### standardPadding
 
 定義: standardPadding()
+
+#### 戻り値
+
+数値の 18 で固定
 
 ***
 
@@ -165,17 +173,29 @@
 
 定義: textPadding()
 
+#### 戻り値
+
+数値の 6 で固定
+
 ***
 
 ### standardBackOpacity
 
 定義: standardBackOpacity()
 
+#### 戻り値
+
+数値の 192 で固定
+
 ***
 
 ### loadWindowskin
 
 定義: loadWindowskin()
+
+```js
+this.windowskin = ImageManager.loadSystem('Window');
+```
 
 ***
 
