@@ -32,7 +32,7 @@
 |[start](#start)|シーンを開始する|
 |[update](#update)||
 |[stop](#stop)|シーンを停止する|
-|[isBusy](#isBusy)||
+|[isBusy](#isBusy)|シーンが処理中か確認|
 |[terminate](#terminate)||
 |[createWindowLayer](#createWindowLayer)||
 |[addWindow](#addWindow)||
@@ -136,6 +136,17 @@ this._active = false;
 ### isBusy
 
 定義: isBusy()
+
+シーンが処理中か確認
+
+```js
+return this._fadeDuration > 0;
+```
+
+#### 戻り値
+
+- 処理中: true
+- それ以外: false
 
 ***
 
