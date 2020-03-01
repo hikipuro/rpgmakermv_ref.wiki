@@ -7,15 +7,28 @@
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|_graphics|PIXI.Graphics|new PIXI.Graphics()||
+|opacity|number|0||
+|_red|number|-1||
+|_green|number|-1||
+|_blue|number|-1||
+|_colorText|string|""||
+|_blue|number|-1||
+|YEPWarned|boolean|false|(Static)|
+
 ## メソッド
 
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
 |[warnYep](#warnYep)||
-|[setBlack](#setBlack)||
-|[setWhite](#setWhite)||
-|[setColor](#setColor)||
+|[setBlack](#setBlack)|黒で塗りつぶす|
+|[setWhite](#setWhite)|白で塗りつぶす|
+|[setColor](#setColor)|指定された色で塗りつぶす|
 
 ***
 
@@ -37,15 +50,35 @@
 
 定義: setBlack()
 
+黒で塗りつぶす
+
+```js
+this.setColor(0, 0, 0);
+```
+
 ***
 
 ### setWhite
 
 定義: setWhite()
 
+白で塗りつぶす
+
+```js
+this.setColor(255, 255, 255);
+```
+
 ***
 
 ### setColor
 
-定義: setColor()
+定義: setColor(r, g, b)
+
+指定された色で塗りつぶす
+
+|引数|型|説明|
+|-|-|-|
+|r|number|赤 (0 - 255)|
+|g|number|緑 (0 - 255)|
+|b|number|青 (0 - 255)|
 
