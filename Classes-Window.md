@@ -41,10 +41,10 @@
 |[initialize](#initialize)|初期化|
 |[update](#update)|ウインドウを更新する|
 |[move](#move)|ウインドウを移動する|
-|[isOpen](#isOpen)|ウインドウが開いているか確認|
-|[isClosed](#isClosed)||
-|[setCursorRect](#setCursorRect)||
-|[setTone](#setTone)||
+|[isOpen](#isOpen)|ウインドウが完全に開いているか確認|
+|[isClosed](#isClosed)|ウインドウが完全に閉じているか確認|
+|[setCursorRect](#setCursorRect)|コマンドカーソルの位置を設定|
+|[setTone](#setTone)|背景色を変更|
 |[addChildToBack](#addChildToBack)||
 |[updateTransform](#updateTransform)||
 |[_createAllParts](#_createAllParts)||
@@ -91,7 +91,7 @@
 
 定義: isOpen()
 
-ウインドウが開いているか確認
+ウインドウが完全に開いているか確認
 
 ```js
 return this._openness >= 255;
@@ -103,17 +103,27 @@ return this._openness >= 255;
 
 定義: isClosed()
 
+ウインドウが完全に閉じているか確認
+
+```js
+return this._openness <= 0;
+```
+
 ***
 
 ### setCursorRect
 
-定義: setCursorRect()
+定義: setCursorRect(x, y, width, height)
+
+コマンドカーソルの位置を設定
 
 ***
 
 ### setTone
 
-定義: setTone()
+定義: setTone(r, g, b)
+
+背景色を変更
 
 ***
 
