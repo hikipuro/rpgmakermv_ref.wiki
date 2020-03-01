@@ -6,6 +6,11 @@
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
+**関連項目**
+- [Game_Troop](Classes-Game_Troop)
+- [Game_Map](Classes-Game_Map)
+- [Game_CommonEvent](Classes-Game_CommonEvent)
+- [Game_Event](Classes-Game_Troop)
 
 ## メソッド
 
