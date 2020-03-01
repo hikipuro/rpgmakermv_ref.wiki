@@ -9,6 +9,12 @@ Game_Player, Game_Follower, GameVehicle, Game_Event の親クラス
 **クラスの属性**
 - 継承元: [Game_CharacterBase](Classes-Game_CharacterBase)
 
+**関連項目**
+- [Game_Player](Classes-Game_Player)
+- [Game_Follower](Classes-Game_Follower)
+- [GameVehicle](Classes-GameVehicle)
+- [Game_Event](Classes-Game_Event)
+
 
 ## メソッド
 
