@@ -2,11 +2,19 @@
 
 (ver.1.6.2)
 
+設定データの管理
+
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
 **クラスの属性**
 - Static クラス
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|alwaysDash|boolean|false|(Static) 常にダッシュ|
+|commandRemember|boolean|false|(Static) コマンドの記憶|
 
 ## メソッド
 
