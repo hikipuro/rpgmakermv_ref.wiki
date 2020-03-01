@@ -18,8 +18,8 @@
 |-|-|
 |[initialize](#initialize)|初期化|
 |[onRemoveAsAChild](#onRemoveAsAChild)|すべての子要素を取り除く|
-|[move](#move)||
-|[update](#update)||
+|[move](#move)|レイヤーを移動する|
+|[update](#update)|レイヤーを更新する|
 |[renderCanvas](#renderCanvas)||
 |[_canvasClearWindowRect](#_canvasClearWindowRect)||
 |[renderWebGL](#renderWebGL)||
@@ -47,7 +47,9 @@
 
 ### move
 
-定義: move()
+定義: move(x, y, width, height)
+
+レイヤーを移動する
 
 ***
 
@@ -55,29 +57,33 @@
 
 定義: update()
 
+レイヤーを更新する。毎フレーム呼び出される
+
+すべての子要素の update() を呼び出す
+
 ***
 
 ### renderCanvas
 
-定義: renderCanvas()
+定義: renderCanvas(renderer)
 
 ***
 
 ### _canvasClearWindowRect
 
-定義: _canvasClearWindowRect()
+定義: _canvasClearWindowRect(renderSession, window)
 
 ***
 
 ### renderWebGL
 
-定義: renderWebGL()
+定義: renderWebGL(renderer)
 
 ***
 
 ### _maskWindow
 
-定義: _maskWindow()
+定義: _maskWindow(window, shift)
 
 
 
