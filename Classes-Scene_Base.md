@@ -38,7 +38,7 @@
 |[addWindow](#addWindow)|ウインドウを追加する|
 |[startFadeIn](#startFadeIn)|画面をフェードイン|
 |[startFadeOut](#startFadeOut)|画面をフェードアウト|
-|[createFadeSprite](#createFadeSprite)||
+|[createFadeSprite](#createFadeSprite)|フェードイン・アウト用のスプライトを作成|
 |[updateFade](#updateFade)||
 |[updateChildren](#updateChildren)||
 |[popScene](#popScene)||
@@ -206,7 +206,13 @@ Scene_Base では空の実装。継承先で実装する
 
 ### createFadeSprite
 
-定義: createFadeSprite()
+定義: createFadeSprite(white)
+
+フェードイン・アウト用のスプライトを作成
+
+|引数|型|デフォルト値|説明|
+|-|-|-|-|
+|white|boolean|false|白: true, 黒: false|
 
 ***
 
