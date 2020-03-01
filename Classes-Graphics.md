@@ -80,8 +80,8 @@
 |[_onWindowResize](#_onWindowResize)||
 |[_onKeyDown](#_onKeyDown)||
 |[_onTouchEnd](#_onTouchEnd)||
-|[_switchFPSMeter](#_switchFPSMeter)|FPSMeter の表示を切り替え|
-|[_switchStretchMode](#_switchStretchMode)||
+|[_switchFPSMeter](#_switchFPSMeter)|FPSMeter の表示を切り替え (F2)|
+|[_switchStretchMode](#_switchStretchMode)|ゲーム画面の引き伸ばしモードを切り替え (F3)|
 |[_switchFullScreen](#_switchFullScreen)||
 |[_isFullScreen](#_isFullScreen)||
 |[_requestFullScreen](#_requestFullScreen)||
@@ -564,6 +564,13 @@ FPSMeter の表示を切り替え (F2 キーの処理)
 ### _switchStretchMode
 
 定義: _switchStretchMode()
+
+ゲーム画面の引き伸ばしモードを切り替え (F3 キーの処理)
+
+次の状態を巡回する
+
+- オリジナルのサイズで表示
+- ゲーム画面の表示サイズを調整 (画面からはみ出ないようにする)
 
 ***
 
