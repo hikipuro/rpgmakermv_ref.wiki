@@ -11,7 +11,7 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[onRemoveAsAChild](#onRemoveAsAChild)||
 |[move](#move)||
 |[update](#update)||
@@ -19,4 +19,56 @@
 |[_canvasClearWindowRect](#_canvasClearWindowRect)||
 |[renderWebGL](#renderWebGL)||
 |[_maskWindow](#_maskWindow)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+初期化。コンストラクタから呼ばれる
+
+***
+
+### onRemoveAsAChild
+
+定義: onRemoveAsAChild()
+
+***
+
+### move
+
+定義: move()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### renderCanvas
+
+定義: renderCanvas()
+
+***
+
+### _canvasClearWindowRect
+
+定義: _canvasClearWindowRect()
+
+***
+
+### renderWebGL
+
+定義: renderWebGL()
+
+***
+
+### _maskWindow
+
+定義: _maskWindow()
+
+
 
