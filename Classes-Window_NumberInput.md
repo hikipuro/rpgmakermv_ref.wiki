@@ -4,7 +4,7 @@
 
 イベントコマンドの数値入力
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_Selectable](Classes-Window_Selectable)
