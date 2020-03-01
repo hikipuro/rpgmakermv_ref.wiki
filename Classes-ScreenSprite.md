@@ -4,7 +4,7 @@
 
 ゲーム画面全体を覆うスプライト
 
-定義場所: rpg_core.js
+定義場所: [rpg_core.js](Classes#rpg_core.js)
 
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
