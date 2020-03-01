@@ -53,7 +53,7 @@
 |[hide](#hide)||
 |[activate](#activate)||
 |[deactivate](#deactivate)||
-|[textColor](#textColor)||
+|[textColor](#textColor)|テキストの色を取得|
 |[normalColor](#normalColor)||
 |[systemColor](#systemColor)||
 |[crisisColor](#crisisColor)||
@@ -321,7 +321,18 @@ this.windowskin = ImageManager.loadSystem('Window');
 
 ### textColor
 
-定義: textColor()
+定義: textColor(n)
+
+テキストの色を取得
+
+img/system/Window.png の次の座標から色を取得する
+
+- X 座標: 96 + (n % 8) * 12 + 6
+- Y 座標: 144 + Math.floor(n / 8) * 12 + 6
+
+|引数|型    |説明|
+|---|------|-|
+|n  |number|色の番号|
 
 ***
 
