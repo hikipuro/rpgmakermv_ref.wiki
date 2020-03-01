@@ -4,10 +4,15 @@
 
 ゲーム画面全体を覆うスプライト
 
+フェードイン・アウトで使用する
+
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
+
+**関連項目**
+- [Scene_Base](Classes-Scene_Base)
 
 ## フィールド
 
