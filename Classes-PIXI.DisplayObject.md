@@ -5,7 +5,7 @@
 PixiJS (外部ライブラリ) の [DisplayObject クラス](https://pixijs.download/v4.5.4/docs/PIXI.DisplayObject.html)
 
 **クラスの属性**
-- 継承元: [EventEmitter](Classes-EventEmitter)
+- 継承元: [PIXI.utils.EventEmitter](Classes-PIXI.utils.EventEmitter)
 
 ## フィールド
 
