@@ -39,7 +39,7 @@
 |[startFadeIn](#startFadeIn)|画面をフェードイン|
 |[startFadeOut](#startFadeOut)|画面をフェードアウト|
 |[createFadeSprite](#createFadeSprite)|フェードイン・アウト用のスプライトを作成|
-|[updateFade](#updateFade)||
+|[updateFade](#updateFade)|フェードイン・アウトの色を更新|
 |[updateChildren](#updateChildren)||
 |[popScene](#popScene)||
 |[checkGameover](#checkGameover)||
@@ -219,6 +219,11 @@ Scene_Base では空の実装。継承先で実装する
 ### updateFade
 
 定義: updateFade()
+
+フェードイン・アウトの色を更新する。 [update](#update)() から毎フレーム呼ばれる
+
+- _fadeDuration が 0 より大きい場合、フェードの色を更新する
+- updateFade() が呼ばれる度に _fadeDuration をデクリメントする
 
 ***
 
