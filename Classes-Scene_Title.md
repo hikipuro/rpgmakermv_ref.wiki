@@ -9,6 +9,11 @@
 **クラスの属性**
 - 継承元: [Scene_Base](Classes-Scene_Base)
 
+## フィールド
+
+|名前                 |型       |初期値                    |説明|
+|--------------------|---------|-------------------------|-|
+|_commandWindow      |[Window_TitleCommand](Classes-Window_TitleCommand) |new Window_TitleCommand() |コマンドウインドウ|
 
 ## メソッド
 
