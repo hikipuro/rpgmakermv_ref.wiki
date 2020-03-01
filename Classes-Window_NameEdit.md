@@ -4,7 +4,7 @@
 
 アクターの名前を入力する画面
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_Base](Classes-Window_Base)
