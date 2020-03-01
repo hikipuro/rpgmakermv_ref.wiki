@@ -20,10 +20,10 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|bgmVolume|number|||
-|bgsVolume|number|||
-|meVolume|number|||
-|seVolume|number|||
+|bgmVolume|number||BGM 音量|
+|bgsVolume|number||BGS 音量|
+|meVolume|number||ME 音量|
+|seVolume|number||SE 音量|
 
 ## メソッド
 
