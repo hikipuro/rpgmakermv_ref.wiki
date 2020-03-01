@@ -30,7 +30,7 @@
 |[isActive](#isActive)|シーンがアクティブか確認|
 |[isReady](#isReady)|シーンが開始可能か確認|
 |[start](#start)|シーンを開始する|
-|[update](#update)||
+|[update](#update)|シーンを更新する|
 |[stop](#stop)|シーンを停止する|
 |[isBusy](#isBusy)|シーンが処理中か確認|
 |[terminate](#terminate)|シーンを終了する|
@@ -118,6 +118,13 @@ this._active = true;
 ### update
 
 定義: update()
+
+シーンを更新する。毎フレーム呼ばれる
+
+```js
+this.updateFade();
+this.updateChildren();
+```
 
 ***
 
