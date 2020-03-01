@@ -20,3 +20,52 @@
 |[extToEncryptExt](#extToEncryptExt)||
 |[readEncryptionkey](#readEncryptionkey)||
 
+***
+
+### checkImgIgnore
+
+定義: checkImgIgnore()
+
+***
+
+### decryptImg
+
+定義: decryptImg()
+
+***
+
+### decryptHTML5Audio
+
+定義: decryptHTML5Audio()
+
+***
+
+### cutArrayHeader
+
+定義: cutArrayHeader()
+
+***
+
+### decryptArrayBuffer
+
+定義: decryptArrayBuffer()
+
+***
+
+### createBlobUrl
+
+定義: createBlobUrl()
+
+***
+
+### extToEncryptExt
+
+定義: extToEncryptExt()
+
+***
+
+### readEncryptionkey
+
+定義: readEncryptionkey()
+
+
