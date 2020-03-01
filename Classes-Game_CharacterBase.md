@@ -6,6 +6,8 @@ Game_Character の親クラス。すべてのキャラクタに共通の座標�
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
+**関連項目**
+- [Game_Character](Classes-Game_Character)
 
 ## メソッド
 
