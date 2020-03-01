@@ -4,7 +4,7 @@
 
 敵グループと戦闘シーンに関連するデータを扱う
 
-定義場所: rpg_objects.js
+定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **クラスの属性**
 - 継承元: [Game_Unit](Classes-Game_Unit)
