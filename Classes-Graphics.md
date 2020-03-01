@@ -22,7 +22,7 @@
 |[hasWebGL](#hasWebGL)|実行中のブラウザが WebGL をサポートしているか確認|
 |[canUseDifferenceBlend](#canUseDifferenceBlend)|'difference' ブレンドモードをサポートするか確認|
 |[canUseSaturationBlend](#canUseSaturationBlend)|'saturation' ブレンドモードをサポートするか確認|
-|[setLoadingImage](#setLoadingImage)||
+|[setLoadingImage](#setLoadingImage)|ローディング画像を設定|
 |[startLoading](#startLoading)||
 |[updateLoading](#updateLoading)||
 |[endLoading](#endLoading)||
@@ -189,7 +189,15 @@ FPSMeter 用
 
 ### setLoadingImage
 
-定義: setLoadingImage()
+定義: setLoadingImage(src)
+
+ローディング画像を設定する
+
+"Now Loading" の表示で使用する
+
+|引数|型|説明|
+|-|-|-|
+|src|string|画像の URL|
 
 ***
 
