@@ -44,8 +44,8 @@
 |[popScene](#popScene)|シーンのスタックからポップして 1 つ前のシーンに戻す|
 |[checkGameover](#checkGameover)|ゲームオーバーの確認|
 |[fadeOutAll](#fadeOutAll)||
-|[fadeSpeed](#fadeSpeed)||
-|[slowFadeSpeed](#slowFadeSpeed)||
+|[fadeSpeed](#fadeSpeed)|フェードの速度を返す|
+|[slowFadeSpeed](#slowFadeSpeed)|フェードの速度を返す (遅いフェード)|
 
 ***
 
@@ -270,8 +270,20 @@ SceneManager.pop();
 
 定義: fadeSpeed()
 
+フェードの速度を返す
+
+#### 戻り値
+
+数値の 24 で固定
+
 ***
 
 ### slowFadeSpeed
 
 定義: slowFadeSpeed()
+
+フェードの速度を返す (遅いフェード)
+
+#### 戻り値
+
+fadeSpeed() * 2
