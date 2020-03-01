@@ -43,7 +43,7 @@
 |[updateChildren](#updateChildren)|子要素を更新|
 |[popScene](#popScene)|シーンのスタックからポップして 1 つ前のシーンに戻す|
 |[checkGameover](#checkGameover)|ゲームオーバーの確認|
-|[fadeOutAll](#fadeOutAll)||
+|[fadeOutAll](#fadeOutAll)|画面、音声をフェードアウト|
 |[fadeSpeed](#fadeSpeed)|フェードの速度を返す|
 |[slowFadeSpeed](#slowFadeSpeed)|フェードの速度を返す (遅いフェード)|
 
@@ -263,6 +263,10 @@ SceneManager.pop();
 ### fadeOutAll
 
 定義: fadeOutAll()
+
+画面、音声をフェードアウトする
+
+slowFadeSpeed() の速度でフェードアウト
 
 ***
 
