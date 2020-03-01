@@ -9,6 +9,9 @@
 **クラスの属性**
 - 継承元: [Game_Character](Classes-Game_Character)
 
+**関連項目**
+- [グローバル変数一覧](GlobalVariables)
+
 
 ## メソッド
 
