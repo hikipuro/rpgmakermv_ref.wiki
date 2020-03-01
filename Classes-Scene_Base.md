@@ -29,7 +29,7 @@
 |[create](#create)||
 |[isActive](#isActive)|シーンがアクティブか確認|
 |[isReady](#isReady)|シーンが開始可能か確認|
-|[start](#start)||
+|[start](#start)|シーンを開始する|
 |[update](#update)||
 |[stop](#stop)||
 |[isBusy](#isBusy)||
@@ -106,6 +106,12 @@
 ### start
 
 定義: start()
+
+シーンを開始する
+
+```js
+this._active = true;
+```
 
 ***
 
