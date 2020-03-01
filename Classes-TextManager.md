@@ -19,3 +19,34 @@
 |[command](#command)||
 |[message](#message)||
 |[getter](#getter)||
+
+***
+
+### basic
+
+定義: basic()
+
+***
+
+### param
+
+定義: param()
+
+***
+
+### command
+
+定義: command()
+
+***
+
+### message
+
+定義: message()
+
+***
+
+### getter
+
+定義: getter()
+
