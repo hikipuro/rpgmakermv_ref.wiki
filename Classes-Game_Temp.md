@@ -33,3 +33,70 @@
 |[isDestinationValid](#isDestinationValid)||
 |[destinationX](#destinationX)||
 |[destinationY](#destinationY)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### isPlaytest
+
+定義: isPlaytest()
+
+***
+
+### reserveCommonEvent
+
+定義: reserveCommonEvent()
+
+***
+
+### clearCommonEvent
+
+定義: clearCommonEvent()
+
+***
+
+### isCommonEventReserved
+
+定義: isCommonEventReserved()
+
+***
+
+### reservedCommonEvent
+
+定義: reservedCommonEvent()
+
+***
+
+### setDestination
+
+定義: setDestination()
+
+***
+
+### clearDestination
+
+定義: clearDestination()
+
+***
+
+### isDestinationValid
+
+定義: isDestinationValid()
+
+***
+
+### destinationX
+
+定義: destinationX()
+
+***
+
+### destinationY
+
+定義: destinationY()
+
