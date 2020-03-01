@@ -9,6 +9,7 @@
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
 - [Game_CommonEvent](Classes-Game_CommonEvent)
+- [Game_Interpreter](Classes-Game_Interpreter)
 
 
 ## メソッド
