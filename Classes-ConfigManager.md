@@ -29,9 +29,9 @@
 
 |名前|説明|
 |-|-|
-|[load](#load)|設定データのロード|
-|[save](#save)||
-|[makeData](#makeData)||
+|[load](#load)|設定データの読み込み|
+|[save](#save)|設定データの保存|
+|[makeData](#makeData)|設定データの作成|
 |[applyData](#applyData)||
 |[readFlag](#readFlag)||
 |[readVolume](#readVolume)||
@@ -42,7 +42,7 @@
 
 定義: load()
 
-設定データのロード
+設定データの読み込み
 
 - ローカル環境: save/config.rpgsave から読み込む
 
@@ -52,11 +52,21 @@
 
 定義: save()
 
+設定データの保存
+
 ***
 
 ### makeData
 
 定義: makeData()
+
+設定データの作成。現在設定されている値をオブジェクト形式で返す
+
+save() から呼び出される
+
+#### 戻り値
+
+(object) 設定データ
 
 ***
 
