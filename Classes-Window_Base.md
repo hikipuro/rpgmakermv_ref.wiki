@@ -707,11 +707,19 @@ this.windowskin = ImageManager.loadSystem('Window');
 
 定義: dimColor1()
 
+#### 戻り値
+
+(string) "rgba(0, 0, 0, 0.6)"
+
 ***
 
 ### dimColor2
 
 定義: dimColor2()
+
+#### 戻り値
+
+(string) "rgba(0, 0, 0, 0)"
 
 ***
 
