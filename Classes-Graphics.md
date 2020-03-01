@@ -38,7 +38,7 @@
 |[playVideo](#playVideo)|動画を再生する|
 |[_playVideo](#_playVideo)|動画を再生する|
 |[isVideoPlaying](#isVideoPlaying)|動画が再生中か確認|
-|[canPlayVideoType](#canPlayVideoType)||
+|[canPlayVideoType](#canPlayVideoType)|動画のタイプが再生可能か確認|
 |[setVideoVolume](#setVideoVolume)||
 |[pageToCanvasX](#pageToCanvasX)||
 |[pageToCanvasY](#pageToCanvasY)||
@@ -313,7 +313,20 @@ playVideo() から呼ばれる
 
 ### canPlayVideoType
 
-定義: canPlayVideoType()
+定義: canPlayVideoType(type)
+
+引数で指定された動画のタイプが再生可能か確認
+
+|引数|型|説明|
+|-|-|-|
+|type|string|MIME タイプ|
+
+#### 使用例
+
+```js
+// rpg_objects.js 10046 行目
+Graphics.canPlayVideoType('video/webm')
+```
 
 ***
 
