@@ -45,6 +45,13 @@
 
 シーンを作成する
 
+```js
+Scene_Base.prototype.create.call(this);
+DataManager.loadDatabase();
+ConfigManager.load();
+this.loadSystemWindowImage();
+```
+
 ***
 
 ### loadSystemWindowImage
