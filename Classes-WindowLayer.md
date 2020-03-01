@@ -12,6 +12,28 @@
 **関連項目**
 - [Scene_Base](Classes-Scene_Base)
 
+## フィールド
+
+|名前                 |型       |初期値                    |説明|
+|--------------------|---------|-------------------------|-|
+|_width             |number  |0                    ||
+|_height            |number  |0                    ||
+|_tempCanvas        | |null                    ||
+|_translationMatrix |Array.\<number\> |[1, 0, 0, 0, 1, 0, 0, 0, 1]||
+|_windowMask        |PIXI.Graphics |new PIXI.Graphics()           ||
+|_windowRect        | |                    ||
+|_renderSprite      | |null                   ||
+|filterArea         |PIXI.Rectangle |new PIXI.Rectangle()         ||
+|filters            | |[WindowLayer.voidFilter]                   ||
+|voidFilter         | |new PIXI.filters.VoidFilter()              |(Static) |
+
+## プロパティ
+
+|名前                 |型       |初期値                    |説明|
+|--------------------|---------|-------------------------|-|
+|width               |number  |0                    ||
+|height              |number  |0                    ||
+
 ## メソッド
 
 |名前|説明|
