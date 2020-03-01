@@ -4,7 +4,7 @@
 
 Scene_Item と Scene_Skill の親クラス
 
-定義場所: rpg_scenes.js
+定義場所: [rpg_scenes.js](Classes#rpg_scenesjs)
 
 **クラスの属性**
 - 継承元: [Scene_MenuBase](Classes-Scene_MenuBase)
