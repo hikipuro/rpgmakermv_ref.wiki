@@ -19,3 +19,40 @@
 |[readFlag](#readFlag)||
 |[readVolume](#readVolume)||
 
+***
+
+### load
+
+定義: load()
+
+***
+
+### save
+
+定義: save()
+
+***
+
+### makeData
+
+定義: makeData()
+
+***
+
+### applyData
+
+定義: applyData()
+
+***
+
+### readFlag
+
+定義: readFlag()
+
+***
+
+### readVolume
+
+定義: readVolume()
+
+
