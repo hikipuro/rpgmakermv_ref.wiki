@@ -4,6 +4,9 @@
 
 PixiJS (外部ライブラリ) の [Sprite クラス](https://pixijs.download/v4.5.4/docs/PIXI.Sprite.html)
 
+**クラスの属性**
+- 継承元: [PIXI.Container](Classes-PIXI.Container)
+
 
 ## フィールド
 
