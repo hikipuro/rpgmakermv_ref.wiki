@@ -2,7 +2,7 @@
 
 (ver.1.6.2)
 
-用語とメッセージを扱う
+用語とメッセージを扱う (データベースの用語で設定する内容)
 
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
@@ -49,56 +49,56 @@
 |buy|string|購入する|
 |sell|string|売却する|
 |alwaysDash|string|常時ダッシュ|
-|commandRemember|string||
-|bgmVolume|string||
-|bgsVolume|string||
-|meVolume|string||
-|seVolume|string||
-|possession|string||
-|expTotal|string||
-|expNext|string||
-|saveMessage|string||
-|loadMessage|string||
-|file|string||
-|partyName|string||
-|emerge|string||
-|preemptive|string||
-|surprise|string||
-|escapeStart|string||
-|escapeFailure|string||
-|victory|string||
-|defeat|string||
-|obtainExp|string||
-|obtainGold|string||
-|obtainItem|string||
-|levelUp|string||
-|obtainSkill|string||
-|useItem|string||
-|criticalToEnemy|string||
-|criticalToActor|string||
-|actorDamage|string||
-|actorRecovery|string||
-|actorGain|string||
-|actorLoss|string||
-|actorDrain|string||
-|actorNoDamage|string||
-|actorNoHit|string||
-|enemyDamage|string||
-|enemyRecovery|string||
-|enemyGain|string||
-|enemyLoss|string||
-|enemyDrain|string||
-|enemyNoDamage|string||
-|enemyNoHit|string||
-|evasion|string||
-|magicEvasion|string||
-|magicReflection|string||
-|counterAttack|string||
-|substitute|string||
-|buffAdd|string||
-|debuffAdd|string||
-|buffRemove|string||
-|actionFailure|string||
+|commandRemember|string|コマンド記憶|
+|bgmVolume|string|BGM 音量|
+|bgsVolume|string|BGS 音量|
+|meVolume|string|ME 音量|
+|seVolume|string|SE 音量|
+|possession|string|持っている数|
+|expTotal|string|現在の経験値|
+|expNext|string|次のレベルまで|
+|saveMessage|string|セーブメッセージ|
+|loadMessage|string|ロードメッセージ|
+|file|string|ファイル|
+|partyName|string|パーティ名|
+|emerge|string|出現|
+|preemptive|string|先制攻撃|
+|surprise|string|不意打ち|
+|escapeStart|string|逃走開始|
+|escapeFailure|string|逃走失敗|
+|victory|string|勝利|
+|defeat|string|敗北|
+|obtainExp|string|経験値獲得|
+|obtainGold|string|お金獲得|
+|obtainItem|string|アイテム獲得|
+|levelUp|string|レベルアップ|
+|obtainSkill|string|スキル習得|
+|useItem|string|アイテム使用|
+|criticalToEnemy|string|敵に会心|
+|criticalToActor|string|味方に会心|
+|actorDamage|string|味方ダメージ|
+|actorRecovery|string|味方回復|
+|actorGain|string|味方ポイント増加|
+|actorLoss|string|味方ポイント減少|
+|actorDrain|string|味方ポイント吸収|
+|actorNoDamage|string|味方ノーダメージ|
+|actorNoHit|string|味方に命中せず|
+|enemyDamage|string|敵ダメージ|
+|enemyRecovery|string|敵回復|
+|enemyGain|string|敵ポイント増加|
+|enemyLoss|string|敵ポイント減少|
+|enemyDrain|string|敵ポイント吸収|
+|enemyNoDamage|string|敵ノーダメージ|
+|enemyNoHit|string|敵に命中せず|
+|evasion|string|回避|
+|magicEvasion|string|魔法回避|
+|magicReflection|string|魔法反射|
+|counterAttack|string|反撃|
+|substitute|string|身代わり|
+|buffAdd|string|強化|
+|debuffAdd|string|弱体|
+|buffRemove|string|強化・弱体の解除|
+|actionFailure|string|行動失敗|
 
 ## メソッド
 
