@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+表示されるオブジェクトの木構造のルート
+
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **クラスの属性**
