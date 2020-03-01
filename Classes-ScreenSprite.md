@@ -11,9 +11,41 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[warnYep](#warnYep)||
 |[setBlack](#setBlack)||
 |[setWhite](#setWhite)||
 |[setColor](#setColor)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+初期化。コンストラクタから呼ばれる
+
+***
+
+### warnYep
+
+定義: warnYep()
+
+***
+
+### setBlack
+
+定義: setBlack()
+
+***
+
+### setWhite
+
+定義: setWhite()
+
+***
+
+### setColor
+
+定義: setColor()
 
