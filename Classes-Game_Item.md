@@ -7,7 +7,7 @@
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **関連項目**
-- [グローバル変数一覧](GlobalVariables)
+- [Game_Action](Classes-Game_Action)
 
 ## メソッド
 
