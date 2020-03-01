@@ -4,7 +4,7 @@
 
 選択された項目の説明
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_Base](Classes-Window_Base)
