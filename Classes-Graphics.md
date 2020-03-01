@@ -23,9 +23,9 @@
 |[canUseDifferenceBlend](#canUseDifferenceBlend)|'difference' ブレンドモードをサポートするか確認|
 |[canUseSaturationBlend](#canUseSaturationBlend)|'saturation' ブレンドモードをサポートするか確認|
 |[setLoadingImage](#setLoadingImage)|ローディング画像を設定|
-|[startLoading](#startLoading)||
-|[updateLoading](#updateLoading)||
-|[endLoading](#endLoading)||
+|[startLoading](#startLoading)|ローディング画像の表示を開始|
+|[updateLoading](#updateLoading)|ローディング画像の状態を更新|
+|[endLoading](#endLoading)|ローディング画像の表示を終了|
 |[printLoadingError](#printLoadingError)||
 |[eraseLoadingError](#eraseLoadingError)||
 |[printError](#printError)||
@@ -205,17 +205,23 @@ FPSMeter 用
 
 定義: startLoading()
 
+ローディング画像の表示を開始
+
 ***
 
 ### updateLoading
 
 定義: updateLoading()
 
+ローディング画像の状態を更新
+
 ***
 
 ### endLoading
 
 定義: endLoading()
+
+ローディング画像の表示を終了
 
 ***
 
