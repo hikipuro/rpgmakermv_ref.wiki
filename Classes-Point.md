@@ -2,7 +2,7 @@
 
 (ver.1.6.2)
 
-定義場所: rpg_core.js
+定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **クラスの属性**
 - 継承元: [PIXI.Point](Classes-PIXI.Point)
