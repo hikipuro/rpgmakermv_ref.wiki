@@ -37,7 +37,7 @@
 |[isFontLoaded](#isFontLoaded)||
 |[playVideo](#playVideo)||
 |[_playVideo](#_playVideo)||
-|[isVideoPlaying](#isVideoPlaying)||
+|[isVideoPlaying](#isVideoPlaying)|動画が再生中か確認|
 |[canPlayVideoType](#canPlayVideoType)||
 |[setVideoVolume](#setVideoVolume)||
 |[pageToCanvasX](#pageToCanvasX)||
@@ -75,7 +75,7 @@
 |[_onVideoError](#_onVideoError)||
 |[_onVideoEnd](#_onVideoEnd)||
 |[_updateVisibility](#_updateVisibility)||
-|[_isVideoVisible](#_isVideoVisible)||
+|[_isVideoVisible](#_isVideoVisible)|動画が表示中か確認|
 |[_setupEventHandlers](#_setupEventHandlers)||
 |[_onWindowResize](#_onWindowResize)||
 |[_onKeyDown](#_onKeyDown)||
@@ -292,6 +292,8 @@ FPSMeter を非表示にする
 ### isVideoPlaying
 
 定義: isVideoPlaying()
+
+動画が再生中か確認
 
 ***
 
@@ -522,6 +524,8 @@ FPSMeter を非表示にする
 ### _isVideoVisible
 
 定義: _isVideoVisible()
+
+動画が表示中か確認
 
 ***
 
