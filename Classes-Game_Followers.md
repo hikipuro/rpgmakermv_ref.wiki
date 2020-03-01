@@ -7,6 +7,7 @@
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **関連項目**
+- [Game_Follower](Classes-Game_Follower)
 - [Game_Player](Classes-Game_Player)
 
 
