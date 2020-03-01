@@ -13,10 +13,10 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|_path|string|"js/plugins/"||
-|_scripts|Array|[]||
-|_errorUrls|Array|[]||
-|_parameters|object|{}||
+|_path|string|"js/plugins/"|(Static) |
+|_scripts|Array|[]|(Static) |
+|_errorUrls|Array|[]|(Static) |
+|_parameters|object|{}|(Static) |
 
 ## メソッド
 
