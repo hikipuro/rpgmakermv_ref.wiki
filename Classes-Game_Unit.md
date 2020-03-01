@@ -4,7 +4,7 @@
 
 Game_Party と Game_Troop の親クラス
 
-定義場所: rpg_objects.js
+定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 
 ## メソッド
