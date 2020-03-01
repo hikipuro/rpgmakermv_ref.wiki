@@ -11,6 +11,7 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [Game_Interpreter](Classes-Game_Interpreter)
 
 
 ## メソッド
