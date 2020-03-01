@@ -28,7 +28,7 @@
 |[startLoading](#startLoading)|ローディング画像の表示を開始|
 |[updateLoading](#updateLoading)|ローディング画像の状態を更新|
 |[endLoading](#endLoading)|ローディング画像の表示を終了|
-|[printLoadingError](#printLoadingError)||
+|[printLoadingError](#printLoadingError)|ロードエラーメッセージを画面に表示|
 |[eraseLoadingError](#eraseLoadingError)||
 |[printError](#printError)||
 |[showFps](#showFps)||
@@ -230,6 +230,8 @@ FPSMeter 用
 ### printLoadingError
 
 定義: printLoadingError()
+
+ロードエラーメッセージを画面に表示
 
 ***
 
