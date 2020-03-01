@@ -31,8 +31,8 @@
 |[printLoadingError](#printLoadingError)|ロードエラーメッセージを画面に表示|
 |[eraseLoadingError](#eraseLoadingError)|ロードエラーメッセージを画面から消去|
 |[printError](#printError)||
-|[showFps](#showFps)||
-|[hideFps](#hideFps)||
+|[showFps](#showFps)|FPSMeter を表示する|
+|[hideFps](#hideFps)|FPSMeter を非表示にする|
 |[loadFont](#loadFont)||
 |[isFontLoaded](#isFontLoaded)||
 |[playVideo](#playVideo)||
@@ -253,11 +253,15 @@ FPSMeter 用
 
 定義: showFps()
 
+FPSMeter を表示する
+
 ***
 
 ### hideFps
 
 定義: hideFps()
+
+FPSMeter を非表示にする
 
 ***
 
