@@ -13,6 +13,8 @@
 
 **関連項目**
 - [Scene_Base](Classes-Scene_Base)
+- [Sprite_Animation](Classes-Sprite_Animation)
+- [Spriteset_Base](Classes-Spriteset_Base)
 
 ## フィールド
 
