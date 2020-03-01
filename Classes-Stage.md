@@ -9,6 +9,9 @@
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
 
+**関連項目**
+- [Scene_Base](Classes-Scene_Base)
+
 ## メソッド
 
 |名前|説明|
