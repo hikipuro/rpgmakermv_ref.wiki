@@ -49,3 +49,226 @@
 |[makeSavefileInfo](#makeSavefileInfo)||
 |[makeSaveContents](#makeSaveContents)||
 |[extractSaveContents](#extractSaveContents)||
+
+***
+
+### loadDatabase
+
+定義: loadDatabase()
+
+***
+
+### loadDataFile
+
+定義: loadDataFile()
+
+***
+
+### isDatabaseLoaded
+
+定義: isDatabaseLoaded()
+
+***
+
+### loadMapData
+
+定義: loadMapData()
+
+***
+
+### makeEmptyMap
+
+定義: makeEmptyMap()
+
+***
+
+### isMapLoaded
+
+定義: isMapLoaded()
+
+***
+
+### onLoad
+
+定義: onLoad()
+
+***
+
+### extractMetadata
+
+定義: extractMetadata()
+
+***
+
+### checkError
+
+定義: checkError()
+
+***
+
+### isBattleTest
+
+定義: isBattleTest()
+
+***
+
+### isEventTest
+
+定義: isEventTest()
+
+***
+
+### isSkill
+
+定義: isSkill()
+
+***
+
+### isItem
+
+定義: isItem()
+
+***
+
+### isWeapon
+
+定義: isWeapon()
+
+***
+
+### isArmor
+
+定義: isArmor()
+
+***
+
+### createGameObjects
+
+定義: createGameObjects()
+
+***
+
+### setupNewGame
+
+定義: setupNewGame()
+
+***
+
+### setupBattleTest
+
+定義: setupBattleTest()
+
+***
+
+### setupEventTest
+
+定義: setupEventTest()
+
+***
+
+### loadGlobalInfo
+
+定義: loadGlobalInfo()
+
+***
+
+### saveGlobalInfo
+
+定義: saveGlobalInfo()
+
+***
+
+### isThisGameFile
+
+定義: isThisGameFile()
+
+***
+
+### isAnySavefileExists
+
+定義: isAnySavefileExists()
+
+***
+
+### latestSavefileId
+
+定義: latestSavefileId()
+
+***
+
+### loadAllSavefileImages
+
+定義: loadAllSavefileImages()
+
+***
+
+### loadSavefileImages
+
+定義: loadSavefileImages()
+
+***
+
+### maxSavefiles
+
+定義: maxSavefiles()
+
+***
+
+### saveGame
+
+定義: saveGame()
+
+***
+
+### loadGame
+
+定義: loadGame()
+
+***
+
+### loadSavefileInfo
+
+定義: loadSavefileInfo()
+
+***
+
+### lastAccessedSavefileId
+
+定義: lastAccessedSavefileId()
+
+***
+
+### saveGameWithoutRescue
+
+定義: saveGameWithoutRescue()
+
+***
+
+### loadGameWithoutRescue
+
+定義: loadGameWithoutRescue()
+
+***
+
+### selectSavefileForNewGame
+
+定義: selectSavefileForNewGame()
+
+***
+
+### makeSavefileInfo
+
+定義: makeSavefileInfo()
+
+***
+
+### makeSaveContents
+
+定義: makeSaveContents()
+
+***
+
+### extractSaveContents
+
+定義: extractSaveContents()
+
