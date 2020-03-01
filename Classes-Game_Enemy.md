@@ -9,6 +9,9 @@
 **クラスの属性**
 - 継承元: [Game_Battler](Classes-Game_Battler)
 
+**関連項目**
+- [Game_Troop](Classes-Game_Troop)
+
 
 ## メソッド
 
