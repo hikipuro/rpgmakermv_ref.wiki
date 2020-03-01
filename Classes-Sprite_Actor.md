@@ -4,7 +4,7 @@
 
 アクターの表示
 
-定義場所: rpg_sprites.js
+定義場所: [rpg_sprites.js](Classes#rpg_spritesjs)
 
 **クラスの属性**
 - 継承元: [Sprite_Battler](Classes-Sprite_Battler)
