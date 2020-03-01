@@ -27,8 +27,8 @@
 |[attachReservation](#attachReservation)||
 |[detachReservation](#detachReservation)||
 |[create](#create)||
-|[isActive](#isActive)||
-|[isReady](#isReady)||
+|[isActive](#isActive)|シーンがアクティブか確認|
+|[isReady](#isReady)|シーンが開始可能か確認|
 |[start](#start)||
 |[update](#update)||
 |[stop](#stop)||
@@ -81,11 +81,25 @@
 
 定義: isActive()
 
+シーンがアクティブか確認
+
+#### 戻り値
+
+- アクティブ: true
+- 非アクティブ: false
+
 ***
 
 ### isReady
 
 定義: isReady()
+
+シーンが開始可能か確認
+
+#### 戻り値
+
+- 開始可能: true
+- それ以外: false
 
 ***
 
