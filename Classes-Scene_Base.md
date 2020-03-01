@@ -31,7 +31,7 @@
 |[isReady](#isReady)|シーンが開始可能か確認|
 |[start](#start)|シーンを開始する|
 |[update](#update)||
-|[stop](#stop)||
+|[stop](#stop)|シーンを停止する|
 |[isBusy](#isBusy)||
 |[terminate](#terminate)||
 |[createWindowLayer](#createWindowLayer)||
@@ -124,6 +124,12 @@ this._active = true;
 ### stop
 
 定義: stop()
+
+シーンを開始する
+
+```js
+this._active = false;
+```
 
 ***
 
