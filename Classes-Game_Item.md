@@ -8,6 +8,8 @@
 
 **関連項目**
 - [Game_Action](Classes-Game_Action)
+- [Game_Actor](Classes-Game_Actor)
+- [Game_Party](Classes-Game_Party)
 
 ## メソッド
 
