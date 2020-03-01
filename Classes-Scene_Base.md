@@ -9,12 +9,21 @@
 **クラスの属性**
 - 継承元: [Stage](Classes-Stage)
 
+## フィールド
+
+|名前                 |型       |初期値                    |説明|
+|--------------------|---------|-------------------------|-|
+|_active             |boolean  |false                    ||
+|_fadeSign           |number   |0                        ||
+|_fadeDuration       |number   |0                        ||
+|_fadeSprite         |         |null                     ||
+|_imageReservationId |number   |Utils.generateRuntimeId()||
 
 ## メソッド
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[attachReservation](#attachReservation)||
 |[detachReservation](#detachReservation)||
 |[create](#create)||
@@ -43,6 +52,10 @@
 ### initialize
 
 定義: initialize()
+
+初期化
+
+コンストラクタから呼ばれる
 
 ***
 
