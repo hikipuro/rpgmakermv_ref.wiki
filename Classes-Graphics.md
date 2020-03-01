@@ -20,8 +20,8 @@
 |[render](#render)|ステージを描画する|
 |[isWebGL](#isWebGL)|レンダリングタイプが WebGL か確認|
 |[hasWebGL](#hasWebGL)|実行中のブラウザが WebGL をサポートしているか確認|
-|[canUseDifferenceBlend](#canUseDifferenceBlend)||
-|[canUseSaturationBlend](#canUseSaturationBlend)||
+|[canUseDifferenceBlend](#canUseDifferenceBlend)|'difference' ブレンドモードをサポートするか確認|
+|[canUseSaturationBlend](#canUseSaturationBlend)|'saturation' ブレンドモードをサポートするか確認|
 |[setLoadingImage](#setLoadingImage)||
 |[startLoading](#startLoading)||
 |[updateLoading](#updateLoading)||
@@ -175,11 +175,15 @@ FPSMeter 用
 
 定義: canUseDifferenceBlend()
 
+'difference' ブレンドモードをサポートするか確認
+
 ***
 
 ### canUseSaturationBlend
 
 定義: canUseSaturationBlend()
+
+'saturation' ブレンドモードをサポートするか確認
 
 ***
 
