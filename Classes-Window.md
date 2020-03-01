@@ -38,10 +38,10 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
-|[update](#update)||
-|[move](#move)||
-|[isOpen](#isOpen)||
+|[initialize](#initialize)|初期化|
+|[update](#update)|ウインドウを更新する|
+|[move](#move)|ウインドウを移動する|
+|[isOpen](#isOpen)|ウインドウが開いているか確認|
 |[isClosed](#isClosed)||
 |[setCursorRect](#setCursorRect)||
 |[setTone](#setTone)||
@@ -60,4 +60,148 @@
 |[_updateContents](#_updateContents)||
 |[_updateArrows](#_updateArrows)||
 |[_updatePauseSign](#_updatePauseSign)||
+
+***
+
+### initialize
+
+定義: initialize()
+
+初期化。コンストラクタから呼ばれる
+
+***
+
+### update
+
+定義: update()
+
+ウインドウを更新する。毎フレーム呼ばれる
+
+***
+
+### move
+
+定義: move(x, y, width, height)
+
+ウインドウを移動する
+
+***
+
+### isOpen
+
+定義: isOpen()
+
+ウインドウが開いているか確認
+
+```js
+return this._openness >= 255;
+```
+
+***
+
+### isClosed
+
+定義: isClosed()
+
+***
+
+### setCursorRect
+
+定義: setCursorRect()
+
+***
+
+### setTone
+
+定義: setTone()
+
+***
+
+### addChildToBack
+
+定義: addChildToBack()
+
+***
+
+### updateTransform
+
+定義: updateTransform()
+
+***
+
+### _createAllParts
+
+定義: _createAllParts()
+
+***
+
+### _onWindowskinLoad
+
+定義: _onWindowskinLoad()
+
+***
+
+### _refreshAllParts
+
+定義: _refreshAllParts()
+
+***
+
+### _refreshBack
+
+定義: _refreshBack()
+
+***
+
+### _refreshFrame
+
+定義: _refreshFrame()
+
+***
+
+### _refreshCursor
+
+定義: _refreshCursor()
+
+***
+
+### _refreshContents
+
+定義: _refreshContents()
+
+***
+
+### _refreshArrows
+
+定義: _refreshArrows()
+
+***
+
+### _refreshPauseSign
+
+定義: _refreshPauseSign()
+
+***
+
+### _updateCursor
+
+定義: _updateCursor()
+
+***
+
+### _updateContents
+
+定義: _updateContents()
+
+***
+
+### _updateArrows
+
+定義: _updateArrows()
+
+***
+
+### _updatePauseSign
+
+定義: _updatePauseSign()
 
