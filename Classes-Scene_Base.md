@@ -198,7 +198,7 @@ Scene_Base では空の実装。継承先で実装する
 
 |引数|型|デフォルト値|説明|
 |-|-|-|-|
-|duration|number|30|フェードインの時間|
+|duration|number|30|フェードインの時間 (フレーム数)|
 |white|boolean|false|白: true, 黒: false|
 
 ***
@@ -211,7 +211,7 @@ Scene_Base では空の実装。継承先で実装する
 
 |引数|型|デフォルト値|説明|
 |-|-|-|-|
-|duration|number|30|フェードインの時間|
+|duration|number|30|フェードアウトの時間 (フレーム数)|
 |white|boolean|false|白: true, 黒: false|
 
 ***
