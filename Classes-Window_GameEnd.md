@@ -4,7 +4,7 @@
 
 ゲーム終了画面のタイトルへ戻る選択
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_Command](Classes-Window_Command)
