@@ -8,6 +8,9 @@
 
 **関連項目**
 - [BattleManager](Classes-BattleManager)
+- [Game_Battler](Classes-Game_Battler)
+- [Game_Actor](Classes-Game_Actor)
+- [Scene_ItemBase](Classes-Scene_ItemBase)
 
 ## メソッド
 
