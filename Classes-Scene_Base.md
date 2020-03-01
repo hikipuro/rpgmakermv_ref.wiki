@@ -18,6 +18,7 @@
 |_fadeDuration       |number   |0                        |フェードイン・アウトの残り時間 (フレーム数)|
 |_fadeSprite         |[ScreenSprite](Classes-ScreenSprite)|null|フェードイン・アウトで使用するスプライト|
 |_imageReservationId |number   |Utils.generateRuntimeId()||
+|_windowLayer        |[WindowLayer](Classes-WindowLayer)|undefined|ウインドウのレイヤー|
 
 ## メソッド
 
