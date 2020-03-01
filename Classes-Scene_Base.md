@@ -35,7 +35,7 @@
 |[isBusy](#isBusy)|シーンが処理中か確認|
 |[terminate](#terminate)|シーンを終了する|
 |[createWindowLayer](#createWindowLayer)|ウインドウレイヤーを作成する|
-|[addWindow](#addWindow)||
+|[addWindow](#addWindow)|ウインドウを追加する|
 |[startFadeIn](#startFadeIn)||
 |[startFadeOut](#startFadeOut)||
 |[createFadeSprite](#createFadeSprite)||
@@ -173,7 +173,13 @@ Scene_Base では空の実装。継承先で実装する
 
 ### addWindow
 
-定義: addWindow()
+定義: addWindow(window)
+
+ウインドウレイヤーに引数で指定されたウインドウを追加する
+
+|引数|型|説明|
+|-|-|-|
+|window|PIXI.DisplayObject|追加するウインドウ|
 
 ***
 
