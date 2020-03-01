@@ -4,7 +4,7 @@
 
 Game_Character の親クラス。すべてのキャラクタに共通の座標と画像等の基本情報を扱う
 
-定義場所: rpg_objects.js
+定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 
 ## メソッド
