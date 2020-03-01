@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+ゲーム画面全体を覆うスプライト
+
 定義場所: rpg_core.js
 
 **クラスの属性**
@@ -19,6 +21,14 @@
 |_colorText|string|""||
 |_blue|number|-1||
 |YEPWarned|boolean|false|(Static)|
+
+## プロパティ
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|opacity|number||不透明度 (0 - 255)|
+|anchor||||
+|blendMode||||
 
 ## メソッド
 
