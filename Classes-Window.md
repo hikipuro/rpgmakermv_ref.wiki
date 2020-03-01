@@ -7,6 +7,33 @@
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
 
+## フィールド
+
+|名前                 |型       |初期値                    |説明|
+|--------------------|---------|-------------------------|-|
+|_isWindow           |boolean  |true                    ||
+|_windowskin         |   |null                    ||
+|_width              |number  |0                        ||
+|_height             |number  |0                        ||
+|_cursorRect         |Rectangle  |new Rectangle()       ||
+|_openness           |number  |255                      ||
+|_animationCount     |number  |0                        ||
+|_padding            |number  |18                       ||
+|_margin             |number  |4                        ||
+|_colorTone          |Array.\<number\> |[0, 0, 0]       ||
+|_windowSpriteContainer|      |null                        ||
+|_windowBackSprite     |      |null                        ||
+|_windowCursorSprite   |      |null                        ||
+|_windowFrameSprite    |      |null                        ||
+|_windowContentsSprite |      |null                        ||
+|_windowArrowSprites   |      |[]                          ||
+|_windowPauseSignSprite|      |null                        ||
+|origin                |Point |new Point()                 ||
+|active                |boolean|true                        ||
+|downArrowVisible      |boolean|false                       ||
+|upArrowVisible        |boolean|false                       ||
+|pause                 |boolean|false                       ||
+
 ## メソッド
 
 |名前|説明|
