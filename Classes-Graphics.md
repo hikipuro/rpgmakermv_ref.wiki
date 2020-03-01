@@ -80,7 +80,7 @@
 |[_onWindowResize](#_onWindowResize)||
 |[_onKeyDown](#_onKeyDown)||
 |[_onTouchEnd](#_onTouchEnd)||
-|[_switchFPSMeter](#_switchFPSMeter)||
+|[_switchFPSMeter](#_switchFPSMeter)|FPSMeter の表示を切り替え|
 |[_switchStretchMode](#_switchStretchMode)||
 |[_switchFullScreen](#_switchFullScreen)||
 |[_isFullScreen](#_isFullScreen)||
@@ -550,6 +550,14 @@ FPSMeter を非表示にする
 ### _switchFPSMeter
 
 定義: _switchFPSMeter()
+
+FPSMeter の表示を切り替え (F2 キーの処理)
+
+次の状態を巡回する
+
+- 非表示
+- FPS を表示
+- 処理時間を表示
 
 ***
 
