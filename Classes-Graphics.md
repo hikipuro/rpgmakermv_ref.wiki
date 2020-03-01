@@ -69,7 +69,7 @@
 |[_createFontLoader](#_createFontLoader)||
 |[_centerElement](#_centerElement)||
 |[_disableTextSelection](#_disableTextSelection)||
-|[_disableContextMenu](#_disableContextMenu)||
+|[_disableContextMenu](#_disableContextMenu)|右クリックメニューの表示を禁止する|
 |[_applyCanvasFilter](#_applyCanvasFilter)||
 |[_onVideoLoad](#_onVideoLoad)||
 |[_onVideoError](#_onVideoError)||
@@ -484,6 +484,8 @@ FPSMeter を非表示にする
 ### _disableContextMenu
 
 定義: _disableContextMenu()
+
+右クリックメニューの表示を禁止する
 
 ***
 
