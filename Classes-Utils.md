@@ -4,7 +4,7 @@
 
 ユーティリティメソッドが等が定義されています。
 
-定義場所: rpg_core.js 155行目から
+定義場所: [rpg_core.js](Classes#rpg_corejs) 155行目から
 
 **クラスの属性**
 - Static クラス
