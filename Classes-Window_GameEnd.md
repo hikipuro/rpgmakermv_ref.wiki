@@ -18,3 +18,27 @@
 |[updatePlacement](#updatePlacement)||
 |[makeCommandList](#makeCommandList)||
 
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### windowWidth
+
+定義: windowWidth()
+
+***
+
+### updatePlacement
+
+定義: updatePlacement()
+
+***
+
+### makeCommandList
+
+定義: makeCommandList()
+
