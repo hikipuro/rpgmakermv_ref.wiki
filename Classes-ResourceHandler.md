@@ -15,3 +15,21 @@
 |[exists](#exists)||
 |[retry](#retry)||
 
+***
+
+### createLoader
+
+定義: createLoader()
+
+***
+
+### exists
+
+定義: exists()
+
+***
+
+### retry
+
+定義: retry()
+
