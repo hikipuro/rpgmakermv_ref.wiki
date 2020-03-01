@@ -34,7 +34,7 @@
 |[stop](#stop)|シーンを停止する|
 |[isBusy](#isBusy)|シーンが処理中か確認|
 |[terminate](#terminate)|シーンを終了する|
-|[createWindowLayer](#createWindowLayer)||
+|[createWindowLayer](#createWindowLayer)|ウインドウレイヤーを作成する|
 |[addWindow](#addWindow)||
 |[startFadeIn](#startFadeIn)||
 |[startFadeOut](#startFadeOut)||
@@ -163,6 +163,11 @@ Scene_Base では空の実装。継承先で実装する
 ### createWindowLayer
 
 定義: createWindowLayer()
+
+ウインドウレイヤーを作成する (ウインドウを表示するためのコンテナ)。
+
+#### 関連項目
+- [WindowLayer](Classes-WindowLayer)
 
 ***
 
