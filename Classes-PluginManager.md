@@ -35,6 +35,12 @@
 
 定義: setup(plugins)
 
+プラグインのロードと設定
+
+|引数|型|説明|
+|-|-|-|
+|plugins|Array.\<object\>|プラグインの設定内容|
+
 ***
 
 ### checkErrors
