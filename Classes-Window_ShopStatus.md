@@ -4,7 +4,7 @@
 
 ショップ画面ですでに持っている量とアクターの装備状態を表示
 
-定義場所: rpg_windows.js
+定義場所: [rpg_windows.js](Classes#rpg_windowsjs)
 
 **クラスの属性**
 - 継承元: [Window_Base](Classes-Window_Base)
