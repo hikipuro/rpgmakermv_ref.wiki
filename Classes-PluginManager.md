@@ -21,3 +21,39 @@
 |[loadScript](#loadScript)||
 |[onError](#onError)||
 
+***
+
+### setup
+
+定義: setup()
+
+***
+
+### checkErrors
+
+定義: checkErrors()
+
+***
+
+### parameters
+
+定義: parameters()
+
+***
+
+### setParameters
+
+定義: setParameters()
+
+***
+
+### loadScript
+
+定義: loadScript()
+
+***
+
+### onError
+
+定義: onError()
+
