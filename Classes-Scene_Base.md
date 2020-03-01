@@ -205,9 +205,14 @@ Scene_Base では空の実装。継承先で実装する
 
 ### startFadeOut
 
-定義: startFadeOut()
+定義: startFadeOut(duration, white)
 
 画面をフェードアウト
+
+|引数|型|デフォルト値|説明|
+|-|-|-|-|
+|duration|number|30|フェードインの時間|
+|white|boolean|false|白: true, 黒: false|
 
 ***
 
