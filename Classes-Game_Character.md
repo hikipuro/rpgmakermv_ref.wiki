@@ -2,7 +2,7 @@
 
 (ver.1.6.2)
 
-Game_Player, Game_Follower, GameVehicle, Game_Event の親クラス
+Game_Player, Game_Follower, Game_Vehicle, Game_Event の親クラス
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
@@ -12,7 +12,7 @@ Game_Player, Game_Follower, GameVehicle, Game_Event の親クラス
 **関連項目**
 - [Game_Player](Classes-Game_Player)
 - [Game_Follower](Classes-Game_Follower)
-- [GameVehicle](Classes-GameVehicle)
+- [Game_Vehicle](Classes-Game_Vehicle)
 - [Game_Event](Classes-Game_Event)
 
 
