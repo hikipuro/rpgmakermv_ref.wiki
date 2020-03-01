@@ -17,7 +17,7 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[onRemoveAsAChild](#onRemoveAsAChild)||
+|[onRemoveAsAChild](#onRemoveAsAChild)|すべての子要素を取り除く|
 |[move](#move)||
 |[update](#update)||
 |[renderCanvas](#renderCanvas)||
@@ -38,6 +38,10 @@
 ### onRemoveAsAChild
 
 定義: onRemoveAsAChild()
+
+すべての子要素を取り除く
+
+このオブジェクトが親要素から取り除かれた時に自動的に呼ばれる
 
 ***
 
