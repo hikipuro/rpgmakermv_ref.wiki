@@ -26,7 +26,7 @@
 |[initialize](#initialize)|初期化|
 |[attachReservation](#attachReservation)||
 |[detachReservation](#detachReservation)||
-|[create](#create)||
+|[create](#create)|シーンを作成する|
 |[isActive](#isActive)|シーンがアクティブか確認|
 |[isReady](#isReady)|シーンが開始可能か確認|
 |[start](#start)|シーンを開始する|
@@ -74,6 +74,10 @@
 ### create
 
 定義: create()
+
+シーンを作成する
+
+Scene_Base では空の実装。継承先で実装する
 
 ***
 
