@@ -11,6 +11,7 @@
 - [Game_Battler](Classes-Game_Battler)
 - [Game_Actor](Classes-Game_Actor)
 - [Scene_ItemBase](Classes-Scene_ItemBase)
+- [Window_MenuActor](Classes-Window_MenuActor)
 
 ## メソッド
 
