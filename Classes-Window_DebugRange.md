@@ -26,3 +26,76 @@
 |[processCancel](#processCancel)||
 |[setEditWindow](#setEditWindow)||
 
+***
+
+### initialize
+
+定義: initialize()
+
+***
+
+### windowWidth
+
+定義: windowWidth()
+
+***
+
+### windowHeight
+
+定義: windowHeight()
+
+***
+
+### maxItems
+
+定義: maxItems()
+
+***
+
+### update
+
+定義: update()
+
+***
+
+### mode
+
+定義: mode()
+
+***
+
+### topId
+
+定義: topId()
+
+***
+
+### refresh
+
+定義: refresh()
+
+***
+
+### drawItem
+
+定義: drawItem()
+
+***
+
+### isCancelTriggered
+
+定義: isCancelTriggered()
+
+***
+
+### processCancel
+
+定義: processCancel()
+
+***
+
+### setEditWindow
+
+定義: setEditWindow()
+
+
