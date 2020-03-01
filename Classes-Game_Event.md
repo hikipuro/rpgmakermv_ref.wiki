@@ -11,6 +11,7 @@
 
 **関連項目**
 - [Game_Map](Classes-Game_Map)
+- [Game_Interpreter](Classes-Game_Interpreter)
 
 ## メソッド
 
