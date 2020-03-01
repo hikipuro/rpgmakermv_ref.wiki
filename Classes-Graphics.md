@@ -36,7 +36,7 @@
 |[loadFont](#loadFont)||
 |[isFontLoaded](#isFontLoaded)||
 |[playVideo](#playVideo)|動画を再生する|
-|[_playVideo](#_playVideo)||
+|[_playVideo](#_playVideo)|動画を再生する|
 |[isVideoPlaying](#isVideoPlaying)|動画が再生中か確認|
 |[canPlayVideoType](#canPlayVideoType)||
 |[setVideoVolume](#setVideoVolume)||
@@ -291,7 +291,15 @@ FPSMeter を非表示にする
 
 ### _playVideo
 
-定義: _playVideo()
+定義: _playVideo(src)
+
+動画を再生する (内部的な処理)
+
+playVideo() から呼ばれる
+
+|引数|型|説明|
+|-|-|-|
+|src|string|動画の URL|
 
 ***
 
