@@ -4,7 +4,7 @@
 
 データベースで定義されたサウンドを再生する
 
-定義場所: rpg_managers.js
+定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
 **クラスの属性**
 - Static クラス
