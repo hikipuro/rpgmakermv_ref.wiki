@@ -35,7 +35,7 @@
 |[hideFps](#hideFps)|FPSMeter を非表示にする|
 |[loadFont](#loadFont)||
 |[isFontLoaded](#isFontLoaded)||
-|[playVideo](#playVideo)||
+|[playVideo](#playVideo)|動画を再生する|
 |[_playVideo](#_playVideo)||
 |[isVideoPlaying](#isVideoPlaying)|動画が再生中か確認|
 |[canPlayVideoType](#canPlayVideoType)||
@@ -279,7 +279,13 @@ FPSMeter を非表示にする
 
 ### playVideo
 
-定義: playVideo()
+定義: playVideo(src)
+
+動画を再生する
+
+|引数|型|説明|
+|-|-|-|
+|src|string|動画の URL|
 
 ***
 
