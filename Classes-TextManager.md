@@ -9,6 +9,9 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [System.json](Json-System.json)
+
 ## プロパティ
 
 |名前|型|説明|
