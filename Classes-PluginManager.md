@@ -9,6 +9,9 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [ShaderTilemap](Classes-ShaderTilemap)
+
 ## フィールド
 
 |名前|型|初期値|説明|
