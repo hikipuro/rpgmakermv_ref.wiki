@@ -34,7 +34,7 @@
 |[webStorageExists](#webStorageExists)||
 |[removeWebStorage](#removeWebStorage)||
 |[localFileDirectoryPath](#localFileDirectoryPath)||
-|[localFilePath](#localFilePath)||
+|[localFilePath](#localFilePath)|ローカルファイルのパスを取得する|
 |[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
 
 ***
@@ -259,9 +259,19 @@
 
 定義: localFilePath(savefileId)
 
+ローカルファイルのパスを取得する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(string)
+
+- savefileId < 0: [localFileDirectoryPath](#localFileDirectoryPath)() + "config.rpgsave"
+- savefileId == 0: [localFileDirectoryPath](#localFileDirectoryPath)() + "global.rpgsave"
+- savefileId > 0: [localFileDirectoryPath](#localFileDirectoryPath)() + "file%1.rpgsave" (%1 に savefileId が入る)
 
 ***
 
