@@ -348,6 +348,8 @@ $gamePlayer        = new Game_Player();
 
 #### 戻り値
 
+(boolean)
+
 - 実行中のゲーム用のファイルの場合: true
 - 他のゲーム用のファイルの場合: false
 
@@ -432,9 +434,17 @@ $gamePlayer        = new Game_Player();
 
 定義: loadSavefileInfo(savefileId)
 
+セーブファイルの情報を取得する
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(object) セーブファイルの情報
+
+[global.rpgsave](Json-global.rpgsave) 中の1つのオブジェクト
 
 ***
 
