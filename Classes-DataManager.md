@@ -47,7 +47,7 @@
 |[loadDataFile](#loadDataFile)||
 |[isDatabaseLoaded](#isDatabaseLoaded)||
 |[loadMapData](#loadMapData)||
-|[makeEmptyMap](#makeEmptyMap)||
+|[makeEmptyMap](#makeEmptyMap)|空のマップデータを作成する|
 |[isMapLoaded](#isMapLoaded)|マップデータがロードされているか確認|
 |[onLoad](#onLoad)||
 |[extractMetadata](#extractMetadata)||
@@ -119,6 +119,10 @@
 ### makeEmptyMap
 
 定義: makeEmptyMap()
+
+空のマップデータを作成する
+
+作成された空のマップは $dataMap グローバル変数にセットされる
 
 ***
 
