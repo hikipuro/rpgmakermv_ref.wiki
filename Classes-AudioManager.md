@@ -2,7 +2,7 @@
 
 (ver.1.6.2)
 
-BGM, BGS, ME, SE を扱う
+BGM, BGS, ME, SE を管理
 
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
@@ -61,6 +61,11 @@ BGM, BGS, ME, SE を扱う
 
 BGMを再生する
 
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
+|pos|number||
+
 ***
 
 ### playEncryptedBgm
@@ -69,11 +74,22 @@ BGMを再生する
 
 BGMを再生する
 
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
+|pos|number||
+
 ***
 
 ### createDecryptBuffer
 
 定義: createDecryptBuffer(url, bgm, pos)
+
+|引数|型|説明|
+|-|-|-|
+|url|string||
+|bgm|object||
+|pos|number||
 
 ***
 
@@ -81,11 +97,19 @@ BGMを再生する
 
 定義: replayBgm(bgm)
 
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
+
 ***
 
 ### isCurrentBgm
 
 定義: isCurrentBgm(bgm)
+
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
 
 ***
 
@@ -93,11 +117,20 @@ BGMを再生する
 
 定義: updateBgmParameters(bgm)
 
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
+
 ***
 
 ### updateCurrentBgm
 
 定義: updateCurrentBgm(bgm, pos)
+
+|引数|型|説明|
+|-|-|-|
+|bgm|object||
+|pos|number||
 
 ***
 
@@ -111,11 +144,19 @@ BGMを再生する
 
 定義: fadeOutBgm(duration)
 
+|引数|型|説明|
+|-|-|-|
+|duration|number||
+
 ***
 
 ### fadeInBgm
 
 定義: fadeInBgm(duration)
+
+|引数|型|説明|
+|-|-|-|
+|duration|number||
 
 ***
 
@@ -123,11 +164,20 @@ BGMを再生する
 
 定義: playBgs(bgs, pos)
 
+|引数|型|説明|
+|-|-|-|
+|bgs|object||
+|pos|number||
+
 ***
 
 ### replayBgs
 
 定義: replayBgs(bgs)
+
+|引数|型|説明|
+|-|-|-|
+|bgs|object||
 
 ***
 
@@ -135,17 +185,30 @@ BGMを再生する
 
 定義: isCurrentBgs(bgs)
 
+|引数|型|説明|
+|-|-|-|
+|bgs|object||
+
 ***
 
 ### updateBgsParameters
 
 定義: updateBgsParameters(bgs)
 
+|引数|型|説明|
+|-|-|-|
+|bgs|object||
+
 ***
 
 ### updateCurrentBgs
 
 定義: updateCurrentBgs(bgs, pos)
+
+|引数|型|説明|
+|-|-|-|
+|bgs|object||
+|pos|number||
 
 ***
 
@@ -159,11 +222,19 @@ BGMを再生する
 
 定義: fadeOutBgs(duration)
 
+|引数|型|説明|
+|-|-|-|
+|duration|number||
+
 ***
 
 ### fadeInBgs
 
 定義: fadeInBgs(duration)
+
+|引数|型|説明|
+|-|-|-|
+|duration|number||
 
 ***
 
@@ -171,17 +242,29 @@ BGMを再生する
 
 定義: playMe(me)
 
+|引数|型|説明|
+|-|-|-|
+|me|object||
+
 ***
 
 ### updateMeParameters
 
 定義: updateMeParameters(me)
 
+|引数|型|説明|
+|-|-|-|
+|me|object||
+
 ***
 
 ### fadeOutMe
 
 定義: fadeOutMe(duration)
+
+|引数|型|説明|
+|-|-|-|
+|duration|number||
 
 ***
 
@@ -195,11 +278,20 @@ BGMを再生する
 
 定義: playSe(se)
 
+|引数|型|説明|
+|-|-|-|
+|se|object||
+
 ***
 
 ### updateSeParameters
 
 定義: updateSeParameters(buffer, se)
+
+|引数|型|説明|
+|-|-|-|
+|buffer|||
+|se|object||
 
 ***
 
@@ -213,17 +305,29 @@ BGMを再生する
 
 定義: playStaticSe(se)
 
+|引数|型|説明|
+|-|-|-|
+|se|object||
+
 ***
 
 ### loadStaticSe
 
 定義: loadStaticSe(se)
 
+|引数|型|説明|
+|-|-|-|
+|se|object||
+
 ***
 
 ### isStaticSe
 
 定義: isStaticSe(se)
+
+|引数|型|説明|
+|-|-|-|
+|se|object||
 
 ***
 
@@ -255,11 +359,22 @@ BGMを再生する
 
 定義: createBuffer(folder, name)
 
+|引数|型|説明|
+|-|-|-|
+|folder|||
+|name|||
+
 ***
 
 ### updateBufferParameters
 
 定義: updateBufferParameters(buffer, configVolume, audio)
+
+|引数|型|説明|
+|-|-|-|
+|buffer|||
+|configVolume|||
+|audio|||
 
 ***
 
@@ -285,4 +400,7 @@ BGMを再生する
 
 定義: checkWebAudioError(webAudio)
 
+|引数|型|説明|
+|-|-|-|
+|webAudio|||
 
