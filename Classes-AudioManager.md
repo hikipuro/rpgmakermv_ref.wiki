@@ -13,6 +13,7 @@ BGM, BGS, ME, SE を管理
 - [Html5Audio](Classes-Html5Audio)
 - [WebAudio](Classes-WebAudio)
 - [Decrypter](Classes-Decrypter)
+- [AudioObject](Objects-AudioObject)
 
 ## フィールド
 
@@ -97,7 +98,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -110,7 +111,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -124,7 +125,7 @@ BGMを再生する
 |引数|型|説明|
 |-|-|-|
 |url|string||
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -135,7 +136,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -147,7 +148,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -157,7 +158,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -167,7 +168,7 @@ BGMを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgm|object||
+|bgm|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -212,7 +213,7 @@ BGSを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgs|object||
+|bgs|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -223,7 +224,7 @@ BGSを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgs|object||
+|bgs|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -235,7 +236,7 @@ BGSを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgs|object||
+|bgs|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -245,7 +246,7 @@ BGSを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgs|object||
+|bgs|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -255,7 +256,7 @@ BGSを再生する
 
 |引数|型|説明|
 |-|-|-|
-|bgs|object||
+|bgs|[AudioObject](Objects-AudioObject)||
 |pos|number||
 
 ***
@@ -300,7 +301,7 @@ MEを再生する
 
 |引数|型|説明|
 |-|-|-|
-|me|object||
+|me|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -310,7 +311,7 @@ MEを再生する
 
 |引数|型|説明|
 |-|-|-|
-|me|object||
+|me|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -342,7 +343,7 @@ SEを再生する
 
 |引数|型|説明|
 |-|-|-|
-|se|object||
+|se|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -353,7 +354,7 @@ SEを再生する
 |引数|型|説明|
 |-|-|-|
 |buffer|||
-|se|object||
+|se|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -373,7 +374,7 @@ SEを停止する
 
 |引数|型|説明|
 |-|-|-|
-|se|object||
+|se|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -385,7 +386,7 @@ SEをプリロードする
 
 |引数|型|説明|
 |-|-|-|
-|se|object||
+|se|[AudioObject](Objects-AudioObject)||
 
 ***
 
@@ -397,7 +398,7 @@ SEがプリロード済みか確認する
 
 |引数|型|説明|
 |-|-|-|
-|se|object||
+|se|[AudioObject](Objects-AudioObject)||
 
 ***
 
