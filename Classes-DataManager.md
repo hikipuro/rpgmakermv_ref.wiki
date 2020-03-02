@@ -66,7 +66,7 @@
 |[saveGlobalInfo](#saveGlobalInfo)|グローバル設定ファイルを保存する|
 |[isThisGameFile](#isThisGameFile)|セーブファイルが実行中のゲーム用のファイルか確認する|
 |[isAnySavefileExists](#isAnySavefileExists)|実行中のゲーム用のセーブファイルが存在するか確認する|
-|[latestSavefileId](#latestSavefileId)||
+|[latestSavefileId](#latestSavefileId)|最後にセーブしたファイルの番号を取得する|
 |[loadAllSavefileImages](#loadAllSavefileImages)||
 |[loadSavefileImages](#loadSavefileImages)||
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
@@ -361,6 +361,8 @@ $gamePlayer        = new Game_Player();
 
 #### 戻り値
 
+(boolean)
+
 - 存在する: true
 - 存在しない: false
 
@@ -369,6 +371,12 @@ $gamePlayer        = new Game_Player();
 ### latestSavefileId
 
 定義: latestSavefileId()
+
+最後にセーブしたファイルの番号を取得する
+
+#### 戻り値
+
+(number) 最後にセーブしたセーブファイルの番号
 
 ***
 
