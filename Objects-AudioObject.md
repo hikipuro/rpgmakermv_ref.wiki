@@ -15,3 +15,6 @@ AudioObject の構造
 |pan   |number||
 |pitch |number||
 |volume|number||
+
+**関連項目**
+- [AudioManager](Classes-AudioManager)
