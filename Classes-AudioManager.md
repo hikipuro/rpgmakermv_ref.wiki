@@ -78,7 +78,7 @@ BGM, BGS, ME, SE を管理
 |[stopAll](#stopAll)||
 |[saveBgm](#saveBgm)||
 |[saveBgs](#saveBgs)||
-|[makeEmptyAudioObject](#makeEmptyAudioObject)||
+|[makeEmptyAudioObject](#makeEmptyAudioObject)|空のオーディオオブジェクトを作成する|
 |[createBuffer](#createBuffer)|オーディオバッファを作成する|
 |[updateBufferParameters](#updateBufferParameters)||
 |[audioFileExt](#audioFileExt)|オーディオファイルの拡張子を取得|
@@ -385,6 +385,12 @@ BGMを再生する
 ### makeEmptyAudioObject
 
 定義: makeEmptyAudioObject()
+
+空のオーディオオブジェクトを作成する
+
+#### 戻り値
+
+(object) { name: '', volume: 0, pitch: 0 }
 
 ***
 
