@@ -80,7 +80,7 @@
 |[loadGameWithoutRescue](#loadGameWithoutRescue)||
 |[selectSavefileForNewGame](#selectSavefileForNewGame)||
 |[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
-|[makeSaveContents](#makeSaveContents)||
+|[makeSaveContents](#makeSaveContents)|セーブファイルの内容を作成する|
 |[extractSaveContents](#extractSaveContents)||
 
 ***
@@ -488,13 +488,19 @@ $gamePlayer        = new Game_Player();
 
 #### 戻り値
 
-(SavefileInfo)
+([SavefileInfo](Objects-SavefileInfo))
 
 ***
 
 ### makeSaveContents
 
 定義: makeSaveContents()
+
+セーブファイルの内容を作成する
+
+#### 戻り値
+
+([SaveContents](Objects-SaveContents))
 
 ***
 
