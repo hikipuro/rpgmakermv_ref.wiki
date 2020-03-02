@@ -102,12 +102,12 @@
 
 データファイルを読み込む
 
-loadDatabase(), loadMapData() から呼ばれる
+[loadDatabase](#loadDatabase)(), [loadMapData](#loadMapData)() から呼ばれる
 
 - XMLHttpRequest を使用してファイルを読み込む
 - 成功した場合
   - name 引数で指定されたグローバル変数にファイルの内容をセット
-  - DataManager.onLoad() を呼び出す
+  - DataManager.[onLoad](#onLoad)() を呼び出す
 - 失敗した場合
   - DataManager._errorUrl に ファイルのURLをセット
 
