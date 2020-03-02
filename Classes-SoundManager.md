@@ -52,7 +52,8 @@
 
 主要なシステム効果音をプリロードする
 
-loadSystemSound() を呼び出し、 0 から 3 番の効果音を読み込む
+- loadSystemSound() を呼び出し、 0 から 3 番の効果音を読み込む
+- [Scene_Boot](Classes-Scene_Boot) から呼び出される
 
 ***
 
