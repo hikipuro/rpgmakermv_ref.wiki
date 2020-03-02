@@ -53,7 +53,7 @@
 |[isMapLoaded](#isMapLoaded)|マップデータがロードされているか確認|
 |[onLoad](#onLoad)||
 |[extractMetadata](#extractMetadata)||
-|[checkError](#checkError)||
+|[checkError](#checkError)|ファイルの読み込みエラーが発生しているか確認|
 |[isBattleTest](#isBattleTest)|戦闘テストモードか確認|
 |[isEventTest](#isEventTest)|イベントテストモードか確認|
 |[isSkill](#isSkill)|引数で指定された項目がスキルか確認|
@@ -183,6 +183,10 @@ loadDatabase(), loadMapData() から呼ばれる
 ### checkError
 
 定義: checkError()
+
+ファイルの読み込みエラーが発生しているか確認
+
+- 読み込みエラーが発生している場合は例外を投げる
 
 ***
 
