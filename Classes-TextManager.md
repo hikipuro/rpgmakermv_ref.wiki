@@ -111,7 +111,7 @@
 |[param](#param)||
 |[command](#command)||
 |[message](#message)||
-|[getter](#getter)||
+|[getter](#getter)|用語を読み込む|
 
 ***
 
@@ -123,7 +123,6 @@
 
 - [System.json](Json-System.json) の terms.basic 配列から読み込む
 - basicId が存在しない場合、空文字列を返す
-
 
 |引数|型|説明|
 |-|-|-|
@@ -140,6 +139,13 @@
 - 7: tpA
 - 8: exp
 - 9: expA
+
+#### 戻り値
+
+(string)
+
+- basicId が存在する場合: 用語の文字列
+- それ以外: 空文字列
 
 ***
 
@@ -165,3 +171,24 @@
 
 定義: getter(method, param)
 
+用語を読み込む
+
+method の名前のメソッドを param パラメータで呼び出す
+
+|引数|型|説明|
+|-|-|-|
+|method|string|メソッド名|
+|param|number|メソッドに渡すパラメータ|
+
+#### 戻り値
+
+(string)
+
+- param が存在する場合: 用語の文字列
+- それ以外: 空文字列
+
+#### 使用例
+
+```js
+TextManager.getter('basic', 0)
+```
