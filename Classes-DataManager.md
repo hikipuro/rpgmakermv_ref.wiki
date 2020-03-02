@@ -52,8 +52,8 @@
 |[onLoad](#onLoad)||
 |[extractMetadata](#extractMetadata)||
 |[checkError](#checkError)||
-|[isBattleTest](#isBattleTest)||
-|[isEventTest](#isEventTest)||
+|[isBattleTest](#isBattleTest)|戦闘テストモードか確認|
+|[isEventTest](#isEventTest)|イベントテストモードか確認|
 |[isSkill](#isSkill)||
 |[isItem](#isItem)||
 |[isWeapon](#isWeapon)||
@@ -150,11 +150,37 @@
 
 定義: isBattleTest()
 
+戦闘テストモードか確認
+
+```js
+return Utils.isOptionValid('btest');
+```
+
+### 戻り値
+
+(boolean)
+
+- 戦闘テストモード: true
+- それ以外: false
+
 ***
 
 ### isEventTest
 
 定義: isEventTest()
+
+イベントテストモードか確認
+
+```js
+return Utils.isOptionValid('etest');
+```
+
+### 戻り値
+
+(boolean)
+
+- イベントテストモード: true
+- それ以外: false
 
 ***
 
