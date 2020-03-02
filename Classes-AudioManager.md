@@ -57,7 +57,7 @@ BGM, BGS, ME, SE を管理
 |[stopBgm](#stopBgm)|BGMを停止する|
 |[fadeOutBgm](#fadeOutBgm)||
 |[fadeInBgm](#fadeInBgm)||
-|[playBgs](#playBgs)||
+|[playBgs](#playBgs)|BGSを再生する|
 |[replayBgs](#replayBgs)||
 |[isCurrentBgs](#isCurrentBgs)||
 |[updateBgsParameters](#updateBgsParameters)||
@@ -65,11 +65,11 @@ BGM, BGS, ME, SE を管理
 |[stopBgs](#stopBgs)|BGSを停止する|
 |[fadeOutBgs](#fadeOutBgs)||
 |[fadeInBgs](#fadeInBgs)||
-|[playMe](#playMe)||
+|[playMe](#playMe)|MEを再生する|
 |[updateMeParameters](#updateMeParameters)||
 |[fadeOutMe](#fadeOutMe)||
 |[stopMe](#stopMe)|MEを停止する|
-|[playSe](#playSe)||
+|[playSe](#playSe)|SEを再生する|
 |[updateSeParameters](#updateSeParameters)||
 |[stopSe](#stopSe)|SEを停止する|
 |[playStaticSe](#playStaticSe)||
@@ -199,6 +199,8 @@ BGMを停止する
 
 定義: playBgs(bgs, pos)
 
+BGSを再生する
+
 |引数|型|説明|
 |-|-|-|
 |bgs|object||
@@ -279,6 +281,8 @@ BGSを停止する
 
 定義: playMe(me)
 
+MEを再生する
+
 |引数|型|説明|
 |-|-|-|
 |me|object||
@@ -316,6 +320,8 @@ MEを停止する
 ### playSe
 
 定義: playSe(se)
+
+SEを再生する
 
 |引数|型|説明|
 |-|-|-|
