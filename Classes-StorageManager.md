@@ -41,49 +41,83 @@
 
 ### save
 
-定義: save()
+定義: save(savefileId, json)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
+|json|||
 
 ***
 
 ### load
 
-定義: load()
+定義: load(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### exists
 
-定義: exists()
+定義: exists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### remove
 
-定義: remove()
+定義: remove(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### backup
 
-定義: backup()
+定義: backup(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### backupExists
 
-定義: backupExists()
+定義: backupExists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### cleanBackup
 
-定義: cleanBackup()
+定義: cleanBackup(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### restoreBackup
 
-定義: restoreBackup()
+定義: restoreBackup(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
+
 
 ***
 
@@ -95,73 +129,123 @@
 
 ### saveToLocalFile
 
-定義: saveToLocalFile()
+定義: saveToLocalFile(savefileId, json)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
+|json|||
 
 ***
 
 ### loadFromLocalFile
 
-定義: loadFromLocalFile()
+定義: loadFromLocalFile(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### loadFromLocalBackupFile
 
-定義: loadFromLocalBackupFile()
+定義: loadFromLocalBackupFile(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### localFileBackupExists
 
-定義: localFileBackupExists()
+定義: localFileBackupExists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### localFileExists
 
-定義: localFileExists()
+定義: localFileExists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### removeLocalFile
 
-定義: removeLocalFile()
+定義: removeLocalFile(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### saveToWebStorage
 
-定義: saveToWebStorage()
+定義: saveToWebStorage(savefileId, json)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
+|json|||
 
 ***
 
 ### loadFromWebStorage
 
-定義: loadFromWebStorage()
+定義: loadFromWebStorage(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### loadFromWebStorageBackup
 
-定義: loadFromWebStorageBackup()
+定義: loadFromWebStorageBackup(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### webStorageBackupExists
 
-定義: webStorageBackupExists()
+定義: webStorageBackupExists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### webStorageExists
 
-定義: webStorageExists()
+定義: webStorageExists(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### removeWebStorage
 
-定義: removeWebStorage()
+定義: removeWebStorage(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
@@ -173,11 +257,19 @@
 
 ### localFilePath
 
-定義: localFilePath()
+定義: localFilePath(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
 ***
 
 ### webStorageKey
 
-定義: webStorageKey()
+定義: webStorageKey(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number|セーブファイルの番号|
 
