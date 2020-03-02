@@ -70,7 +70,7 @@
 |[isAnySavefileExists](#isAnySavefileExists)|実行中のゲーム用のセーブファイルが存在するか確認する|
 |[latestSavefileId](#latestSavefileId)|最後にセーブしたファイルの番号を取得する|
 |[loadAllSavefileImages](#loadAllSavefileImages)||
-|[loadSavefileImages](#loadSavefileImages)||
+|[loadSavefileImages](#loadSavefileImages)|セーブ・ロード画面で使用する画像をロードする|
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
 |[saveGame](#saveGame)||
 |[loadGame](#loadGame)|セーブデータを読み込む|
@@ -394,9 +394,13 @@ $gamePlayer        = new Game_Player();
 
 定義: loadSavefileImages(info)
 
+セーブ・ロード画面で使用する画像をロードする
+
+info.characters, info.faces で指定されいてる画像をロードする
+
 |引数|型|説明|
 |-|-|-|
-|info|||
+|info|[SavefileInfo](Objects-SavefileInfo)|セーブファイル情報|
 
 ***
 
