@@ -45,8 +45,8 @@
 |-|-|
 |[loadDatabase](#loadDatabase)|データベース全体を読み込む|
 |[loadDataFile](#loadDataFile)|データファイルを読み込む|
-|[isDatabaseLoaded](#isDatabaseLoaded)||
-|[loadMapData](#loadMapData)||
+|[isDatabaseLoaded](#isDatabaseLoaded)|データベースの読み込みが完了しているか確認|
+|[loadMapData](#loadMapData)|マップデータの読み込み|
 |[makeEmptyMap](#makeEmptyMap)|空のマップデータを作成する|
 |[isMapLoaded](#isMapLoaded)|マップデータがロードされているか確認|
 |[onLoad](#onLoad)||
@@ -120,15 +120,25 @@ loadDatabase(), loadMapData() から呼ばれる
 
 定義: isDatabaseLoaded()
 
+データベースの読み込みが完了しているか確認
+
 ***
 
 ### loadMapData
 
 定義: loadMapData(mapId)
 
+マップデータの読み込み
+
+- data/Map[mapId引数の値].json からマップデータを読み込む
+- 成功した場合
+  - $dataMap グローバル変数にファイルの内容をセット
+- 失敗した場合
+  - $dataMap グローバル変数に空のマップデータををセット
+
 |引数|型|説明|
 |-|-|-|
-|mapId|number||
+|mapId|number|マップデータのファイル番号|
 
 ***
 
