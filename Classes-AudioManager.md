@@ -9,6 +9,10 @@ BGM, BGS, ME, SE を管理
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [Html5Audio](Classes-Html5Audio)
+- [WebAudio](Classes-WebAudio)
+
 ## フィールド
 
 |名前|型|初期値|説明|
@@ -75,7 +79,7 @@ BGM, BGS, ME, SE を管理
 |[saveBgm](#saveBgm)||
 |[saveBgs](#saveBgs)||
 |[makeEmptyAudioObject](#makeEmptyAudioObject)||
-|[createBuffer](#createBuffer)||
+|[createBuffer](#createBuffer)|オーディオバッファを作成する|
 |[updateBufferParameters](#updateBufferParameters)||
 |[audioFileExt](#audioFileExt)|オーディオファイルの拡張子を取得|
 |[shouldUseHtml5Audio](#shouldUseHtml5Audio)||
@@ -388,10 +392,16 @@ BGMを再生する
 
 定義: createBuffer(folder, name)
 
+オーディオバッファを作成する
+
 |引数|型|説明|
 |-|-|-|
-|folder|||
-|name|||
+|folder|string|フォルダ名|
+|name|string|ファイル名|
+
+#### 戻り値
+
+[Html5Audio](Classes-Html5Audio) または [WebAudio](Classes-WebAudio)
 
 ***
 
