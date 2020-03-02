@@ -28,6 +28,11 @@ SaveContents の構造
 |map         |[Game_Map](Classes-Game_Map)                  ||
 |player      |[Game_Player](Classes-Game_Player)            ||
 
+[$gameTemp](Classes-Game_Temp), 
+[$gameMessage](Classes-Game_Message), 
+[$gameTroop](Classes-Game_Troop) 
+の内容は保存されない
+
 **関連項目**
 - [DataManager](Classes-DataManager)
 - [file0.rpgsave](Json-file0.rpgsave)
