@@ -64,7 +64,7 @@
 |[setupEventTest](#setupEventTest)|イベントテスト用の設定を行う|
 |[loadGlobalInfo](#loadGlobalInfo)|グローバル設定ファイルを読み込む|
 |[saveGlobalInfo](#saveGlobalInfo)|グローバル設定ファイルを保存する|
-|[isThisGameFile](#isThisGameFile)||
+|[isThisGameFile](#isThisGameFile)|セーブファイルが実行中のゲーム用のファイルか確認する|
 |[isAnySavefileExists](#isAnySavefileExists)||
 |[latestSavefileId](#latestSavefileId)||
 |[loadAllSavefileImages](#loadAllSavefileImages)||
@@ -340,9 +340,16 @@ $gamePlayer        = new Game_Player();
 
 定義: isThisGameFile(savefileId)
 
+セーブファイルが実行中のゲーム用のファイルか確認する
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイル番号|
+
+#### 戻り値
+
+- 実行中のゲーム用のファイルの場合: true
+- 他のゲーム用のファイルの場合: false
 
 ***
 
