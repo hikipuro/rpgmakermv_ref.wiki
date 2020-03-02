@@ -43,8 +43,8 @@
 
 |名前|説明|
 |-|-|
-|[loadDatabase](#loadDatabase)||
-|[loadDataFile](#loadDataFile)||
+|[loadDatabase](#loadDatabase)|データベース全体を読み込む|
+|[loadDataFile](#loadDataFile)|データファイルを読み込む|
 |[isDatabaseLoaded](#isDatabaseLoaded)||
 |[loadMapData](#loadMapData)||
 |[makeEmptyMap](#makeEmptyMap)|空のマップデータを作成する|
@@ -87,11 +87,20 @@
 
 定義: loadDatabase()
 
+データベース全体を読み込む
+
+- _databaseFiles フィールドを巡回してファイルを読み込み
+- グローバル変数にセット
+
 ***
 
 ### loadDataFile
 
 定義: loadDataFile(name, src)
+
+データファイルを読み込む
+
+loadDatabase(), loadMapData() から呼ばれる
 
 |引数|型|説明|
 |-|-|-|
