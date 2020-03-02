@@ -88,7 +88,7 @@
 
 |引数|型|説明|
 |-|-|-|
-|sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+|sceneClass|[Scene_Base](Classes-Scene_Base)|Scene_Base から派生しているクラス|
 
 ***
 
@@ -316,7 +316,7 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 
 |引数|型|説明|
 |-|-|-|
-|sceneClass|Scene_Base|Scene_Base から派生しているクラスの名前|
+|sceneClass|[Scene_Base](Classes-Scene_Base)|Scene_Base から派生しているクラス|
 
 ***
 
