@@ -63,7 +63,7 @@
 |[setupBattleTest](#setupBattleTest)|戦闘テスト用の設定を行う|
 |[setupEventTest](#setupEventTest)|イベントテスト用の設定を行う|
 |[loadGlobalInfo](#loadGlobalInfo)|グローバル設定ファイルを読み込む|
-|[saveGlobalInfo](#saveGlobalInfo)||
+|[saveGlobalInfo](#saveGlobalInfo)|グローバル設定ファイルを保存する|
 |[isThisGameFile](#isThisGameFile)||
 |[isAnySavefileExists](#isAnySavefileExists)||
 |[latestSavefileId](#latestSavefileId)||
@@ -328,9 +328,11 @@ $gamePlayer        = new Game_Player();
 
 定義: saveGlobalInfo(info)
 
+グローバル設定ファイルを保存する
+
 |引数|型|説明|
 |-|-|-|
-|info|||
+|info|[global.rpgsave](Json-global.rpgsave)|グローバル設定|
 
 ***
 
