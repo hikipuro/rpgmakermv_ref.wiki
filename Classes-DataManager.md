@@ -81,7 +81,7 @@
 |[selectSavefileForNewGame](#selectSavefileForNewGame)||
 |[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
 |[makeSaveContents](#makeSaveContents)|セーブファイルの内容を作成する|
-|[extractSaveContents](#extractSaveContents)||
+|[extractSaveContents](#extractSaveContents)|セーブファイルの内容を各グローバル変数に展開する|
 
 ***
 
@@ -508,6 +508,8 @@ $gamePlayer        = new Game_Player();
 
 定義: extractSaveContents(contents)
 
+セーブファイルの内容を各グローバル変数に展開する
+
 |引数|型|説明|
 |-|-|-|
-|contents|object||
+|contents|[SaveContents](Objects-SaveContents)|セーブファイルの内容|
