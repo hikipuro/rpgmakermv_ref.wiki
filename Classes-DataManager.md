@@ -7,6 +7,34 @@
 **クラスの属性**
 - Static クラス
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|_globalId|string|"RPGMV"|(Static) |
+|_lastAccessedId|number|1|(Static) |
+|_errorUrl|string|null|(Static) |
+|_databaseFiles|Array.\<object\>|※1|(Static) |
+
+※1
+```js
+[
+  { name: '$dataActors',       src: 'Actors.json'       },
+  { name: '$dataClasses',      src: 'Classes.json'      },
+  { name: '$dataSkills',       src: 'Skills.json'       },
+  { name: '$dataItems',        src: 'Items.json'        },
+  { name: '$dataWeapons',      src: 'Weapons.json'      },
+  { name: '$dataArmors',       src: 'Armors.json'       },
+  { name: '$dataEnemies',      src: 'Enemies.json'      },
+  { name: '$dataTroops',       src: 'Troops.json'       },
+  { name: '$dataStates',       src: 'States.json'       },
+  { name: '$dataAnimations',   src: 'Animations.json'   },
+  { name: '$dataTilesets',     src: 'Tilesets.json'     },
+  { name: '$dataCommonEvents', src: 'CommonEvents.json' },
+  { name: '$dataSystem',       src: 'System.json'       },
+  { name: '$dataMapInfos',     src: 'MapInfos.json'     }
+]
+```
 
 ## メソッド
 
