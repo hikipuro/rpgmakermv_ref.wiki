@@ -51,7 +51,7 @@ BGM, BGS, ME, SE を管理
 |[playEncryptedBgm](#playEncryptedBgm)||
 |[createDecryptBuffer](#createDecryptBuffer)||
 |[replayBgm](#replayBgm)||
-|[isCurrentBgm](#isCurrentBgm)||
+|[isCurrentBgm](#isCurrentBgm)|現在再生中のBGMか確認|
 |[updateBgmParameters](#updateBgmParameters)||
 |[updateCurrentBgm](#updateCurrentBgm)||
 |[stopBgm](#stopBgm)|BGMを停止する|
@@ -59,7 +59,7 @@ BGM, BGS, ME, SE を管理
 |[fadeInBgm](#fadeInBgm)|BGMをフェードインする|
 |[playBgs](#playBgs)|BGSを再生する|
 |[replayBgs](#replayBgs)||
-|[isCurrentBgs](#isCurrentBgs)||
+|[isCurrentBgs](#isCurrentBgs)|現在再生中のBGSか確認|
 |[updateBgsParameters](#updateBgsParameters)||
 |[updateCurrentBgs](#updateCurrentBgs)||
 |[stopBgs](#stopBgs)|BGSを停止する|
@@ -139,6 +139,8 @@ BGMを再生する
 ### isCurrentBgm
 
 定義: isCurrentBgm(bgm)
+
+現在再生中のBGMか確認
 
 |引数|型|説明|
 |-|-|-|
@@ -225,6 +227,8 @@ BGSを再生する
 ### isCurrentBgs
 
 定義: isCurrentBgs(bgs)
+
+現在再生中のBGSか確認
 
 |引数|型|説明|
 |-|-|-|
