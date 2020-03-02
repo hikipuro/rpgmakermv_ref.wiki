@@ -12,6 +12,7 @@ BGM, BGS, ME, SE を管理
 **関連項目**
 - [Html5Audio](Classes-Html5Audio)
 - [WebAudio](Classes-WebAudio)
+- [Decrypter](Classes-Decrypter)
 
 ## フィールド
 
