@@ -442,9 +442,7 @@ $gamePlayer        = new Game_Player();
 
 #### 戻り値
 
-(object) セーブファイルの情報
-
-[global.rpgsave](Json-global.rpgsave) 中の1つのオブジェクト
+([SavefileInfo](Objects-SavefileInfo)) セーブファイルの情報
 
 ***
 
