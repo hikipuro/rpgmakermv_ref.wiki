@@ -62,7 +62,7 @@
 |[setupNewGame](#setupNewGame)|ニューゲーム用の設定を行う|
 |[setupBattleTest](#setupBattleTest)|戦闘テスト用の設定を行う|
 |[setupEventTest](#setupEventTest)|イベントテスト用の設定を行う|
-|[loadGlobalInfo](#loadGlobalInfo)||
+|[loadGlobalInfo](#loadGlobalInfo)|グローバル設定ファイルを読み込む|
 |[saveGlobalInfo](#saveGlobalInfo)||
 |[isThisGameFile](#isThisGameFile)||
 |[isAnySavefileExists](#isAnySavefileExists)||
@@ -313,6 +313,14 @@ $gamePlayer        = new Game_Player();
 ### loadGlobalInfo
 
 定義: loadGlobalInfo()
+
+グローバル設定ファイルを読み込む
+
+#### 戻り値
+
+([global.rpgsave](Json-global.rpgsave))
+
+読み込みに失敗した場合: 空配列
 
 ***
 
