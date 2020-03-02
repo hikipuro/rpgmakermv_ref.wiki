@@ -28,11 +28,11 @@ BGM, BGS, ME, SE を管理
 |_bgmBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のBGMのバッファ|
 |_bgsBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のBGSのバッファ|
 |_meBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のMEのバッファ|
-|_seBuffers|Array|[]|(Static) 現在再生中のSEのバッファの配列|
+|_seBuffers|Array.\<[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)\>|[]|(Static) 現在再生中のSEのバッファの配列|
 |_staticBuffers|Array.\<[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)\>|[]|(Static) プリロード済みSEのバッファの配列|
 |_replayFadeTime|number|0.5|(Static) リプレイ時のフェード時間 (秒単位)|
 |_path|string|"audio/"|(Static) オーディオファイルのベースパス|
-|_blobUrl||null|(Static) 暗号化されたURL文字列 (createDecryptBuffer() で使用する)|
+|_blobUrl|string|null|(Static) URL文字列 (createDecryptBuffer() で使用する)|
 
 ## プロパティ
 
