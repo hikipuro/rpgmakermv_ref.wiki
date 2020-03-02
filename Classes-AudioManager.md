@@ -23,8 +23,8 @@ BGM, BGS, ME, SE を管理
 |_bgsVolume|number|100|(Static) |
 |_meVolume|number|100|(Static) |
 |_seVolume|number|100|(Static) |
-|_currentBgm||null|(Static) |
-|_currentBgs||null|(Static) |
+|_currentBgm|[AudioObject](Objects-AudioObject)|null|(Static) |
+|_currentBgs|[AudioObject](Objects-AudioObject)|null|(Static) |
 |_bgmBuffer||null|(Static) |
 |_bgsBuffer||null|(Static) |
 |_meBuffer||null|(Static) |
