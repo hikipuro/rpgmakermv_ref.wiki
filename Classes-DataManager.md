@@ -142,6 +142,9 @@
 |-|-|-|
 |mapId|number|マップデータのファイル番号|
 
+**関連項目**
+- [Map000.json](Json-Map000.json)
+
 ***
 
 ### makeEmptyMap
