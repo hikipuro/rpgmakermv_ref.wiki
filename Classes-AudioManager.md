@@ -82,7 +82,7 @@ BGM, BGS, ME, SE を管理
 |[createBuffer](#createBuffer)|オーディオバッファを作成する|
 |[updateBufferParameters](#updateBufferParameters)||
 |[audioFileExt](#audioFileExt)|オーディオファイルの拡張子を取得|
-|[shouldUseHtml5Audio](#shouldUseHtml5Audio)||
+|[shouldUseHtml5Audio](#shouldUseHtml5Audio)|Html5Audio の使用を強制するか確認|
 |[checkErrors](#checkErrors)||
 |[checkWebAudioError](#checkWebAudioError)||
 
@@ -435,6 +435,12 @@ BGMを再生する
 ### shouldUseHtml5Audio
 
 定義: shouldUseHtml5Audio()
+
+Html5Audio の使用を強制するか確認
+
+#### 戻り値
+
+(boolean) false
 
 ***
 
