@@ -56,10 +56,10 @@
 |[checkError](#checkError)||
 |[isBattleTest](#isBattleTest)|戦闘テストモードか確認|
 |[isEventTest](#isEventTest)|イベントテストモードか確認|
-|[isSkill](#isSkill)||
-|[isItem](#isItem)||
-|[isWeapon](#isWeapon)||
-|[isArmor](#isArmor)||
+|[isSkill](#isSkill)|引数で指定された項目がスキルか確認|
+|[isItem](#isItem)|引数で指定された項目がアイテムか確認|
+|[isWeapon](#isWeapon)|引数で指定された項目が武器か確認|
+|[isArmor](#isArmor)|引数で指定された項目が防具か確認|
 |[createGameObjects](#createGameObjects)|グローバル変数を初期化する|
 |[setupNewGame](#setupNewGame)|ニューゲーム用の設定を行う|
 |[setupBattleTest](#setupBattleTest)|戦闘テスト用の設定を行う|
@@ -228,9 +228,18 @@ return Utils.isOptionValid('etest');
 
 定義: isSkill(item)
 
+引数で指定された項目がスキルか確認
+
 |引数|型|説明|
 |-|-|-|
-|item|||
+|item|object||
+
+#### 戻り値
+
+(boolean)
+
+- スキルの場合: true
+- それ以外: false
 
 ***
 
@@ -238,9 +247,18 @@ return Utils.isOptionValid('etest');
 
 定義: isItem(item)
 
+引数で指定された項目がアイテムか確認
+
 |引数|型|説明|
 |-|-|-|
-|item|||
+|item|object||
+
+#### 戻り値
+
+(boolean)
+
+- アイテムの場合: true
+- それ以外: false
 
 ***
 
@@ -248,9 +266,18 @@ return Utils.isOptionValid('etest');
 
 定義: isWeapon(item)
 
+引数で指定された項目が武器か確認
+
 |引数|型|説明|
 |-|-|-|
-|item|||
+|item|object||
+
+#### 戻り値
+
+(boolean)
+
+- 武器の場合: true
+- それ以外: false
 
 ***
 
@@ -258,9 +285,18 @@ return Utils.isOptionValid('etest');
 
 定義: isArmor(item)
 
+引数で指定された項目が防具か確認
+
 |引数|型|説明|
 |-|-|-|
-|item|||
+|item|object||
+
+#### 戻り値
+
+(boolean)
+
+- 防具の場合: true
+- それ以外: false
 
 ***
 
