@@ -72,11 +72,11 @@
 |[loadAllSavefileImages](#loadAllSavefileImages)|セーブ・ロード画面で使用するすべての画像をロードする|
 |[loadSavefileImages](#loadSavefileImages)|セーブ・ロード画面で使用する画像をロードする|
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
-|[saveGame](#saveGame)||
+|[saveGame](#saveGame)|セーブデータを保存する|
 |[loadGame](#loadGame)|セーブデータを読み込む|
 |[loadSavefileInfo](#loadSavefileInfo)|セーブファイルの情報を取得する|
 |[lastAccessedSavefileId](#lastAccessedSavefileId)|最後にアクセスしたセーブファイルの番号を取得する|
-|[saveGameWithoutRescue](#saveGameWithoutRescue)||
+|[saveGameWithoutRescue](#saveGameWithoutRescue)|セーブデータを保存する (例外処理なし)|
 |[loadGameWithoutRescue](#loadGameWithoutRescue)|セーブデータを読み込む (例外処理なし)|
 |[selectSavefileForNewGame](#selectSavefileForNewGame)|ニューゲーム時のセーブファイル番号を選択する|
 |[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
@@ -422,9 +422,18 @@ info.characters, info.faces で指定されいてる画像をロードする
 
 定義: saveGame(savefileId)
 
+セーブデータを保存する
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 保存成功: true
+- 失敗: false
 
 ***
 
@@ -481,9 +490,18 @@ _lastAccessedId フィールドの値を返す
 
 定義: saveGameWithoutRescue(savefileId)
 
+セーブデータを保存する (例外処理なし)
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 保存成功: true
+- 失敗: false
 
 ***
 
