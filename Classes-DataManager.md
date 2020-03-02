@@ -73,11 +73,11 @@
 |[loadSavefileImages](#loadSavefileImages)||
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
 |[saveGame](#saveGame)||
-|[loadGame](#loadGame)||
+|[loadGame](#loadGame)|セーブデータを読み込む|
 |[loadSavefileInfo](#loadSavefileInfo)|セーブファイルの情報を取得する|
 |[lastAccessedSavefileId](#lastAccessedSavefileId)||
 |[saveGameWithoutRescue](#saveGameWithoutRescue)||
-|[loadGameWithoutRescue](#loadGameWithoutRescue)||
+|[loadGameWithoutRescue](#loadGameWithoutRescue)|セーブデータを読み込む (例外処理なし)|
 |[selectSavefileForNewGame](#selectSavefileForNewGame)|ニューゲーム時のセーブファイル番号を選択する|
 |[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
 |[makeSaveContents](#makeSaveContents)|セーブファイルの内容を作成する|
@@ -426,9 +426,18 @@ $gamePlayer        = new Game_Player();
 
 定義: loadGame(savefileId)
 
+セーブデータを読み込む
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 読み込み成功: true
+- 失敗: false
 
 ***
 
@@ -468,9 +477,20 @@ $gamePlayer        = new Game_Player();
 
 定義: loadGameWithoutRescue(savefileId)
 
+セーブデータを読み込む (例外処理なし)
+
+loadGame() から呼ばれる
+
 |引数|型|説明|
 |-|-|-|
-|savefileId|number||
+|savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 読み込み成功: true
+- 失敗: false
 
 ***
 
