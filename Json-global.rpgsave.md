@@ -1,6 +1,7 @@
 global.rpgsave の構造
 
 - save/global.rpgsave に配置されている (ローカル環境の場合)
+- インデックス 0 の項目は null (1 から始まる)
 
 ```js
 [
