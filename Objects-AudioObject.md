@@ -12,10 +12,10 @@ AudioObject の構造
 
 |名前   |型    |説明|
 |------|------|-|
-|name  |string|オーディオファイルの名前|
-|volume|number|音量|
-|pitch |number|ピッチ|
-|pan   |number|位相|
+|name  |string|オーディオファイルの名前 (拡張子なし)|
+|volume|number|音量 (0 - 100)|
+|pitch |number|ピッチ (0 - 100)|
+|pan   |number|位相 (0 - 100)|
 |pos   |number|再生位置|
 
 **関連項目**
