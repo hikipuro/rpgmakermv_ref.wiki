@@ -31,8 +31,8 @@
 |[loadFromWebStorage](#loadFromWebStorage)||
 |[loadFromWebStorageBackup](#loadFromWebStorageBackup)||
 |[webStorageBackupExists](#webStorageBackupExists)||
-|[webStorageExists](#webStorageExists)||
-|[removeWebStorage](#removeWebStorage)||
+|[webStorageExists](#webStorageExists)|WebStorage 上にセーブファイルが存在するか確認する|
+|[removeWebStorage](#removeWebStorage)|WebStorage からセーブファイルを削除|
 |[localFileDirectoryPath](#localFileDirectoryPath)|ローカルファイルのディレクトリパスを取得する|
 |[localFilePath](#localFilePath)|ローカルファイルのパスを取得する|
 |[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
@@ -233,15 +233,26 @@
 
 定義: webStorageExists(savefileId)
 
+WebStorage 上にセーブファイルが存在するか確認する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
 ### removeWebStorage
 
 定義: removeWebStorage(savefileId)
+
+WebStorage からセーブファイルを削除
 
 |引数|型|説明|
 |-|-|-|
@@ -257,9 +268,7 @@
 
 #### 戻り値
 
-(string)
-
-実行ファイルのパス + "save/"
+(string) 実行ファイルのパス + "save/"
 
 ***
 
