@@ -4,8 +4,12 @@ SavefileInfo の構造
 {
   "globalId": "RPGMV",
   "title": "ゲームのタイトル",
-  "characters": [],
-  "faces": [],
+  "characters": [
+    ["Actor1", 0]
+  ],
+  "faces": [
+    ["Actor1", 0]
+  ],
   "playtime": "",
   "timestamp": 0
 }
