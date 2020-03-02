@@ -19,20 +19,20 @@ BGM, BGS, ME, SE を管理
 |名前|型|初期値|説明|
 |-|-|-|-|
 |_masterVolume|number|1|(Static) マスター音量 (0 - 1)|
-|_bgmVolume|number|100|(Static) |
-|_bgsVolume|number|100|(Static) |
-|_meVolume|number|100|(Static) |
-|_seVolume|number|100|(Static) |
-|_currentBgm|[AudioObject](Objects-AudioObject)|null|(Static) |
-|_currentBgs|[AudioObject](Objects-AudioObject)|null|(Static) |
-|_bgmBuffer||null|(Static) |
-|_bgsBuffer||null|(Static) |
-|_meBuffer||null|(Static) |
-|_seBuffers|Array|[]|(Static) |
-|_staticBuffers|Array.\<[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)\>|[]|(Static) プリロード済みSEバッファの配列|
-|_replayFadeTime|number|0.5|(Static) |
-|_path|string|"audio/"|(Static) |
-|_blobUrl||null|(Static) |
+|_bgmVolume|number|100|(Static) BGM音量|
+|_bgsVolume|number|100|(Static) BGS音量|
+|_meVolume|number|100|(Static) ME音量|
+|_seVolume|number|100|(Static) SE音量|
+|_currentBgm|[AudioObject](Objects-AudioObject)|null|(Static) 現在のBGM|
+|_currentBgs|[AudioObject](Objects-AudioObject)|null|(Static) 現在のBGS|
+|_bgmBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のBGMのバッファ|
+|_bgsBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のBGSのバッファ|
+|_meBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のMEのバッファ|
+|_seBuffers|Array|[]|(Static) 現在再生中のSEのバッファの配列|
+|_staticBuffers|Array.\<[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)\>|[]|(Static) プリロード済みSEのバッファの配列|
+|_replayFadeTime|number|0.5|(Static) リプレイ時のフェード時間 (秒単位)|
+|_path|string|"audio/"|(Static) オーディオファイルのベースパス|
+|_blobUrl||null|(Static) 暗号化されたURL文字列 (createDecryptBuffer() で使用する)|
 
 ## プロパティ
 
