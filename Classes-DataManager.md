@@ -66,7 +66,7 @@
 |[latestSavefileId](#latestSavefileId)||
 |[loadAllSavefileImages](#loadAllSavefileImages)||
 |[loadSavefileImages](#loadSavefileImages)||
-|[maxSavefiles](#maxSavefiles)||
+|[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
 |[saveGame](#saveGame)||
 |[loadGame](#loadGame)||
 |[loadSavefileInfo](#loadSavefileInfo)||
@@ -276,6 +276,12 @@
 ### maxSavefiles
 
 定義: maxSavefiles()
+
+最大セーブファイル数を取得する
+
+#### 戻り値
+
+(number) 20
 
 ***
 
