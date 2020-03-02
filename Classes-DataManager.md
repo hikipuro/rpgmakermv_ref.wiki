@@ -51,8 +51,8 @@
 |[loadMapData](#loadMapData)|マップデータの読み込み|
 |[makeEmptyMap](#makeEmptyMap)|空のマップデータを作成する|
 |[isMapLoaded](#isMapLoaded)|マップデータがロードされているか確認|
-|[onLoad](#onLoad)||
-|[extractMetadata](#extractMetadata)||
+|[onLoad](#onLoad)|ファイルのロードが完了した時の処理|
+|[extractMetadata](#extractMetadata)|メタデータを展開する|
 |[checkError](#checkError)|ファイルの読み込みエラーが発生しているか確認|
 |[isBattleTest](#isBattleTest)|戦闘テストモードか確認|
 |[isEventTest](#isEventTest)|イベントテストモードか確認|
@@ -172,11 +172,27 @@ loadDatabase(), loadMapData() から呼ばれる
 
 定義: onLoad(object)
 
+ファイルのロードが完了した時の処理
+
+loadDataFile() で XHR オブジェクトの onload イベントで使用される
+
+|引数|型|説明|
+|-|-|-|
+|object|object|loadDataFile() の name で指定されたグローバル変数の内容|
+
 ***
 
 ### extractMetadata
 
 定義: extractMetadata(data)
+
+メタデータを展開する
+
+onLoad() から呼ばれる
+
+|引数|型|説明|
+|-|-|-|
+|data|object|展開されたデータを保存するオブジェクト|
 
 ***
 
