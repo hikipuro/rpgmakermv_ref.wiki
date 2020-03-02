@@ -107,7 +107,7 @@
 
 |名前|説明|
 |-|-|
-|[basic](#basic)||
+|[basic](#basic)|用語の基本ステータスの文字列を読み込む|
 |[param](#param)||
 |[command](#command)||
 |[message](#message)||
@@ -118,6 +118,28 @@
 ### basic
 
 定義: basic(basicId)
+
+用語の基本ステータスの文字列を読み込む
+
+- [System.json](Json-System.json) の terms.basic 配列から読み込む
+- basicId が存在しない場合、空文字列を返す
+
+
+|引数|型|説明|
+|-|-|-|
+|basicId|number|terms.basic 配列のインデックス|
+
+インデックス
+- 0: level
+- 1: levelA
+- 2: hp
+- 3: hpA
+- 4: mp
+- 5: mpA
+- 6: tp
+- 7: tpA
+- 8: exp
+- 9: expA
 
 ***
 
