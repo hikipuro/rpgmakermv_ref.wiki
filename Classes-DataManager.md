@@ -65,7 +65,7 @@
 |[loadGlobalInfo](#loadGlobalInfo)|グローバル設定ファイルを読み込む|
 |[saveGlobalInfo](#saveGlobalInfo)|グローバル設定ファイルを保存する|
 |[isThisGameFile](#isThisGameFile)|セーブファイルが実行中のゲーム用のファイルか確認する|
-|[isAnySavefileExists](#isAnySavefileExists)||
+|[isAnySavefileExists](#isAnySavefileExists)|実行中のゲーム用のセーブファイルが存在するか確認する|
 |[latestSavefileId](#latestSavefileId)||
 |[loadAllSavefileImages](#loadAllSavefileImages)||
 |[loadSavefileImages](#loadSavefileImages)||
@@ -356,6 +356,13 @@ $gamePlayer        = new Game_Player();
 ### isAnySavefileExists
 
 定義: isAnySavefileExists()
+
+実行中のゲーム用のセーブファイルが存在するか確認する
+
+#### 戻り値
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
