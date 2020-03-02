@@ -49,8 +49,8 @@ BGM, BGS, ME, SE を管理
 |名前|説明|
 |-|-|
 |[playBgm](#playBgm)|BGMを再生する|
-|[playEncryptedBgm](#playEncryptedBgm)||
-|[createDecryptBuffer](#createDecryptBuffer)||
+|[playEncryptedBgm](#playEncryptedBgm)|暗号化されたBGMを再生する|
+|[createDecryptBuffer](#createDecryptBuffer)|暗号化されたファイルからオーディオバッファを作成する|
 |[replayBgm](#replayBgm)||
 |[isCurrentBgm](#isCurrentBgm)|現在再生中のBGMか確認|
 |[updateBgmParameters](#updateBgmParameters)||
@@ -73,9 +73,9 @@ BGM, BGS, ME, SE を管理
 |[playSe](#playSe)|SEを再生する|
 |[updateSeParameters](#updateSeParameters)||
 |[stopSe](#stopSe)|SEを停止する|
-|[playStaticSe](#playStaticSe)||
-|[loadStaticSe](#loadStaticSe)||
-|[isStaticSe](#isStaticSe)||
+|[playStaticSe](#playStaticSe)|プリロード済みのSEを再生する|
+|[loadStaticSe](#loadStaticSe)|SEをプリロードする|
+|[isStaticSe](#isStaticSe)|SEがプリロード済みか確認する|
 |[stopAll](#stopAll)|すべての音声を停止する|
 |[saveBgm](#saveBgm)||
 |[saveBgs](#saveBgs)||
@@ -106,7 +106,7 @@ BGMを再生する
 
 定義: playEncryptedBgm(bgm, pos)
 
-BGMを再生する
+暗号化されたBGMを再生する
 
 |引数|型|説明|
 |-|-|-|
@@ -118,6 +118,8 @@ BGMを再生する
 ### createDecryptBuffer
 
 定義: createDecryptBuffer(url, bgm, pos)
+
+暗号化されたファイルからオーディオバッファを作成する
 
 |引数|型|説明|
 |-|-|-|
@@ -367,6 +369,8 @@ SEを停止する
 
 定義: playStaticSe(se)
 
+プリロード済みのSEを再生する
+
 |引数|型|説明|
 |-|-|-|
 |se|object||
@@ -377,6 +381,8 @@ SEを停止する
 
 定義: loadStaticSe(se)
 
+SEをプリロードする
+
 |引数|型|説明|
 |-|-|-|
 |se|object||
@@ -386,6 +392,8 @@ SEを停止する
 ### isStaticSe
 
 定義: isStaticSe(se)
+
+SEがプリロード済みか確認する
 
 |引数|型|説明|
 |-|-|-|
