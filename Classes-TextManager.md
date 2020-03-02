@@ -109,8 +109,8 @@
 |-|-|
 |[basic](#basic)|用語の基本ステータスの文字列を読み込む|
 |[param](#param)||
-|[command](#command)||
-|[message](#message)||
+|[command](#command)|用語のコマンドの文字列を読み込む|
+|[message](#message)|用語のメッセージの文字列を読み込む|
 |[getter](#getter)|用語を読み込む|
 
 ***
@@ -159,11 +159,43 @@
 
 定義: command(commandId)
 
+用語のコマンドの文字列を読み込む
+
+- [System.json](Json-System.json) の terms.commands 配列から読み込む
+- commandId が存在しない場合、空文字列を返す
+
+|引数|型|説明|
+|-|-|-|
+|commandId|number|terms.commands 配列のインデックス|
+
+#### 戻り値
+
+(string)
+
+- commandId が存在する場合: 用語の文字列
+- それ以外: 空文字列
+
 ***
 
 ### message
 
 定義: message(messageId)
+
+用語のメッセージの文字列を読み込む
+
+- [System.json](Json-System.json) の terms.messages オブジェクトから読み込む
+- messageId が存在しない場合、空文字列を返す
+
+|引数|型|説明|
+|-|-|-|
+|messageId|string|terms.messages オブジェクトのアイテム名|
+
+#### 戻り値
+
+(string)
+
+- messageId が存在する場合: 用語の文字列
+- それ以外: 空文字列
 
 ***
 
@@ -178,7 +210,7 @@ method の名前のメソッドを param パラメータで呼び出す
 |引数|型|説明|
 |-|-|-|
 |method|string|メソッド名|
-|param|number|メソッドに渡すパラメータ|
+|param|number or string|メソッドに渡すパラメータ|
 
 #### 戻り値
 
