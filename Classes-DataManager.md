@@ -102,10 +102,17 @@
 
 loadDatabase(), loadMapData() から呼ばれる
 
+- XMLHttpRequest を使用してファイルを読み込む
+- 成功した場合
+  - name 引数で指定されたグローバル変数にファイルの内容をセット
+  - DataManager.onLoad() を呼び出す
+- 失敗した場合
+  - DataManager._errorUrl に ファイルのURLをセット
+
 |引数|型|説明|
 |-|-|-|
-|name|string||
-|src|string||
+|name|string|グローバル変数の名前|
+|src|string|ファイルのURL|
 
 ***
 
