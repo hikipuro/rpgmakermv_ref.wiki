@@ -88,7 +88,12 @@
 
 ### loadDataFile
 
-定義: loadDataFile()
+定義: loadDataFile(name, src)
+
+|引数|型|説明|
+|-|-|-|
+|name|string||
+|src|string||
 
 ***
 
@@ -100,7 +105,11 @@
 
 ### loadMapData
 
-定義: loadMapData()
+定義: loadMapData(mapId)
+
+|引数|型|説明|
+|-|-|-|
+|mapId|number||
 
 ***
 
@@ -118,13 +127,13 @@
 
 ### onLoad
 
-定義: onLoad()
+定義: onLoad(object)
 
 ***
 
 ### extractMetadata
 
-定義: extractMetadata()
+定義: extractMetadata(data)
 
 ***
 
@@ -148,25 +157,41 @@
 
 ### isSkill
 
-定義: isSkill()
+定義: isSkill(item)
+
+|引数|型|説明|
+|-|-|-|
+|item|||
 
 ***
 
 ### isItem
 
-定義: isItem()
+定義: isItem(item)
+
+|引数|型|説明|
+|-|-|-|
+|item|||
 
 ***
 
 ### isWeapon
 
-定義: isWeapon()
+定義: isWeapon(item)
+
+|引数|型|説明|
+|-|-|-|
+|item|||
 
 ***
 
 ### isArmor
 
-定義: isArmor()
+定義: isArmor(item)
+
+|引数|型|説明|
+|-|-|-|
+|item|||
 
 ***
 
@@ -202,13 +227,21 @@
 
 ### saveGlobalInfo
 
-定義: saveGlobalInfo()
+定義: saveGlobalInfo(info)
+
+|引数|型|説明|
+|-|-|-|
+|info|||
 
 ***
 
 ### isThisGameFile
 
-定義: isThisGameFile()
+定義: isThisGameFile(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
@@ -232,7 +265,11 @@
 
 ### loadSavefileImages
 
-定義: loadSavefileImages()
+定義: loadSavefileImages(info)
+
+|引数|型|説明|
+|-|-|-|
+|info|||
 
 ***
 
@@ -244,19 +281,31 @@
 
 ### saveGame
 
-定義: saveGame()
+定義: saveGame(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
 ### loadGame
 
-定義: loadGame()
+定義: loadGame(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
 ### loadSavefileInfo
 
-定義: loadSavefileInfo()
+定義: loadSavefileInfo(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
@@ -268,13 +317,21 @@
 
 ### saveGameWithoutRescue
 
-定義: saveGameWithoutRescue()
+定義: saveGameWithoutRescue(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
 ### loadGameWithoutRescue
 
-定義: loadGameWithoutRescue()
+定義: loadGameWithoutRescue(savefileId)
+
+|引数|型|説明|
+|-|-|-|
+|savefileId|number||
 
 ***
 
@@ -298,5 +355,8 @@
 
 ### extractSaveContents
 
-定義: extractSaveContents()
+定義: extractSaveContents(contents)
 
+|引数|型|説明|
+|-|-|-|
+|contents|object||
