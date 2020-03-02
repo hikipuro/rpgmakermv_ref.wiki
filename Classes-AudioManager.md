@@ -19,10 +19,10 @@ BGM, BGS, ME, SE を管理
 |名前|型|初期値|説明|
 |-|-|-|-|
 |_masterVolume|number|1|(Static) マスター音量 (0 - 1)|
-|_bgmVolume|number|100|(Static) BGM音量|
-|_bgsVolume|number|100|(Static) BGS音量|
-|_meVolume|number|100|(Static) ME音量|
-|_seVolume|number|100|(Static) SE音量|
+|_bgmVolume|number|100|(Static) BGM音量 (0 - 100)|
+|_bgsVolume|number|100|(Static) BGS音量 (0 - 100)|
+|_meVolume|number|100|(Static) ME音量 (0 - 100)|
+|_seVolume|number|100|(Static) SE音量 (0 - 100)|
 |_currentBgm|[AudioObject](Objects-AudioObject)|null|(Static) 現在のBGM|
 |_currentBgs|[AudioObject](Objects-AudioObject)|null|(Static) 現在のBGS|
 |_bgmBuffer|[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)|null|(Static) 現在再生中のBGMのバッファ|
@@ -39,10 +39,10 @@ BGM, BGS, ME, SE を管理
 |名前|型|説明|
 |-|-|-|
 |masterVolume|number|マスター音量 (0 - 1)|
-|bgmVolume|number||
-|bgsVolume|number||
-|meVolume|number||
-|seVolume|number||
+|bgmVolume|number|BGM音量 (0 - 100)|
+|bgsVolume|number|BGS音量 (0 - 100)|
+|meVolume|number|ME音量 (0 - 100)|
+|seVolume|number|SE音量 (0 - 100)|
 
 ## メソッド
 
