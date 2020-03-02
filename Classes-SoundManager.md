@@ -2,45 +2,47 @@
 
 (ver.1.6.2)
 
-データベースで定義されたサウンドを再生する
+データベースで定義されたシステム効果音を再生する
 
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [System.json](Json-System.json)
 
 ## メソッド
 
 |名前|説明|
 |-|-|
-|[preloadImportantSounds](#preloadImportantSounds)||
-|[loadSystemSound](#loadSystemSound)||
-|[playSystemSound](#playSystemSound)||
-|[playCursor](#playCursor)||
-|[playOk](#playOk)||
-|[playCancel](#playCancel)||
-|[playBuzzer](#playBuzzer)||
-|[playEquip](#playEquip)||
-|[playSave](#playSave)||
-|[playLoad](#playLoad)||
-|[playBattleStart](#playBattleStart)||
-|[playEscape](#playEscape)||
-|[playEnemyAttack](#playEnemyAttack)||
-|[playEnemyDamage](#playEnemyDamage)||
-|[playEnemyCollapse](#playEnemyCollapse)||
-|[playBossCollapse1](#playBossCollapse1)||
-|[playBossCollapse2](#playBossCollapse2)||
-|[playActorDamage](#playActorDamage)||
-|[playActorCollapse](#playActorCollapse)||
-|[playRecovery](#playRecovery)||
-|[playMiss](#playMiss)||
-|[playEvasion](#playEvasion)||
-|[playMagicEvasion](#playMagicEvasion)||
-|[playReflection](#playReflection)||
-|[playShop](#playShop)||
-|[playUseItem](#playUseItem)||
-|[playUseSkill](#playUseSkill)||
+|[preloadImportantSounds](#preloadImportantSounds)|主要なシステム効果音をプリロードする|
+|[loadSystemSound](#loadSystemSound)|システム効果音をロードする|
+|[playSystemSound](#playSystemSound)|システム効果音を再生する|
+|[playCursor](#playCursor)|システム効果音 0 を再生する|
+|[playOk](#playOk)|システム効果音 1 を再生する|
+|[playCancel](#playCancel)|システム効果音 2 を再生する|
+|[playBuzzer](#playBuzzer)|システム効果音 3 を再生する|
+|[playEquip](#playEquip)|システム効果音 4 を再生する|
+|[playSave](#playSave)|システム効果音 5 を再生する|
+|[playLoad](#playLoad)|システム効果音 6 を再生する|
+|[playBattleStart](#playBattleStart)|システム効果音 7 を再生する|
+|[playEscape](#playEscape)|システム効果音 8 を再生する|
+|[playEnemyAttack](#playEnemyAttack)|システム効果音 9 を再生する|
+|[playEnemyDamage](#playEnemyDamage)|システム効果音 10 を再生する|
+|[playEnemyCollapse](#playEnemyCollapse)|システム効果音 11 を再生する|
+|[playBossCollapse1](#playBossCollapse1)|システム効果音 12 を再生する|
+|[playBossCollapse2](#playBossCollapse2)|システム効果音 13 を再生する|
+|[playActorDamage](#playActorDamage)|システム効果音 14 を再生する|
+|[playActorCollapse](#playActorCollapse)|システム効果音 15 を再生する|
+|[playRecovery](#playRecovery)|システム効果音 16 を再生する|
+|[playMiss](#playMiss)|システム効果音 17 を再生する|
+|[playEvasion](#playEvasion)|システム効果音 18 を再生する|
+|[playMagicEvasion](#playMagicEvasion)|システム効果音 19 を再生する|
+|[playReflection](#playReflection)|システム効果音 20 を再生する|
+|[playShop](#playShop)|システム効果音 21 を再生する|
+|[playUseItem](#playUseItem)|システム効果音 22 を再生する|
+|[playUseSkill](#playUseSkill)|システム効果音 23 を再生する|
 
 ***
 
@@ -48,17 +50,37 @@
 
 定義: preloadImportantSounds()
 
+主要なシステム効果音をプリロードする
+
+loadSystemSound() を呼び出し、 0 から 3 番の効果音を読み込む
+
 ***
 
 ### loadSystemSound
 
-定義: loadSystemSound()
+定義: loadSystemSound(n)
+
+システム効果音をロードする
+
+- [System.json](Json-System.json) の sounds 配列から効果音の設定を読み込む
+
+|引数|型|説明|
+|-|-|-|
+|n|number|sounds 配列のインデックス|
 
 ***
 
 ### playSystemSound
 
-定義: playSystemSound()
+定義: playSystemSound(n)
+
+システム効果音を再生する
+
+- [System.json](Json-System.json) の sounds 配列から効果音の設定を読み込む
+
+|引数|型|説明|
+|-|-|-|
+|n|number|sounds 配列のインデックス|
 
 ***
 
@@ -66,11 +88,15 @@
 
 定義: playCursor()
 
+システム効果音 0 を再生する
+
 ***
 
 ### playOk
 
 定義: playOk()
+
+システム効果音 1 を再生する
 
 ***
 
@@ -78,11 +104,15 @@
 
 定義: playCancel()
 
+システム効果音 2 を再生する
+
 ***
 
 ### playBuzzer
 
 定義: playBuzzer()
+
+システム効果音 3 を再生する
 
 ***
 
@@ -90,11 +120,15 @@
 
 定義: playEquip()
 
+システム効果音 4 を再生する
+
 ***
 
 ### playSave
 
 定義: playSave()
+
+システム効果音 5 を再生する
 
 ***
 
@@ -102,11 +136,15 @@
 
 定義: playLoad()
 
+システム効果音 6 を再生する
+
 ***
 
 ### playBattleStart
 
 定義: playBattleStart()
+
+システム効果音 7 を再生する
 
 ***
 
@@ -114,11 +152,15 @@
 
 定義: playEscape()
 
+システム効果音 8 を再生する
+
 ***
 
 ### playEnemyAttack
 
 定義: playEnemyAttack()
+
+システム効果音 9 を再生する
 
 ***
 
@@ -126,11 +168,15 @@
 
 定義: playEnemyDamage()
 
+システム効果音 10 を再生する
+
 ***
 
 ### playEnemyCollapse
 
 定義: playEnemyCollapse()
+
+システム効果音 11 を再生する
 
 ***
 
@@ -138,11 +184,15 @@
 
 定義: playBossCollapse1()
 
+システム効果音 12 を再生する
+
 ***
 
 ### playBossCollapse2
 
 定義: playBossCollapse2()
+
+システム効果音 13 を再生する
 
 ***
 
@@ -150,11 +200,15 @@
 
 定義: playActorDamage()
 
+システム効果音 14 を再生する
+
 ***
 
 ### playActorCollapse
 
 定義: playActorCollapse()
+
+システム効果音 15 を再生する
 
 ***
 
@@ -162,11 +216,15 @@
 
 定義: playRecovery()
 
+システム効果音 16 を再生する
+
 ***
 
 ### playMiss
 
 定義: playMiss()
+
+システム効果音 17 を再生する
 
 ***
 
@@ -174,11 +232,15 @@
 
 定義: playEvasion()
 
+システム効果音 18 を再生する
+
 ***
 
 ### playMagicEvasion
 
 定義: playMagicEvasion()
+
+システム効果音 19 を再生する
 
 ***
 
@@ -186,11 +248,15 @@
 
 定義: playReflection()
 
+システム効果音 20 を再生する
+
 ***
 
 ### playShop
 
 定義: playShop()
+
+システム効果音 21 を再生する
 
 ***
 
@@ -198,9 +264,13 @@
 
 定義: playUseItem()
 
+システム効果音 22 を再生する
+
 ***
 
 ### playUseSkill
 
 定義: playUseSkill()
+
+システム効果音 23 を再生する
 
