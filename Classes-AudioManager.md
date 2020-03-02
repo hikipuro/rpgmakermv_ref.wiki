@@ -9,6 +9,25 @@ BGM, BGS, ME, SE を管理
 **クラスの属性**
 - Static クラス
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|_masterVolume|number|1|(Static) マスター音量 (0 - 1)|
+|_bgmVolume|number|100|(Static) |
+|_bgsVolume|number|100|(Static) |
+|_meVolume|number|100|(Static) |
+|_seVolume|number|100|(Static) |
+|_currentBgm||null|(Static) |
+|_currentBgs||null|(Static) |
+|_bgmBuffer||null|(Static) |
+|_bgsBuffer||null|(Static) |
+|_meBuffer|||null(Static) |
+|_seBuffers|Array|[]|(Static) |
+|_staticBuffers|Array|[]|(Static) |
+|_replayFadeTime|number|0.5|(Static) |
+|_path|string|"audio/"|(Static) |
+|_blobUrl||null|(Static) |
 
 ## メソッド
 
