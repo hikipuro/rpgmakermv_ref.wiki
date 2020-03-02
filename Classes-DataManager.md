@@ -75,7 +75,7 @@
 |[saveGame](#saveGame)||
 |[loadGame](#loadGame)|セーブデータを読み込む|
 |[loadSavefileInfo](#loadSavefileInfo)|セーブファイルの情報を取得する|
-|[lastAccessedSavefileId](#lastAccessedSavefileId)||
+|[lastAccessedSavefileId](#lastAccessedSavefileId)|最後にアクセスしたセーブファイルの番号を取得する|
 |[saveGameWithoutRescue](#saveGameWithoutRescue)||
 |[loadGameWithoutRescue](#loadGameWithoutRescue)|セーブデータを読み込む (例外処理なし)|
 |[selectSavefileForNewGame](#selectSavefileForNewGame)|ニューゲーム時のセーブファイル番号を選択する|
@@ -460,6 +460,14 @@ $gamePlayer        = new Game_Player();
 ### lastAccessedSavefileId
 
 定義: lastAccessedSavefileId()
+
+最後にアクセスしたセーブファイルの番号を取得する
+
+_lastAccessedId フィールドの値を返す
+
+#### 戻り値
+
+(number) 最後にアクセスしたセーブファイルの番号
 
 ***
 
