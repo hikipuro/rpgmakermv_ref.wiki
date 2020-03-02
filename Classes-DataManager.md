@@ -72,12 +72,12 @@
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
 |[saveGame](#saveGame)||
 |[loadGame](#loadGame)||
-|[loadSavefileInfo](#loadSavefileInfo)||
+|[loadSavefileInfo](#loadSavefileInfo)|セーブファイルの情報を取得する|
 |[lastAccessedSavefileId](#lastAccessedSavefileId)||
 |[saveGameWithoutRescue](#saveGameWithoutRescue)||
 |[loadGameWithoutRescue](#loadGameWithoutRescue)||
 |[selectSavefileForNewGame](#selectSavefileForNewGame)||
-|[makeSavefileInfo](#makeSavefileInfo)||
+|[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
 |[makeSaveContents](#makeSaveContents)||
 |[extractSaveContents](#extractSaveContents)||
 
@@ -483,6 +483,12 @@ $gamePlayer        = new Game_Player();
 ### makeSavefileInfo
 
 定義: makeSavefileInfo()
+
+セーブファイル情報を作成する
+
+#### 戻り値
+
+(SavefileInfo)
 
 ***
 
