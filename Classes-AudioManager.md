@@ -75,7 +75,7 @@ BGM, BGS, ME, SE を管理
 |[playStaticSe](#playStaticSe)||
 |[loadStaticSe](#loadStaticSe)||
 |[isStaticSe](#isStaticSe)||
-|[stopAll](#stopAll)||
+|[stopAll](#stopAll)|すべての音声を停止する|
 |[saveBgm](#saveBgm)||
 |[saveBgs](#saveBgs)||
 |[makeEmptyAudioObject](#makeEmptyAudioObject)|空のオーディオオブジェクトを作成する|
@@ -367,6 +367,8 @@ BGMを再生する
 ### stopAll
 
 定義: stopAll()
+
+すべての音声を停止する
 
 ***
 
