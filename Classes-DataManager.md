@@ -109,7 +109,7 @@
   - name 引数で指定されたグローバル変数にファイルの内容をセット
   - DataManager.[onLoad](#onLoad)() を呼び出す
 - 失敗した場合
-  - DataManager._errorUrl に ファイルのURLをセット
+  - DataManager.[_errorUrl](#フィールド) に ファイルのURLをセット
 
 |引数|型|説明|
 |-|-|-|
