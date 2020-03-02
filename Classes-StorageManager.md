@@ -33,7 +33,7 @@
 |[webStorageBackupExists](#webStorageBackupExists)||
 |[webStorageExists](#webStorageExists)||
 |[removeWebStorage](#removeWebStorage)||
-|[localFileDirectoryPath](#localFileDirectoryPath)||
+|[localFileDirectoryPath](#localFileDirectoryPath)|ローカルファイルのディレクトリパスを取得する|
 |[localFilePath](#localFilePath)|ローカルファイルのパスを取得する|
 |[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
 
@@ -252,6 +252,14 @@
 ### localFileDirectoryPath
 
 定義: localFileDirectoryPath()
+
+ローカルファイルのディレクトリパスを取得する
+
+#### 戻り値
+
+(string)
+
+実行ファイルのパス + "save/"
 
 ***
 
