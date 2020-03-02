@@ -429,7 +429,7 @@ SEがプリロード済みか確認する
 
 #### 戻り値
 
-(object) { name: '', volume: 0, pitch: 0 }
+([AudioObject](Objects-AudioObject)) { name: '', volume: 0, pitch: 0 }
 
 ***
 
