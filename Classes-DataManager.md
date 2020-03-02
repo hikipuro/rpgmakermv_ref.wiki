@@ -16,10 +16,10 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|_globalId|string|"RPGMV"|(Static) |
-|_lastAccessedId|number|1|(Static) |
-|_errorUrl|string|null|(Static) |
-|_databaseFiles|Array.\<object\>|※1|(Static) |
+|_globalId|string|"RPGMV"|(Static) セーブファイル情報に書き込まれるID|
+|_lastAccessedId|number|1|(Static) 最後にアクセスしたセーブファイルの番号|
+|_errorUrl|string|null|(Static) 読み込みエラーが発生したURL|
+|_databaseFiles|Array.\<object\>|※1|(Static) グローバル変数とデータベースファイルを紐付ける配列|
 
 ※1
 ```js
@@ -78,7 +78,7 @@
 |[lastAccessedSavefileId](#lastAccessedSavefileId)||
 |[saveGameWithoutRescue](#saveGameWithoutRescue)||
 |[loadGameWithoutRescue](#loadGameWithoutRescue)||
-|[selectSavefileForNewGame](#selectSavefileForNewGame)||
+|[selectSavefileForNewGame](#selectSavefileForNewGame)|ニューゲーム時のセーブファイル番号を選択する|
 |[makeSavefileInfo](#makeSavefileInfo)|セーブファイル情報を作成する|
 |[makeSaveContents](#makeSaveContents)|セーブファイルの内容を作成する|
 |[extractSaveContents](#extractSaveContents)|セーブファイルの内容を各グローバル変数に展開する|
@@ -477,6 +477,13 @@ $gamePlayer        = new Game_Player();
 ### selectSavefileForNewGame
 
 定義: selectSavefileForNewGame()
+
+ニューゲーム時のセーブファイル番号を選択する
+
+- 最大ファイル数以下の番号で、空いている番号が割り当てられる
+- 結果は _lastAccessedId に保存される
+- セーブしたことがない場合は 1
+- 最大ファイル数を超えている場合は一番古いセーブデータの番号
 
 ***
 
