@@ -35,7 +35,7 @@
 |[removeWebStorage](#removeWebStorage)||
 |[localFileDirectoryPath](#localFileDirectoryPath)||
 |[localFilePath](#localFilePath)||
-|[webStorageKey](#webStorageKey)||
+|[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
 
 ***
 
@@ -269,7 +269,16 @@
 
 定義: webStorageKey(savefileId)
 
+WebStorage 用のキーを取得する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
 
+#### 戻り値
+
+(string)
+
+- savefileId < 0: "RPG Config"
+- savefileId == 0: "RPG Global"
+- savefileId > 0: "RPG File%1" (%1 に savefileId が入る)
