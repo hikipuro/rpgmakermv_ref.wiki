@@ -59,9 +59,9 @@
 |[isWeapon](#isWeapon)||
 |[isArmor](#isArmor)||
 |[createGameObjects](#createGameObjects)||
-|[setupNewGame](#setupNewGame)||
-|[setupBattleTest](#setupBattleTest)||
-|[setupEventTest](#setupEventTest)||
+|[setupNewGame](#setupNewGame)|ニューゲーム用の設定を行う|
+|[setupBattleTest](#setupBattleTest)|戦闘テスト用の設定を行う|
+|[setupEventTest](#setupEventTest)|イベントテスト用の設定を行う|
 |[loadGlobalInfo](#loadGlobalInfo)||
 |[saveGlobalInfo](#saveGlobalInfo)||
 |[isThisGameFile](#isThisGameFile)||
@@ -272,17 +272,23 @@ return Utils.isOptionValid('etest');
 
 定義: setupNewGame()
 
+ニューゲーム用の設定を行う
+
 ***
 
 ### setupBattleTest
 
 定義: setupBattleTest()
 
+戦闘テスト用の設定を行う
+
 ***
 
 ### setupEventTest
 
 定義: setupEventTest()
+
+イベントテスト用の設定を行う
 
 ***
 
