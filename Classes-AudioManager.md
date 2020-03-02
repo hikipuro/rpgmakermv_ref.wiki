@@ -14,7 +14,7 @@ BGM, BGS, ME, SE を扱う
 
 |名前|説明|
 |-|-|
-|[playBgm](#playBgm)||
+|[playBgm](#playBgm)|BGMを再生する|
 |[playEncryptedBgm](#playEncryptedBgm)||
 |[createDecryptBuffer](#createDecryptBuffer)||
 |[replayBgm](#replayBgm)||
@@ -57,43 +57,47 @@ BGM, BGS, ME, SE を扱う
 
 ### playBgm
 
-定義: playBgm()
+定義: playBgm(bgm, pos)
+
+BGMを再生する
 
 ***
 
 ### playEncryptedBgm
 
-定義: playEncryptedBgm()
+定義: playEncryptedBgm(bgm, pos)
+
+BGMを再生する
 
 ***
 
 ### createDecryptBuffer
 
-定義: createDecryptBuffer()
+定義: createDecryptBuffer(url, bgm, pos)
 
 ***
 
 ### replayBgm
 
-定義: replayBgm()
+定義: replayBgm(bgm)
 
 ***
 
 ### isCurrentBgm
 
-定義: isCurrentBgm()
+定義: isCurrentBgm(bgm)
 
 ***
 
 ### updateBgmParameters
 
-定義: updateBgmParameters()
+定義: updateBgmParameters(bgm)
 
 ***
 
 ### updateCurrentBgm
 
-定義: updateCurrentBgm()
+定義: updateCurrentBgm(bgm, pos)
 
 ***
 
@@ -105,43 +109,43 @@ BGM, BGS, ME, SE を扱う
 
 ### fadeOutBgm
 
-定義: fadeOutBgm()
+定義: fadeOutBgm(duration)
 
 ***
 
 ### fadeInBgm
 
-定義: fadeInBgm()
+定義: fadeInBgm(duration)
 
 ***
 
 ### playBgs
 
-定義: playBgs()
+定義: playBgs(bgs, pos)
 
 ***
 
 ### replayBgs
 
-定義: replayBgs()
+定義: replayBgs(bgs)
 
 ***
 
 ### isCurrentBgs
 
-定義: isCurrentBgs()
+定義: isCurrentBgs(bgs)
 
 ***
 
 ### updateBgsParameters
 
-定義: updateBgsParameters()
+定義: updateBgsParameters(bgs)
 
 ***
 
 ### updateCurrentBgs
 
-定義: updateCurrentBgs()
+定義: updateCurrentBgs(bgs, pos)
 
 ***
 
@@ -153,31 +157,31 @@ BGM, BGS, ME, SE を扱う
 
 ### fadeOutBgs
 
-定義: fadeOutBgs()
+定義: fadeOutBgs(duration)
 
 ***
 
 ### fadeInBgs
 
-定義: fadeInBgs()
+定義: fadeInBgs(duration)
 
 ***
 
 ### playMe
 
-定義: playMe()
+定義: playMe(me)
 
 ***
 
 ### updateMeParameters
 
-定義: updateMeParameters()
+定義: updateMeParameters(me)
 
 ***
 
 ### fadeOutMe
 
-定義: fadeOutMe()
+定義: fadeOutMe(duration)
 
 ***
 
@@ -189,13 +193,13 @@ BGM, BGS, ME, SE を扱う
 
 ### playSe
 
-定義: playSe()
+定義: playSe(se)
 
 ***
 
 ### updateSeParameters
 
-定義: updateSeParameters()
+定義: updateSeParameters(buffer, se)
 
 ***
 
@@ -207,19 +211,19 @@ BGM, BGS, ME, SE を扱う
 
 ### playStaticSe
 
-定義: playStaticSe()
+定義: playStaticSe(se)
 
 ***
 
 ### loadStaticSe
 
-定義: loadStaticSe()
+定義: loadStaticSe(se)
 
 ***
 
 ### isStaticSe
 
-定義: isStaticSe()
+定義: isStaticSe(se)
 
 ***
 
@@ -249,13 +253,13 @@ BGM, BGS, ME, SE を扱う
 
 ### createBuffer
 
-定義: createBuffer()
+定義: createBuffer(folder, name)
 
 ***
 
 ### updateBufferParameters
 
-定義: updateBufferParameters()
+定義: updateBufferParameters(buffer, configVolume, audio)
 
 ***
 
@@ -279,6 +283,6 @@ BGM, BGS, ME, SE を扱う
 
 ### checkWebAudioError
 
-定義: checkWebAudioError()
+定義: checkWebAudioError(webAudio)
 
 
