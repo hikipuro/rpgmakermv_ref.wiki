@@ -77,7 +77,7 @@ BGM, BGS, ME, SE を管理
 |[makeEmptyAudioObject](#makeEmptyAudioObject)||
 |[createBuffer](#createBuffer)||
 |[updateBufferParameters](#updateBufferParameters)||
-|[audioFileExt](#audioFileExt)||
+|[audioFileExt](#audioFileExt)|オーディオファイルの拡張子を取得|
 |[shouldUseHtml5Audio](#shouldUseHtml5Audio)||
 |[checkErrors](#checkErrors)||
 |[checkWebAudioError](#checkWebAudioError)||
@@ -410,6 +410,15 @@ BGMを再生する
 ### audioFileExt
 
 定義: audioFileExt()
+
+オーディオファイルの拡張子を取得
+
+#### 戻り値
+
+(string)
+
+- ogg が再生可能かつモバイルデバイスではない場合: "ogg"
+- それ以外: "m4a"
 
 ***
 
