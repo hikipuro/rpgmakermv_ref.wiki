@@ -55,19 +55,19 @@ BGM, BGS, ME, SE を管理
 |[updateBgmParameters](#updateBgmParameters)||
 |[updateCurrentBgm](#updateCurrentBgm)||
 |[stopBgm](#stopBgm)|BGMを停止する|
-|[fadeOutBgm](#fadeOutBgm)||
-|[fadeInBgm](#fadeInBgm)||
+|[fadeOutBgm](#fadeOutBgm)|BGMをフェードアウトする|
+|[fadeInBgm](#fadeInBgm)|BGMをフェードインする|
 |[playBgs](#playBgs)|BGSを再生する|
 |[replayBgs](#replayBgs)||
 |[isCurrentBgs](#isCurrentBgs)||
 |[updateBgsParameters](#updateBgsParameters)||
 |[updateCurrentBgs](#updateCurrentBgs)||
 |[stopBgs](#stopBgs)|BGSを停止する|
-|[fadeOutBgs](#fadeOutBgs)||
-|[fadeInBgs](#fadeInBgs)||
+|[fadeOutBgs](#fadeOutBgs)|BGSをフェードアウトする|
+|[fadeInBgs](#fadeInBgs)|BGSをフェードインする|
 |[playMe](#playMe)|MEを再生する|
 |[updateMeParameters](#updateMeParameters)||
-|[fadeOutMe](#fadeOutMe)||
+|[fadeOutMe](#fadeOutMe)|MEをフェードアウトする|
 |[stopMe](#stopMe)|MEを停止する|
 |[playSe](#playSe)|SEを再生する|
 |[updateSeParameters](#updateSeParameters)||
@@ -179,9 +179,11 @@ BGMを停止する
 
 定義: fadeOutBgm(duration)
 
+BGMをフェードアウトする
+
 |引数|型|説明|
 |-|-|-|
-|duration|number||
+|duration|number|秒単位の時間|
 
 ***
 
@@ -189,9 +191,11 @@ BGMを停止する
 
 定義: fadeInBgm(duration)
 
+BGMをフェードインする
+
 |引数|型|説明|
 |-|-|-|
-|duration|number||
+|duration|number|秒単位の時間|
 
 ***
 
@@ -261,9 +265,11 @@ BGSを停止する
 
 定義: fadeOutBgs(duration)
 
+BGSをフェードアウトする
+
 |引数|型|説明|
 |-|-|-|
-|duration|number||
+|duration|number|秒単位の時間|
 
 ***
 
@@ -271,9 +277,11 @@ BGSを停止する
 
 定義: fadeInBgs(duration)
 
+BGSをフェードインする
+
 |引数|型|説明|
 |-|-|-|
-|duration|number||
+|duration|number|秒単位の時間|
 
 ***
 
@@ -303,9 +311,11 @@ MEを再生する
 
 定義: fadeOutMe(duration)
 
+MEをフェードアウトする
+
 |引数|型|説明|
 |-|-|-|
-|duration|number||
+|duration|number|秒単位の時間|
 
 ***
 
