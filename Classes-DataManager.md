@@ -48,7 +48,7 @@
 |[isDatabaseLoaded](#isDatabaseLoaded)||
 |[loadMapData](#loadMapData)||
 |[makeEmptyMap](#makeEmptyMap)||
-|[isMapLoaded](#isMapLoaded)||
+|[isMapLoaded](#isMapLoaded)|マップデータがロードされているか確認|
 |[onLoad](#onLoad)||
 |[extractMetadata](#extractMetadata)||
 |[checkError](#checkError)||
@@ -125,6 +125,15 @@
 ### isMapLoaded
 
 定義: isMapLoaded()
+
+マップデータがロードされているか確認
+
+#### 戻り値
+
+(boolean)
+
+- ロードされている: true
+- それ以外: false
 
 ***
 
