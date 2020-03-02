@@ -9,6 +9,7 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [SavefileInfo](Objects-SavefileInfo)
 
 ## フィールド
 
