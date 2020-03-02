@@ -45,7 +45,7 @@ main.js から呼び出される
 
 |引数|型|説明|
 |-|-|-|
-|plugins|Array.\<object\>|プラグインの設定内容|
+|plugins|[Plugins](Json-Plugins)|プラグインの設定内容|
 
 ***
 
