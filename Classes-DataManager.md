@@ -58,7 +58,7 @@
 |[isItem](#isItem)||
 |[isWeapon](#isWeapon)||
 |[isArmor](#isArmor)||
-|[createGameObjects](#createGameObjects)||
+|[createGameObjects](#createGameObjects)|グローバル変数を初期化する|
 |[setupNewGame](#setupNewGame)|ニューゲーム用の設定を行う|
 |[setupBattleTest](#setupBattleTest)|戦闘テスト用の設定を行う|
 |[setupEventTest](#setupEventTest)|イベントテスト用の設定を行う|
@@ -265,6 +265,24 @@ return Utils.isOptionValid('etest');
 ### createGameObjects
 
 定義: createGameObjects()
+
+グローバル変数を初期化する
+
+```js
+$gameTemp          = new Game_Temp();
+$gameSystem        = new Game_System();
+$gameScreen        = new Game_Screen();
+$gameTimer         = new Game_Timer();
+$gameMessage       = new Game_Message();
+$gameSwitches      = new Game_Switches();
+$gameVariables     = new Game_Variables();
+$gameSelfSwitches  = new Game_SelfSwitches();
+$gameActors        = new Game_Actors();
+$gameParty         = new Game_Party();
+$gameTroop         = new Game_Troop();
+$gameMap           = new Game_Map();
+$gamePlayer        = new Game_Player();
+```
 
 ***
 
