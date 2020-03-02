@@ -54,7 +54,7 @@ BGM, BGS, ME, SE を管理
 |[isCurrentBgm](#isCurrentBgm)||
 |[updateBgmParameters](#updateBgmParameters)||
 |[updateCurrentBgm](#updateCurrentBgm)||
-|[stopBgm](#stopBgm)||
+|[stopBgm](#stopBgm)|BGMを停止する|
 |[fadeOutBgm](#fadeOutBgm)||
 |[fadeInBgm](#fadeInBgm)||
 |[playBgs](#playBgs)||
@@ -62,16 +62,16 @@ BGM, BGS, ME, SE を管理
 |[isCurrentBgs](#isCurrentBgs)||
 |[updateBgsParameters](#updateBgsParameters)||
 |[updateCurrentBgs](#updateCurrentBgs)||
-|[stopBgs](#stopBgs)||
+|[stopBgs](#stopBgs)|BGSを停止する|
 |[fadeOutBgs](#fadeOutBgs)||
 |[fadeInBgs](#fadeInBgs)||
 |[playMe](#playMe)||
 |[updateMeParameters](#updateMeParameters)||
 |[fadeOutMe](#fadeOutMe)||
-|[stopMe](#stopMe)||
+|[stopMe](#stopMe)|MEを停止する|
 |[playSe](#playSe)||
 |[updateSeParameters](#updateSeParameters)||
-|[stopSe](#stopSe)||
+|[stopSe](#stopSe)|SEを停止する|
 |[playStaticSe](#playStaticSe)||
 |[loadStaticSe](#loadStaticSe)||
 |[isStaticSe](#isStaticSe)||
@@ -171,6 +171,8 @@ BGMを再生する
 
 定義: stopBgm()
 
+BGMを停止する
+
 ***
 
 ### fadeOutBgm
@@ -249,6 +251,8 @@ BGMを再生する
 
 定義: stopBgs()
 
+BGSを停止する
+
 ***
 
 ### fadeOutBgs
@@ -305,6 +309,8 @@ BGMを再生する
 
 定義: stopMe()
 
+MEを停止する
+
 ***
 
 ### playSe
@@ -331,6 +337,8 @@ BGMを再生する
 ### stopSe
 
 定義: stopSe()
+
+SEを停止する
 
 ***
 
