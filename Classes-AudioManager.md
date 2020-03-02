@@ -29,7 +29,7 @@ BGM, BGS, ME, SE を管理
 |_bgsBuffer||null|(Static) |
 |_meBuffer||null|(Static) |
 |_seBuffers|Array|[]|(Static) |
-|_staticBuffers|Array|[]|(Static) |
+|_staticBuffers|Array.\<[Html5Audio](Classes-Html5Audio) or [WebAudio](Classes-WebAudio)\>|[]|(Static) プリロード済みSEバッファの配列|
 |_replayFadeTime|number|0.5|(Static) |
 |_path|string|"audio/"|(Static) |
 |_blobUrl||null|(Static) |
