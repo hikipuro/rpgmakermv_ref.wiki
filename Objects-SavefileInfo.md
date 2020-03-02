@@ -10,8 +10,8 @@ SavefileInfo の構造
   "faces": [
     ["Actor1", 0]
   ],
-  "playtime": "",
-  "timestamp": 0
+  "playtime": "00:00:09",
+  "timestamp": 1582522057755
 }
 ```
 
@@ -21,8 +21,8 @@ SavefileInfo の構造
 |title      |string|ゲームのタイトル|
 |characters |Array ||
 |faces      |Array ||
-|playtime   |string||
-|timestamp  |number||
+|playtime   |string|プレイ時間|
+|timestamp  |number|セーブした時間 (Date.now())|
 
 **関連項目**
 - [DataManager](Classes-DataManager)
