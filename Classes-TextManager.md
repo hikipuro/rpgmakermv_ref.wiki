@@ -108,7 +108,7 @@
 |名前|説明|
 |-|-|
 |[basic](#basic)|用語の基本ステータスの文字列を読み込む|
-|[param](#param)||
+|[param](#param)|用語の能力値の文字列を読み込む|
 |[command](#command)|用語のコマンドの文字列を読み込む|
 |[message](#message)|用語のメッセージの文字列を読み込む|
 |[getter](#getter)|用語を読み込む|
@@ -152,6 +152,22 @@
 ### param
 
 定義: param(paramId)
+
+用語の能力値の文字列を読み込む
+
+- [System.json](Json-System.json) の terms.params 配列から読み込む
+- paramId が存在しない場合、空文字列を返す
+
+|引数|型|説明|
+|-|-|-|
+|paramId|number|terms.params 配列のインデックス|
+
+#### 戻り値
+
+(string)
+
+- paramId が存在する場合: 用語の文字列
+- それ以外: 空文字列
 
 ***
 
