@@ -11,6 +11,7 @@
 - [グローバル変数一覧](GlobalVariables)
 - [SavefileInfo](Objects-SavefileInfo)
 - [SaveContents](Objects-SaveContents)
+- [Map000.json](Json-Map000.json)
 
 ## フィールド
 
