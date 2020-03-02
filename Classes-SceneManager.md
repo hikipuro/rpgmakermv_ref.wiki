@@ -92,11 +92,71 @@
 
 ***
 
+### initialize
+
+定義: initialize()
+
+***
+
+### initGraphics
+
+定義: initGraphics()
+
+***
+
+### preferableRendererType
+
+定義: preferableRendererType()
+
+***
+
+### shouldUseCanvasRenderer
+
+定義: shouldUseCanvasRenderer()
+
+***
+
+### checkWebGL
+
+定義: checkWebGL()
+
+***
+
+### checkFileAccess
+
+定義: checkFileAccess()
+
+***
+
+### initAudio
+
+定義: initAudio()
+
+***
+
 ### initInput
 
 定義: initInput()
 
 キー入力処理を初期化する
+
+***
+
+### initNwjs
+
+定義: initNwjs()
+
+***
+
+### checkPluginErrors
+
+定義: checkPluginErrors()
+
+***
+
+### setupErrorHandlers
+
+定義: setupErrorHandlers()
 
 ***
 
@@ -115,6 +175,30 @@ _stopped フィールドが false の場合のみ、 requestAnimationFrame(this.
 定義: update()
 
 毎フレーム再描画する処理
+
+***
+
+### terminate
+
+定義: terminate()
+
+***
+
+### onError
+
+定義: onError()
+
+***
+
+### onKeyDown
+
+定義: onKeyDown()
+
+***
+
+### catchException
+
+定義: catchException()
 
 ***
 
@@ -138,6 +222,90 @@ _stopped フィールドが false の場合のみ、 requestAnimationFrame(this.
 
 ***
 
+### updateInputData
+
+定義: updateInputData()
+
+***
+
+### updateMain
+
+定義: updateMain()
+
+***
+
+### updateManagers
+
+定義: updateManagers()
+
+***
+
+### changeScene
+
+定義: changeScene()
+
+***
+
+### updateScene
+
+定義: updateScene()
+
+***
+
+### renderScene
+
+定義: renderScene()
+
+***
+
+### onSceneCreate
+
+定義: onSceneCreate()
+
+***
+
+### onSceneStart
+
+定義: onSceneStart()
+
+***
+
+### onSceneLoading
+
+定義: onSceneLoading()
+
+***
+
+### isSceneChanging
+
+定義: isSceneChanging()
+
+***
+
+### isCurrentSceneBusy
+
+定義: isCurrentSceneBusy()
+
+***
+
+### isCurrentSceneStarted
+
+定義: isCurrentSceneStarted()
+
+***
+
+### isNextScene
+
+定義: isNextScene()
+
+***
+
+### isPreviousScene
+
+定義: isPreviousScene()
+
+***
+
 ### goto
 
 定義: goto(sceneClass)
@@ -152,6 +320,18 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 
 ***
 
+### push
+
+定義: push()
+
+***
+
+### pop
+
+定義: pop()
+
+***
+
 ### exit
 
 定義: exit()
@@ -160,11 +340,41 @@ _nextScene フィールドに sceneClass 引数のインスタンスがセット
 
 ***
 
+### clearStack
+
+定義: clearStack()
+
+***
+
 ### stop
 
 定義: stop()
 
 ゲームを停止する
+
+***
+
+### prepareNextScene
+
+定義: prepareNextScene()
+
+***
+
+### snap
+
+定義: snap()
+
+***
+
+### snapForBackground
+
+定義: snapForBackground()
+
+***
+
+### backgroundBitmap
+
+定義: backgroundBitmap()
 
 ***
 
