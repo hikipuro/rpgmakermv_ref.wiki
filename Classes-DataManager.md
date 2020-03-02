@@ -69,7 +69,7 @@
 |[isThisGameFile](#isThisGameFile)|セーブファイルが実行中のゲーム用のファイルか確認する|
 |[isAnySavefileExists](#isAnySavefileExists)|実行中のゲーム用のセーブファイルが存在するか確認する|
 |[latestSavefileId](#latestSavefileId)|最後にセーブしたファイルの番号を取得する|
-|[loadAllSavefileImages](#loadAllSavefileImages)||
+|[loadAllSavefileImages](#loadAllSavefileImages)|セーブ・ロード画面で使用するすべての画像をロードする|
 |[loadSavefileImages](#loadSavefileImages)|セーブ・ロード画面で使用する画像をロードする|
 |[maxSavefiles](#maxSavefiles)|最大セーブファイル数を取得する|
 |[saveGame](#saveGame)||
@@ -387,6 +387,8 @@ $gamePlayer        = new Game_Player();
 ### loadAllSavefileImages
 
 定義: loadAllSavefileImages()
+
+セーブ・ロード画面で使用するすべての画像をロードする
 
 ***
 
