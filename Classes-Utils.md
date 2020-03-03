@@ -15,7 +15,7 @@
 |-|-|-|-|
 |RPGMAKER_NAME|string|"MV"|(Static) RPGツクールの名前|
 |RPGMAKER_VERSION|string|"1.6.1"|(Static) RPGツクールのバージョン|
-|_id|number|1|(Static) |
+|_id|number|1|(Static) [generateRuntimeId](#generateRuntimeId)() で作成する次のID|
 |_supportPassiveEvent||null|(Static) |
 
 ## メソッド
@@ -27,10 +27,10 @@
 |[isMobileDevice](#isMobileDevice)|実行プラットフォームがモバイルデバイスか確認する|
 |[isMobileSafari](#isMobileSafari)|実行プラットフォームがモバイルSafariか確認する|
 |[isAndroidChrome](#isAndroidChrome)|実行プラットフォームがAndroid Chromeか確認する|
-|canReadGameFiles||
-|rgbToCssColor||
-|generateRuntimeId||
-|isSupportPassiveEvent||
+|[canReadGameFiles](#canReadGameFiles)||
+|[rgbToCssColor](#rgbToCssColor)||
+|[generateRuntimeId](#generateRuntimeId)|ユニークなID番号を作成する|
+|[isSupportPassiveEvent](#isSupportPassiveEvent)||
 
 ***
 
@@ -110,3 +110,34 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 
 - Android Chrome上で実行されている場合: true
 - それ以外: false
+
+***
+
+### canReadGameFiles
+
+定義: canReadGameFiles()
+
+***
+
+### rgbToCssColor
+
+定義: rgbToCssColor()
+
+***
+
+### generateRuntimeId
+
+定義: generateRuntimeId()
+
+ユニークなID番号を作成する
+
+#### 戻り値
+
+(number) 1 以上の値
+
+***
+
+### isSupportPassiveEvent
+
+定義: isSupportPassiveEvent()
+
