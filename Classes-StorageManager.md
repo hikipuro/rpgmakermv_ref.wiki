@@ -9,6 +9,10 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [config.rpgsave](Json-config.rpgsave)
+- [global.rpgsave](Json-global.rpgsave)
+- [file0.rpgsave](Json-file0.rpgsave)
 
 ## メソッド
 
@@ -72,7 +76,9 @@
 
 #### 戻り値
 
-()
+([config.rpgsave](Json-config.rpgsave) or
+[global.rpgsave](Json-global.rpgsave) or
+[file0.rpgsave](Json-file0.rpgsave))
 
 ***
 
