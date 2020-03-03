@@ -12,7 +12,7 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|cache||||
+|cache|[CacheMap](Classes-CacheMap)|||
 |key|string|||
 |item|string|||
 |cached|boolean|false||
