@@ -22,10 +22,10 @@
 |[restoreBackup](#restoreBackup)||
 |[isLocalMode](#isLocalMode)||
 |[saveToLocalFile](#saveToLocalFile)||
-|[loadFromLocalFile](#loadFromLocalFile)||
-|[loadFromLocalBackupFile](#loadFromLocalBackupFile)||
-|[localFileBackupExists](#localFileBackupExists)||
-|[localFileExists](#localFileExists)||
+|[loadFromLocalFile](#loadFromLocalFile)|ローカルのセーブファイルを読み込む|
+|[loadFromLocalBackupFile](#loadFromLocalBackupFile)|ローカルのセーブファイルのバックアップを読み込む|
+|[localFileBackupExists](#localFileBackupExists)|ローカルのセーブファイルのバックアップが存在するか確認する|
+|[localFileExists](#localFileExists)|ローカルのセーブファイルが存在するか確認する|
 |[removeLocalFile](#removeLocalFile)|ローカルのセーブファイルを削除する|
 |[saveToWebStorage](#saveToWebStorage)|WebStorage にセーブファイルを保存する|
 |[loadFromWebStorage](#loadFromWebStorage)|WebStorage からセーブファイルを読み込む|
@@ -142,9 +142,18 @@
 
 定義: loadFromLocalFile(savefileId)
 
+ローカルファイルシステム上のセーブファイルを読み込む
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId)
+- データは LZString で圧縮と Base64 文字列化されているので復号する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+()
 
 ***
 
@@ -152,9 +161,18 @@
 
 定義: loadFromLocalBackupFile(savefileId)
 
+ローカルファイルシステム上のセーブファイルのバックアップを読み込む
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId) + ".bak"
+- データは LZString で圧縮と Base64 文字列化されているので復号する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+()
 
 ***
 
@@ -162,9 +180,20 @@
 
 定義: localFileBackupExists(savefileId)
 
+ローカルファイルシステム上にセーブファイルのバックアップが存在するか確認する
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId) + ".bak"
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
@@ -172,9 +201,20 @@
 
 定義: localFileExists(savefileId)
 
+ローカルファイルシステム上にセーブファイルが存在するか確認する
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
@@ -182,7 +222,7 @@
 
 定義: removeLocalFile(savefileId)
 
-ローカルのセーブファイルを削除する
+ローカルファイルシステム上のセーブファイルを削除する
 
 - ファイル名は [localFilePath](#localFilePath)(savefileId)
 
