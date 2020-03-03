@@ -61,7 +61,7 @@
 |[getPixel](#getPixel)|色を取得する|
 |[getAlphaPixel](#getAlphaPixel)|透明度を取得する|
 |[clearRect](#clearRect)|矩形領域を消去する|
-|[clear](#clear)||
+|[clear](#clear)|全体を消去する|
 |[fillRect](#fillRect)||
 |[fillAll](#fillAll)||
 |[gradientFillRect](#gradientFillRect)||
@@ -234,6 +234,8 @@
 ### clear
 
 定義: clear()
+
+全体を消去する
 
 ***
 
