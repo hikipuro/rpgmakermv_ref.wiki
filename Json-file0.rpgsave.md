@@ -1,6 +1,7 @@
 file[ファイル番号].rpgsave の構造
 
-- save/file[ファイル番号].rpgsave に配置されている (ローカル環境の場合)
+- ローカル環境: save/file[ファイル番号].rpgsave に配置される
+- Web 環境: WebStorage の "RPG File[ファイル番号]"
 
 ```js
 {
