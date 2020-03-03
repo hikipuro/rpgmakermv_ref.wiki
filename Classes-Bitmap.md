@@ -64,8 +64,8 @@
 |[clear](#clear)|全体を消去する|
 |[fillRect](#fillRect)|矩形領域を塗りつぶす|
 |[fillAll](#fillAll)|全体を塗りつぶす|
-|[gradientFillRect](#gradientFillRect)||
-|[drawCircle](#drawCircle)||
+|[gradientFillRect](#gradientFillRect)|矩形領域をグラデーションで塗りつぶす|
+|[drawCircle](#drawCircle)|円を描く|
 |[drawText](#drawText)||
 |[measureTextWidth](#measureTextWidth)||
 |[adjustTone](#adjustTone)||
@@ -224,8 +224,8 @@
 
 |引数|型|説明|
 |-|-|-|
-|x|number|X座標|
-|y|number|Y座標|
+|x|number|左上のX座標|
+|y|number|左上のY座標|
 |width|number|幅|
 |height|number|高さ|
 
@@ -247,8 +247,8 @@
 
 |引数|型|説明|
 |-|-|-|
-|x|number|X座標|
-|y|number|Y座標|
+|x|number|左上のX座標|
+|y|number|左上のY座標|
 |width|number|幅|
 |height|number|高さ|
 |color|string|CSS形式の色|
@@ -271,11 +271,32 @@
 
 定義: gradientFillRect(x, y, width, height, color1, color2, vertical)
 
+矩形領域をグラデーションで塗りつぶす
+
+|引数|型|説明|
+|-|-|-|
+|x|number|左上のX座標|
+|y|number|左上のY座標|
+|width|number|幅|
+|height|number|高さ|
+|color1|string|CSS形式の色 (開始)|
+|color2|string|CSS形式の色 (終了)|
+|vertical|boolean|縦方向: true, 横方向: false|
+
 ***
 
 ### drawCircle
 
 定義: drawCircle(x, y, radius, color)
+
+円を描く
+
+|引数|型|説明|
+|-|-|-|
+|x|number|中心のX座標|
+|y|number|中心のY座標|
+|radius|number|半径|
+|color|string|CSS形式の色|
 
 ***
 
