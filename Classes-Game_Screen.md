@@ -4,6 +4,8 @@
 
 スクリーンエフェクトを扱う
 
+- グローバル変数の $gameScreen からインスタンスにアクセスする
+
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **関連項目**
