@@ -19,6 +19,7 @@
 |_loadListeners|Array|[]||
 |_loadingState|string|"none"||
 |_decodeAfterRequest|boolean|false||
+|_dirty|boolean|undefined||
 |cacheEntry||null||
 |fontFace|string|"GameFont"||
 |fontSize|number|28||
@@ -79,7 +80,7 @@
 |[decode](#decode)||
 |[_callLoadListeners](#_callLoadListeners)||
 |[_onError](#_onError)||
-|[_setDirty](#_setDirty)||
+|[_setDirty](#_setDirty)|ダーティフラグをセットする|
 |[checkDirty](#checkDirty)||
 |[request](#request)||
 |[_requestImage](#_requestImage)||
@@ -415,6 +416,12 @@
 ### _setDirty
 
 定義: _setDirty()
+
+ダーティフラグをセットする
+
+```js
+this._dirty = true;
+```
 
 ***
 
