@@ -28,7 +28,7 @@
 |[localFileExists](#localFileExists)||
 |[removeLocalFile](#removeLocalFile)||
 |[saveToWebStorage](#saveToWebStorage)||
-|[loadFromWebStorage](#loadFromWebStorage)||
+|[loadFromWebStorage](#loadFromWebStorage)|WebStorage からセーブファイルを読み込む|
 |[loadFromWebStorageBackup](#loadFromWebStorageBackup)|WebStorage 上にセーブファイルのバックアップを保存する|
 |[webStorageBackupExists](#webStorageBackupExists)|WebStorage 上にセーブファイルのバックアップが存在するか確認する|
 |[webStorageExists](#webStorageExists)|WebStorage 上にセーブファイルが存在するか確認する|
@@ -203,9 +203,18 @@
 
 定義: loadFromWebStorage(savefileId)
 
+WebStorage からセーブファイルを読み込む
+
+- 項目名は [webStorageKey](#webStorageKey)(savefileId)
+- データは LZString で圧縮と Base64 文字列化されているので復号する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+()
 
 ***
 
@@ -221,6 +230,10 @@ WebStorage 上にセーブファイルのバックアップを保存する
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
 
+#### 戻り値
+
+()
+
 ***
 
 ### webStorageBackupExists
@@ -234,6 +247,13 @@ WebStorage 上にセーブファイルのバックアップが存在するか確
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
