@@ -7,6 +7,10 @@
 **クラスの属性**
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
 
+**関連項目**
+- [Point](Classes-Point)
+- [Rectangle](Classes-Rectangle)
+
 ## フィールド
 
 |名前                 |型       |初期値                    |説明|
@@ -15,7 +19,7 @@
 |_windowskin         |   |null                    ||
 |_width              |number  |0                        ||
 |_height             |number  |0                        ||
-|_cursorRect         |Rectangle  |new Rectangle()       ||
+|_cursorRect         |[Rectangle](Classes-Rectangle)|new Rectangle()       ||
 |_openness           |number  |255                      ||
 |_animationCount     |number  |0                        ||
 |_padding            |number  |18                       ||
@@ -28,7 +32,7 @@
 |_windowContentsSprite |      |null                        ||
 |_windowArrowSprites   |      |[]                          ||
 |_windowPauseSignSprite|      |null                        ||
-|origin                |Point |new Point()                 ||
+|origin                |[Point](Classes-Point) |new Point()                 ||
 |active                |boolean|true                        ||
 |downArrowVisible      |boolean|false                       ||
 |upArrowVisible        |boolean|false                       ||
