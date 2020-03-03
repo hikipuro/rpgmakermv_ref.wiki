@@ -4,6 +4,8 @@
 
 プレーヤーの処理を行う
 
+- グローバル変数の $gamePlayer からインスタンスにアクセスする
+
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **クラスの属性**
