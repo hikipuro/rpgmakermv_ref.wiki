@@ -33,7 +33,7 @@ item の構造
 |[add](#add)|項目を追加|
 |[get](#get)|ビットマップを取得する|
 |[reserve](#reserve)|ビットマップを予約する|
-|[releaseReservation](#releaseReservation)||
+|[releaseReservation](#releaseReservation)|ビットマップの予約を解除する|
 |[_truncateCache](#_truncateCache)|最大サイズから溢れた画像を削除する|
 |[_mustBeHeld](#_mustBeHeld)|キャッシュから削除できるか確認する|
 |[isReady](#isReady)||
@@ -103,9 +103,14 @@ item の構造
 
 定義: releaseReservation(reservationId)
 
+ビットマップの予約を解除する
+
+- 予約番号に一致する全ての画像の予約を解除する
+- 予約を解除するとキャッシュから削除可能になる
+
 |引数|型|説明|
 |-|-|-|
-|reservationId|number||
+|reservationId|number|予約番号|
 
 ***
 
@@ -115,10 +120,10 @@ item の構造
 
 最大サイズから溢れた画像を削除する
 
-- _items の項目を新しいもの順に並び替える
+- _items の項目を新しいもの順に並び替える ([touch](#item) を比較して並び替える)
 - 並び替えた配列を巡回する
   - 最大サイズ ([limit](#フィールド)) から width * height を引いていく
-  - limit が 0 以下になった後に現れた、全ての画像をキャッシュから削除する
+  - limit が 0 以下になった後に現れた、全ての予約済みでない画像をキャッシュから削除する
 
 ***
 
