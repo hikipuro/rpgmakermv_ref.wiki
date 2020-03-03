@@ -4,6 +4,8 @@
 
 セーブデータに含まれない、一時データを扱う
 
+- グローバル変数の $gameTemp からインスタンスにアクセスする
+
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **関連項目**
