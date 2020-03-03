@@ -262,7 +262,7 @@ onLoad() から呼ばれる
 return Utils.isOptionValid('btest');
 ```
 
-### 戻り値
+#### 戻り値
 
 (boolean)
 
@@ -281,7 +281,7 @@ return Utils.isOptionValid('btest');
 return Utils.isOptionValid('etest');
 ```
 
-### 戻り値
+#### 戻り値
 
 (boolean)
 
@@ -641,7 +641,7 @@ _lastAccessedId フィールドの値を返す
 
 セーブデータを読み込む (例外処理なし)
 
-loadGame() から呼ばれる
+[loadGame](#loadGame)() から呼ばれる
 
 |引数|型|説明|
 |-|-|-|
@@ -663,7 +663,7 @@ loadGame() から呼ばれる
 ニューゲーム時のセーブファイル番号を選択する
 
 - 最大ファイル数以下の番号で、空いている番号が割り当てられる
-- 結果は _lastAccessedId に保存される
+- 結果は [_lastAccessedId](#フィールド) に保存される
 - セーブしたことがない場合は 1
 - 最大ファイル数を超えている場合は一番古いセーブデータの番号
 
