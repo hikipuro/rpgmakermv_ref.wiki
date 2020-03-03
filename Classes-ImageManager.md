@@ -89,97 +89,97 @@
 
 ### _generateCacheKey
 
-定義: _generateCacheKey()
+定義: _generateCacheKey(path, hue)
 
 ***
 
 ### loadAnimation
 
-定義: loadAnimation()
+定義: loadAnimation(filename, hue)
 
 ***
 
 ### loadBattleback1
 
-定義: loadBattleback1()
+定義: loadBattleback1(filename, hue)
 
 ***
 
 ### loadBattleback2
 
-定義: loadBattleback2()
+定義: loadBattleback2(filename, hue)
 
 ***
 
 ### loadEnemy
 
-定義: loadEnemy()
+定義: loadEnemy(filename, hue)
 
 ***
 
 ### loadCharacter
 
-定義: loadCharacter()
+定義: loadCharacter(filename, hue)
 
 ***
 
 ### loadFace
 
-定義: loadFace()
+定義: loadFace(filename, hue)
 
 ***
 
 ### loadParallax
 
-定義: loadParallax()
+定義: loadParallax(filename, hue)
 
 ***
 
 ### loadPicture
 
-定義: loadPicture()
+定義: loadPicture(filename, hue)
 
 ***
 
 ### loadSvActor
 
-定義: loadSvActor()
+定義: loadSvActor(filename, hue)
 
 ***
 
 ### loadSvEnemy
 
-定義: loadSvEnemy()
+定義: loadSvEnemy(filename, hue)
 
 ***
 
 ### loadSystem
 
-定義: loadSystem()
+定義: loadSystem(filename, hue)
 
 ***
 
 ### loadTileset
 
-定義: loadTileset()
+定義: loadTileset(filename, hue)
 
 ***
 
 ### loadTitle1
 
-定義: loadTitle1()
+定義: loadTitle1(filename, hue)
 
 ***
 
 ### loadTitle2
 
-定義: loadTitle2()
+定義: loadTitle2(filename, hue)
 
 ***
 
 ### loadBitmap
 
-定義: loadBitmap()
+定義: loadBitmap(folder, filename, hue, smooth)
 
 ***
 
@@ -191,7 +191,7 @@
 
 ### loadNormalBitmap
 
-定義: loadNormalBitmap()
+定義: loadNormalBitmap(path, hue)
 
 ***
 
@@ -209,223 +209,223 @@
 
 ### isObjectCharacter
 
-定義: isObjectCharacter()
+定義: isObjectCharacter(filename)
 
 ***
 
 ### isBigCharacter
 
-定義: isBigCharacter()
+定義: isBigCharacter(filename)
 
 ***
 
 ### isZeroParallax
 
-定義: isZeroParallax()
+定義: isZeroParallax(filename)
 
 ***
 
 ### reserveAnimation
 
-定義: reserveAnimation()
+定義: reserveAnimation(filename, hue, reservationId)
 
 ***
 
 ### reserveBattleback1
 
-定義: reserveBattleback1()
+定義: reserveBattleback1(filename, hue, reservationId)
 
 ***
 
 ### reserveBattleback2
 
-定義: reserveBattleback2()
+定義: reserveBattleback2(filename, hue, reservationId)
 
 ***
 
 ### reserveEnemy
 
-定義: reserveEnemy()
+定義: reserveEnemy(filename, hue, reservationId)
 
 ***
 
 ### reserveCharacter
 
-定義: reserveCharacter()
+定義: reserveCharacter(filename, hue, reservationId)
 
 ***
 
 ### reserveFace
 
-定義: reserveFace()
+定義: reserveFace(filename, hue, reservationId)
 
 ***
 
 ### reserveParallax
 
-定義: reserveParallax()
+定義: reserveParallax(filename, hue, reservationId)
 
 ***
 
 ### reservePicture
 
-定義: reservePicture()
+定義: reservePicture(filename, hue, reservationId)
 
 ***
 
 ### reserveSvActor
 
-定義: reserveSvActor()
+定義: reserveSvActor(filename, hue, reservationId)
 
 ***
 
 ### reserveSvEnemy
 
-定義: reserveSvEnemy()
+定義: reserveSvEnemy(filename, hue, reservationId)
 
 ***
 
 ### reserveSystem
 
-定義: reserveSystem()
+定義: reserveSystem(filename, hue, reservationId)
 
 ***
 
 ### reserveTileset
 
-定義: reserveTileset()
+定義: reserveTileset(filename, hue, reservationId)
 
 ***
 
 ### reserveTitle1
 
-定義: reserveTitle1()
+定義: reserveTitle1(filename, hue, reservationId)
 
 ***
 
 ### reserveTitle2
 
-定義: reserveTitle2()
+定義: reserveTitle2(filename, hue, reservationId)
 
 ***
 
 ### reserveBitmap
 
-定義: reserveBitmap()
+定義: reserveBitmap(folder, filename, hue, smooth, reservationId)
 
 ***
 
 ### reserveNormalBitmap
 
-定義: reserveNormalBitmap()
+定義: reserveNormalBitmap(path, hue, reservationId)
 
 ***
 
 ### releaseReservation
 
-定義: releaseReservation()
+定義: releaseReservation(reservationId)
 
 ***
 
 ### setDefaultReservationId
 
-定義: setDefaultReservationId()
+定義: setDefaultReservationId(reservationId)
 
 ***
 
 ### requestAnimation
 
-定義: requestAnimation()
+定義: requestAnimation(filename, hue)
 
 ***
 
 ### requestBattleback1
 
-定義: requestBattleback1()
+定義: requestBattleback1(filename, hue)
 
 ***
 
 ### requestBattleback2
 
-定義: requestBattleback2()
+定義: requestBattleback2(filename, hue)
 
 ***
 
 ### requestEnemy
 
-定義: requestEnemy()
+定義: requestEnemy(filename, hue)
 
 ***
 
 ### requestCharacter
 
-定義: requestCharacter()
+定義: requestCharacter(filename, hue)
 
 ***
 
 ### requestFace
 
-定義: requestFace()
+定義: requestFace(filename, hue)
 
 ***
 
 ### requestParallax
 
-定義: requestParallax()
+定義: requestParallax(filename, hue)
 
 ***
 
 ### requestPicture
 
-定義: requestPicture()
+定義: requestPicture(filename, hue)
 
 ***
 
 ### requestSvActor
 
-定義: requestSvActor()
+定義: requestSvActor(filename, hue)
 
 ***
 
 ### requestSvEnemy
 
-定義: requestSvEnemy()
+定義: requestSvEnemy(filename, hue)
 
 ***
 
 ### requestSystem
 
-定義: requestSystem()
+定義: requestSystem(filename, hue)
 
 ***
 
 ### requestTileset
 
-定義: requestTileset()
+定義: requestTileset(filename, hue)
 
 ***
 
 ### requestTitle1
 
-定義: requestTitle1()
+定義: requestTitle1(filename, hue)
 
 ***
 
 ### requestTitle2
 
-定義: requestTitle2()
+定義: requestTitle2(filename, hue)
 
 ***
 
 ### requestBitmap
 
-定義: requestBitmap()
+定義: requestBitmap(folder, filename, hue, smooth)
 
 ***
 
 ### requestNormalBitmap
 
-定義: requestNormalBitmap()
+定義: requestNormalBitmap(path, hue)
 
 ***
 
