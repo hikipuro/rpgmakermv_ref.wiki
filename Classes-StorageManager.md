@@ -45,6 +45,9 @@
 
 セーブファイルを保存する
 
+- ローカル環境: [saveToLocalFile](#saveToLocalFile)(savefileId, json)
+- Web 環境: [saveToWebStorage](#saveToWebStorage)(savefileId, json)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -58,9 +61,16 @@
 
 セーブファイルを読み込む
 
+- ローカル環境: [loadFromLocalFile](#loadFromLocalFile)(savefileId)
+- Web 環境: [loadFromWebStorage](#loadFromWebStorage)(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+()
 
 ***
 
@@ -70,9 +80,19 @@
 
 セーブファイルが存在するか確認する
 
+- ローカル環境: [localFileExists](#localFileExists)(savefileId)
+- Web 環境: [webStorageExists](#webStorageExists)(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
