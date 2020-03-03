@@ -4,6 +4,8 @@
 
 テキストまたは選択肢のウインドウを表示する
 
+- グローバル変数の $gameMessage からインスタンスにアクセスする
+
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **関連項目**
