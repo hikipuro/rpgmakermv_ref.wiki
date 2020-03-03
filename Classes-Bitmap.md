@@ -4,6 +4,9 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+**関連項目**
+- [RequestQueue](Classes-RequestQueue)
+
 ## フィールド
 
 |名前|型|初期値|説明|
