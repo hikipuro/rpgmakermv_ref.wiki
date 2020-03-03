@@ -49,7 +49,11 @@
 
 ### getItem
 
-定義: getItem()
+定義: getItem(key)
+
+|引数|型|説明|
+|-|-|-|
+|key|||
 
 ***
 
@@ -61,11 +65,20 @@
 
 ### setItem
 
-定義: setItem()
+定義: setItem(key, item)
+
+|引数|型|説明|
+|-|-|-|
+|key|||
+|item|||
 
 ***
 
 ### update
 
-定義: update()
+定義: update(ticks, delta)
 
+|引数|型|説明|
+|-|-|-|
+|ticks|||
+|delta|||
