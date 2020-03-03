@@ -21,7 +21,7 @@
 |[_createBaseTexture](#_createBaseTexture)||
 |[_clearImgInstance](#_clearImgInstance)||
 |[_renewCanvas](#_renewCanvas)||
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[load](#load)||
 |[snap](#snap)||
 |[isReady](#isReady)||
@@ -58,4 +58,254 @@
 |[isRequestOnly](#isRequestOnly)||
 |[isRequestReady](#isRequestReady)||
 |[startRequest](#startRequest)||
+
+***
+
+### _createCanvas
+
+定義: _createCanvas(width, height)
+
+***
+
+### _createBaseTexture
+
+定義: _createBaseTexture(source)
+
+***
+
+### _clearImgInstance
+
+定義: _clearImgInstance()
+
+***
+
+### _renewCanvas
+
+定義: _renewCanvas()
+
+***
+
+### initialize
+
+定義: initialize(width, height)
+
+初期化。コンストラクタから呼び出す
+
+***
+
+### load
+
+定義: load(url)
+
+***
+
+### snap
+
+定義: snap(stage)
+
+***
+
+### isReady
+
+定義: isReady()
+
+***
+
+### isError
+
+定義: isError()
+
+***
+
+### touch
+
+定義: touch()
+
+***
+
+### resize
+
+定義: resize(width, height)
+
+***
+
+### blt
+
+定義: blt(source, sx, sy, sw, sh, dx, dy, dw, dh)
+
+***
+
+### bltImage
+
+定義: bltImage(source, sx, sy, sw, sh, dx, dy, dw, dh)
+
+***
+
+### getPixel
+
+定義: getPixel(x, y)
+
+***
+
+### getAlphaPixel
+
+定義: getAlphaPixel(x, y)
+
+***
+
+### clearRect
+
+定義: clearRect(x, y, width, height)
+
+***
+
+### clear
+
+定義: clear()
+
+***
+
+### fillRect
+
+定義: fillRect(x, y, width, height, color)
+
+***
+
+### fillAll
+
+定義: fillAll(color)
+
+***
+
+### gradientFillRect
+
+定義: gradientFillRect(x, y, width, height, color1, color2, vertical)
+
+***
+
+### drawCircle
+
+定義: drawCircle(x, y, radius, color)
+
+***
+
+### drawText
+
+定義: drawText(text, x, y, maxWidth, lineHeight, align)
+
+***
+
+### measureTextWidth
+
+定義: measureTextWidth(text)
+
+***
+
+### adjustTone
+
+定義: adjustTone(r, g, b)
+
+***
+
+### rotateHue
+
+定義: rotateHue(offset)
+
+***
+
+### blur
+
+定義: blur()
+
+***
+
+### addLoadListener
+
+定義: addLoadListener(listner)
+
+***
+
+### _makeFontNameText
+
+定義: _makeFontNameText()
+
+***
+
+### _drawTextOutline
+
+定義: _drawTextOutline(text, tx, ty, maxWidth)
+
+***
+
+### _drawTextBody
+
+定義: _drawTextBody(text, tx, ty, maxWidth)
+
+***
+
+### _onLoad
+
+定義: _onLoad()
+
+***
+
+### decode
+
+定義: decode()
+
+***
+
+### _callLoadListeners
+
+定義: _callLoadListeners()
+
+***
+
+### _onError
+
+定義: _onError()
+
+***
+
+### _setDirty
+
+定義: _setDirty()
+
+***
+
+### checkDirty
+
+定義: checkDirty()
+
+***
+
+### request
+
+定義: request(url)
+
+(Static メソッド)
+
+***
+
+### _requestImage
+
+定義: _requestImage(url)
+
+***
+
+### isRequestOnly
+
+定義: isRequestOnly()
+
+***
+
+### isRequestReady
+
+定義: isRequestReady()
+
+***
+
+### startRequest
+
+定義: startRequest()
 
