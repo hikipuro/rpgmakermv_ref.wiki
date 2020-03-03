@@ -48,7 +48,11 @@
 
 ### free
 
-定義: free()
+定義: free(byTTL)
+
+|引数|型|説明|
+|-|-|-|
+|byTTL|boolean||
 
 ***
 
