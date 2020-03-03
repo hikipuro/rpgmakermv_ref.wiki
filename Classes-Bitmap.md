@@ -81,7 +81,7 @@
 |[_callLoadListeners](#_callLoadListeners)||
 |[_onError](#_onError)||
 |[_setDirty](#_setDirty)|ダーティフラグをセットする|
-|[checkDirty](#checkDirty)||
+|[checkDirty](#checkDirty)|ダーティフラグがセットされている場合は表示内容を更新する|
 |[request](#request)||
 |[_requestImage](#_requestImage)||
 |[isRequestOnly](#isRequestOnly)||
@@ -428,6 +428,12 @@ this._dirty = true;
 ### checkDirty
 
 定義: checkDirty()
+
+ダーティフラグがセットされている場合は表示内容を更新する
+
+- ダーティフラグがセットされていない場合: なにもしない
+- _baseTexture.update() を呼び出す
+- ダーティフラグをクリアする
 
 ***
 
