@@ -17,7 +17,7 @@
 |[exists](#exists)||
 |[remove](#remove)||
 |[backup](#backup)||
-|[backupExists](#backupExists)||
+|[backupExists](#backupExists)|セーブファイルのバックアップが存在するか確認する|
 |[cleanBackup](#cleanBackup)|セーブファイルのバックアップを削除する|
 |[restoreBackup](#restoreBackup)|セーブファイルの内容をバックアップから復元する|
 |[isLocalMode](#isLocalMode)|ローカル環境で実行されているか確認する|
@@ -93,6 +93,11 @@
 ### backupExists
 
 定義: backupExists(savefileId)
+
+セーブファイルのバックアップが存在するか確認する
+
+- ローカル環境: [localFileBackupExists](#localFileBackupExists)(savefileId)
+- Web 環境: [webStorageBackupExists](#webStorageBackupExists)(savefileId)
 
 |引数|型|説明|
 |-|-|-|
