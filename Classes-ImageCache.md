@@ -15,7 +15,7 @@
 
 |名前|説明|
 |-|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[add](#add)||
 |[get](#get)||
 |[reserve](#reserve)||
@@ -31,11 +31,18 @@
 
 定義: initialize()
 
+初期化。コンストラクタから呼ばれる
+
 ***
 
 ### add
 
 定義: add(key, value)
+
+|引数|型|説明|
+|-|-|-|
+|key|string||
+|value|[Bitmap](Classes-Bitmap)||
 
 ***
 
@@ -43,17 +50,31 @@
 
 定義: get(key)
 
+|引数|型|説明|
+|-|-|-|
+|key|string||
+
 ***
 
 ### reserve
 
 定義: reserve(key, value, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|key|string||
+|value|[Bitmap](Classes-Bitmap)||
+|reservationId|number||
+
 ***
 
 ### releaseReservation
 
 定義: releaseReservation(reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|reservationId|number||
 
 ***
 
@@ -66,6 +87,10 @@
 ### _mustBeHeld
 
 定義: _mustBeHeld(item)
+
+|引数|型|説明|
+|-|-|-|
+|item|object||
 
 ***
 
