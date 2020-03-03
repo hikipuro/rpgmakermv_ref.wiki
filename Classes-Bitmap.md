@@ -27,6 +27,20 @@
 |outlineColor|string|"rgba(0, 0, 0, 0.5)"||
 |outlineWidth|number|4||
 
+## プロパティ
+
+|名前|型|説明|
+|-|-|-|
+|url|string|(読み込み専用)|
+|baseTexture|PIXI.BaseTexture|(読み込み専用) |
+|canvas|HTMLCanvasElement|(読み込み専用) |
+|context|CanvasRenderingContext2D|(読み込み専用) |
+|width|number|(読み込み専用) |
+|height|number|(読み込み専用) |
+|rect|[Rectangle](Classes-Rectangle)|(読み込み専用) |
+|smooth|boolean||
+|paintOpacity|number||
+
 ## メソッド
 
 |名前|説明|
