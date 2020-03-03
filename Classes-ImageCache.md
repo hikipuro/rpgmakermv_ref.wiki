@@ -2,16 +2,19 @@
 
 (ver.1.6.2)
 
+画像のキャッシュ管理
+
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **関連項目**
 - [Bitmap](Classes-Bitmap)
+- [ImageManager](Classes-ImageManager)
 
 ## フィールド
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|limit|number|10 * 1000 * 1000|(Static) キャッシュの最大サイズ (画像の枚数x幅x高さ)|
+|limit|number|10 * 1000 * 1000|(Static) キャッシュの最大サイズ (ビットマップの枚数x幅x高さ)|
 |_items|object|{}|キャッシュされた項目|
 
 #### item
@@ -34,10 +37,10 @@ item の構造
 |[get](#get)|ビットマップを取得する|
 |[reserve](#reserve)|ビットマップを予約する|
 |[releaseReservation](#releaseReservation)|ビットマップの予約を解除する|
-|[_truncateCache](#_truncateCache)|最大サイズから溢れた画像を削除する|
+|[_truncateCache](#_truncateCache)|最大サイズから溢れたビットマップを削除する|
 |[_mustBeHeld](#_mustBeHeld)|キャッシュから削除できるか確認する|
 |[isReady](#isReady)||
-|[getErrorBitmap](#getErrorBitmap)|エラー時の画像を取得する|
+|[getErrorBitmap](#getErrorBitmap)|エラー時のビットマップを取得する|
 
 ***
 
@@ -105,7 +108,7 @@ item の構造
 
 ビットマップの予約を解除する
 
-- 予約番号に一致する全ての画像の予約を解除する
+- 予約番号に一致する全てのビットマップの予約を解除する
 - 予約を解除するとキャッシュから削除可能になる
 
 |引数|型|説明|
@@ -118,12 +121,12 @@ item の構造
 
 定義: _truncateCache()
 
-最大サイズから溢れた画像を削除する
+最大サイズから溢れたビットマップを削除する
 
 - _items の項目を新しいもの順に並び替える ([touch](#item) を比較して並び替える)
 - 並び替えた配列を巡回する
   - 最大サイズ ([limit](#フィールド)) から width * height を引いていく
-  - limit が 0 以下になった後に現れた、全ての予約済みでない画像をキャッシュから削除する
+  - limit が 0 以下になった後に現れた、全ての予約済みでないビットマップをキャッシュから削除する
 
 ***
 
@@ -161,12 +164,12 @@ item の構造
 
 定義: getErrorBitmap()
 
-エラー時の画像を取得する
+エラー時のビットマップを取得する
 
 #### 戻り値
 
 ([Bitmap](Classes-Bitmap))
 
-- エラー時の画像が見つかった場合: [Bitmap](Classes-Bitmap)
+- エラー時のビットマップが見つかった場合: [Bitmap](Classes-Bitmap)
 - 見つからなかった場合: null
 
