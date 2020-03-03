@@ -58,7 +58,7 @@
 |[resize](#resize)|サイズを変更する|
 |[blt](#blt)||
 |[bltImage](#bltImage)||
-|[getPixel](#getPixel)||
+|[getPixel](#getPixel)|色を取得する|
 |[getAlphaPixel](#getAlphaPixel)||
 |[clearRect](#clearRect)||
 |[clear](#clear)||
@@ -185,6 +185,17 @@
 ### getPixel
 
 定義: getPixel(x, y)
+
+色を取得する
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X座標|
+|y|number|Y座標|
+
+#### 戻り値
+
+(string) "#000000" 形式の文字列
 
 ***
 
