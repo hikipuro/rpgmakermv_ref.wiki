@@ -4,12 +4,24 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+**関連項目**
+- [Bitmap](Classes-Bitmap)
+
 ## フィールド
 
 |名前|型|初期値|説明|
 |-|-|-|-|
 |limit|number|10 * 1000 * 1000|(Static) キャッシュの最大サイズ (画像の枚数x幅x高さ)|
-|_items|object|{}||
+|_items|object|{}|キャッシュされた項目|
+
+item の構造
+
+|変数名|型|説明|
+|-|-|-|
+|bitmap|[Bitmap](Classes-Bitmap)||
+|touch|number||
+|key|string||
+|reservationId|number||
 
 ## メソッド
 
