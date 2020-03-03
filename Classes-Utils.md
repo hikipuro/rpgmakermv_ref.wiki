@@ -11,12 +11,12 @@
 
 ## フィールド
 
-|名前|初期値|説明|
-|-|-|-|
-|RPGMAKER_NAME|"MV"|RPGツクールの名前|
-|RPGMAKER_VERSION|"1.6.1"|RPGツクールのバージョン|
-|_id|1||
-|_supportPassiveEvent|null||
+|名前|型|初期値|説明|
+|-|-|-|-|
+|RPGMAKER_NAME|string|"MV"|(Static) RPGツクールの名前|
+|RPGMAKER_VERSION|string|"1.6.1"|(Static) RPGツクールのバージョン|
+|_id|number|1|(Static) |
+|_supportPassiveEvent||null|(Static) |
 
 ## メソッド
 
