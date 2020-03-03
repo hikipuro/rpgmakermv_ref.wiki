@@ -208,7 +208,7 @@
 
 ファイルのロードが完了した時の処理
 
-[loadDataFile](#loadDataFile)() で XHR オブジェクトの onload イベントで使用される
+[loadDataFile](#loadDataFile)() メソッド内の、 XHR オブジェクトの onload イベントで使用される
 
 |引数|型|説明|
 |-|-|-|
@@ -226,7 +226,7 @@
 
 メタデータを展開する
 
-onLoad() から呼ばれる
+[onLoad](#onLoad)() から呼ばれる
 
 |引数|型|説明|
 |-|-|-|
