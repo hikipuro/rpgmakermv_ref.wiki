@@ -20,10 +20,10 @@ item の構造
 
 |変数名|型|説明|
 |-|-|-|
-|bitmap|[Bitmap](Classes-Bitmap)||
-|touch|number||
-|key|string||
-|reservationId|number||
+|bitmap|[Bitmap](Classes-Bitmap)|キャッシュされたビットマップ|
+|touch|number|最後にアクセスされた時間 (Date.now() の値)|
+|key|string|アクセスキー|
+|reservationId|number|予約番号|
 
 ## メソッド
 
@@ -32,7 +32,7 @@ item の構造
 |[initialize](#initialize)|初期化|
 |[add](#add)|項目を追加|
 |[get](#get)|ビットマップを取得する|
-|[reserve](#reserve)||
+|[reserve](#reserve)|ビットマップを予約する|
 |[releaseReservation](#releaseReservation)||
 |[_truncateCache](#_truncateCache)||
 |[_mustBeHeld](#_mustBeHeld)||
@@ -59,8 +59,8 @@ item の構造
 
 |引数|型|説明|
 |-|-|-|
-|key|string||
-|value|[Bitmap](Classes-Bitmap)||
+|key|string|アクセスキー|
+|value|[Bitmap](Classes-Bitmap)|ビットマップ|
 
 ***
 
@@ -75,7 +75,7 @@ item の構造
 
 |引数|型|説明|
 |-|-|-|
-|key|string||
+|key|string|アクセスキー|
 
 #### 戻り値
 
@@ -87,11 +87,15 @@ item の構造
 
 定義: reserve(key, value, reservationId)
 
+ビットマップを予約する
+
+- 予約されたビットマップはキャッシュから削除されない
+
 |引数|型|説明|
 |-|-|-|
-|key|string||
-|value|[Bitmap](Classes-Bitmap)||
-|reservationId|number||
+|key|string|アクセスキー|
+|value|[Bitmap](Classes-Bitmap)|ビットマップ|
+|reservationId|number|予約番号|
 
 ***
 
