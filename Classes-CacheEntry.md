@@ -5,7 +5,7 @@
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **関連項目**
-- [ResourceManager](Classes-ResourceManager)
+- [CacheMap](Classes-CacheMap)
 
 ## フィールド
 
@@ -40,7 +40,7 @@
 
 |引数|型|説明|
 |-|-|-|
-|cache|[ResourceManager](Classes-ResourceManager)||
+|cache|[CacheMap](Classes-CacheMap)||
 |key|string||
 |item|string||
 
