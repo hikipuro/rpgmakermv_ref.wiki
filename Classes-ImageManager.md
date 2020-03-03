@@ -91,11 +91,21 @@
 
 定義: _generateCacheKey(path, hue)
 
+|引数|型|説明|
+|-|-|-|
+|path|string||
+|hue|number||
+
 ***
 
 ### loadAnimation
 
 定義: loadAnimation(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -103,11 +113,21 @@
 
 定義: loadBattleback1(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadBattleback2
 
 定義: loadBattleback2(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -115,11 +135,21 @@
 
 定義: loadEnemy(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadCharacter
 
 定義: loadCharacter(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -127,11 +157,21 @@
 
 定義: loadFace(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadParallax
 
 定義: loadParallax(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -139,11 +179,21 @@
 
 定義: loadPicture(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadSvActor
 
 定義: loadSvActor(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -151,11 +201,21 @@
 
 定義: loadSvEnemy(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadSystem
 
 定義: loadSystem(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -163,11 +223,21 @@
 
 定義: loadTileset(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadTitle1
 
 定義: loadTitle1(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -175,11 +245,23 @@
 
 定義: loadTitle2(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### loadBitmap
 
 定義: loadBitmap(folder, filename, hue, smooth)
+
+|引数|型|説明|
+|-|-|-|
+|folder|string|フォルダ名|
+|filename|string|ファイル名|
+|hue|number||
+|smooth|boolean||
 
 ***
 
@@ -192,6 +274,11 @@
 ### loadNormalBitmap
 
 定義: loadNormalBitmap(path, hue)
+
+|引数|型|説明|
+|-|-|-|
+|path|string||
+|hue|number||
 
 ***
 
@@ -211,11 +298,19 @@
 
 定義: isObjectCharacter(filename)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+
 ***
 
 ### isBigCharacter
 
 定義: isBigCharacter(filename)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
 
 ***
 
@@ -223,11 +318,21 @@
 
 定義: isZeroParallax(filename)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+
 ***
 
 ### reserveAnimation
 
 定義: reserveAnimation(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -235,11 +340,23 @@
 
 定義: reserveBattleback1(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveBattleback2
 
 定義: reserveBattleback2(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -247,11 +364,23 @@
 
 定義: reserveEnemy(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveCharacter
 
 定義: reserveCharacter(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -259,11 +388,23 @@
 
 定義: reserveFace(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveParallax
 
 定義: reserveParallax(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -271,11 +412,23 @@
 
 定義: reservePicture(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveSvActor
 
 定義: reserveSvActor(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -283,11 +436,23 @@
 
 定義: reserveSvEnemy(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveSystem
 
 定義: reserveSystem(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -295,11 +460,23 @@
 
 定義: reserveTileset(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveTitle1
 
 定義: reserveTitle1(filename, hue, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
 
 ***
 
@@ -307,11 +484,25 @@
 
 定義: reserveTitle2(filename, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### reserveBitmap
 
 定義: reserveBitmap(folder, filename, hue, smooth, reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|folder|string|フォルダ名|
+|filename|string|ファイル名|
+|hue|number||
+|smooth|boolean||
+|reservationId|number||
 
 ***
 
@@ -319,11 +510,21 @@
 
 定義: reserveNormalBitmap(path, hue, reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|path|string||
+|hue|number||
+|reservationId|number||
+
 ***
 
 ### releaseReservation
 
 定義: releaseReservation(reservationId)
+
+|引数|型|説明|
+|-|-|-|
+|reservationId|number||
 
 ***
 
@@ -331,11 +532,20 @@
 
 定義: setDefaultReservationId(reservationId)
 
+|引数|型|説明|
+|-|-|-|
+|reservationId|number||
+
 ***
 
 ### requestAnimation
 
 定義: requestAnimation(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -343,11 +553,21 @@
 
 定義: requestBattleback1(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestBattleback2
 
 定義: requestBattleback2(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -355,11 +575,21 @@
 
 定義: requestEnemy(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestCharacter
 
 定義: requestCharacter(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -367,11 +597,21 @@
 
 定義: requestFace(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestParallax
 
 定義: requestParallax(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -379,11 +619,21 @@
 
 定義: requestPicture(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestSvActor
 
 定義: requestSvActor(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -391,11 +641,21 @@
 
 定義: requestSvEnemy(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestSystem
 
 定義: requestSystem(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -403,11 +663,21 @@
 
 定義: requestTileset(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestTitle1
 
 定義: requestTitle1(filename, hue)
+
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
 
 ***
 
@@ -415,17 +685,34 @@
 
 定義: requestTitle2(filename, hue)
 
+|引数|型|説明|
+|-|-|-|
+|filename|string|ファイル名|
+|hue|number||
+
 ***
 
 ### requestBitmap
 
 定義: requestBitmap(folder, filename, hue, smooth)
 
+|引数|型|説明|
+|-|-|-|
+|folder|string|フォルダ名|
+|filename|string|ファイル名|
+|hue|number||
+|smooth|boolean||
+
 ***
 
 ### requestNormalBitmap
 
 定義: requestNormalBitmap(path, hue)
+
+|引数|型|説明|
+|-|-|-|
+|path|string||
+|hue|number||
 
 ***
 
