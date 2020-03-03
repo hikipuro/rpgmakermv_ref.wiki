@@ -81,7 +81,7 @@
 
 #### 戻り値
 
-(object) 設定データ
+([config.rpgsave](Json-config.rpgsave)) 設定データ
 
 ***
 
