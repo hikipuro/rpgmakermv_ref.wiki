@@ -23,7 +23,7 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$dataCommonEvents|[CommonEvents.json](Json-CommonEvents.json)   |※1|
 |$dataSystem      |[System.json](Json-System.json)               |※1|
 |$dataMapInfos    |[MapInfos.json](Json-MapInfos.json)           |※1|
-|$dataMap         |                                              |※2|
+|$dataMap         |[Map000.json](Json-Map000.json)               |※2|
 |$gameTemp        |[Game_Temp](Classes-Game_Temp)                |※3|
 |$gameSystem      |[Game_System](Classes-Game_System)            |※3|
 |$gameScreen      |[Game_Screen](Classes-Game_Screen)            |※3|
