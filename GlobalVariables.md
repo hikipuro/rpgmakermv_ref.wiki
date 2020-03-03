@@ -40,5 +40,5 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$testEvent       |[Event.json](Json-Event.json)                 |※1 Event.json もしくは Test_Event.json|
 
 - ※1: DataManager.loadDatabase()で初期化される項目
-- ※2: DataManager.makeEmptyMap()で初期化される項目
+- ※2: DataManager.loadMapData()で初期化される項目
 - ※3: DataManager.createGameObjects()で初期化される項目
