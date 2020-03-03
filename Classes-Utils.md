@@ -2,7 +2,7 @@
 
 (ver.1.6.2)
 
-ユーティリティメソッドが等が定義されています。
+ユーティリティメソッド等
 
 定義場所: [rpg_core.js](Classes#rpg_corejs) 155行目から
 
@@ -121,7 +121,19 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 
 ### rgbToCssColor
 
-定義: rgbToCssColor()
+定義: rgbToCssColor(r, g, b)
+
+RGB値をCSS形式の色に変換する
+
+|引数|型|説明|
+|-|-|-|
+|r|number|赤 (0 - 255)|
+|g|number|緑 (0 - 255)|
+|b|number|青 (0 - 255)|
+
+#### 戻り値
+
+(string) "rgb(" + r + "," + g + "," + b + ")"
 
 ***
 
