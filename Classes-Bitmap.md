@@ -62,7 +62,7 @@
 |[getAlphaPixel](#getAlphaPixel)|透明度を取得する|
 |[clearRect](#clearRect)|矩形領域を消去する|
 |[clear](#clear)|全体を消去する|
-|[fillRect](#fillRect)||
+|[fillRect](#fillRect)|矩形領域を塗りつぶす|
 |[fillAll](#fillAll)||
 |[gradientFillRect](#gradientFillRect)||
 |[drawCircle](#drawCircle)||
@@ -242,6 +242,16 @@
 ### fillRect
 
 定義: fillRect(x, y, width, height, color)
+
+矩形領域を塗りつぶす
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X座標|
+|y|number|Y座標|
+|width|number|幅|
+|height|number|高さ|
+|color|string|"#000000", "rgb(0,0,0)", "rgba(0,0,0,0)" のいずれかの形式の色|
 
 ***
 
