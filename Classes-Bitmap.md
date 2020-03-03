@@ -73,7 +73,7 @@
 |[blur](#blur)||
 |[addLoadListener](#addLoadListener)||
 |[_makeFontNameText](#_makeFontNameText)||
-|[_drawTextOutline](#_drawTextOutline)||
+|[_drawTextOutline](#_drawTextOutline)|テキストのアウトラインを描く|
 |[_drawTextBody](#_drawTextBody)||
 |[_onLoad](#_onLoad)||
 |[decode](#decode)||
@@ -308,6 +308,7 @@
 
 |引数|型|説明|
 |-|-|-|
+|text|string|テキスト|
 |x|number|X座標|
 |y|number|Y座標|
 |maxWidth|number|最大幅|
@@ -355,6 +356,18 @@
 ### _drawTextOutline
 
 定義: _drawTextOutline(text, tx, ty, maxWidth)
+
+テキストのアウトラインを描く
+
+- 色: [outlineColor](#プロパティ) の値
+- アウトラインの太さ: [outlineWidth](#プロパティ) の値
+
+|引数|型|説明|
+|-|-|-|
+|text|string|テキスト|
+|tx|number|X座標|
+|ty|number|Y座標|
+|maxWidth|number|最大幅|
 
 ***
 
