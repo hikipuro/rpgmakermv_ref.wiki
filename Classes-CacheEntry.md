@@ -4,6 +4,15 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+**関連項目**
+- [ResourceManager](Classes-ResourceManager)
+
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|_globalId|string|"RPGMV"|(Static) セーブファイル情報に書き込まれるID|
+
 ## メソッド
 
 |名前|説明|
