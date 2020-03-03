@@ -14,6 +14,8 @@
 |limit|number|10 * 1000 * 1000|(Static) キャッシュの最大サイズ (画像の枚数x幅x高さ)|
 |_items|object|{}|キャッシュされた項目|
 
+#### item
+
 item の構造
 
 |変数名|型|説明|
@@ -28,7 +30,7 @@ item の構造
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[add](#add)||
+|[add](#add)|項目を追加|
 |[get](#get)||
 |[reserve](#reserve)||
 |[releaseReservation](#releaseReservation)||
@@ -50,6 +52,10 @@ item の構造
 ### add
 
 定義: add(key, value)
+
+項目を追加
+
+- _items[key] に [item](#item) を追加する
 
 |引数|型|説明|
 |-|-|-|
