@@ -43,10 +43,19 @@ this._queue = [];
 
 キューに項目を追加する
 
+- _queue 配列に項目を追加する
+
 |引数|型|説明|
 |-|-|-|
 |key|string|項目のキー|
 |value|[Bitmap](Classes-Bitmap)||
+
+```js
+this._queue.push({
+  key: key,
+  value: value,
+});
+```
 
 ***
 
