@@ -19,20 +19,20 @@
 |[backup](#backup)||
 |[backupExists](#backupExists)||
 |[cleanBackup](#cleanBackup)||
-|[restoreBackup](#restoreBackup)||
-|[isLocalMode](#isLocalMode)||
-|[saveToLocalFile](#saveToLocalFile)||
-|[loadFromLocalFile](#loadFromLocalFile)|ローカルのセーブファイルを読み込む|
-|[loadFromLocalBackupFile](#loadFromLocalBackupFile)|ローカルのセーブファイルのバックアップを読み込む|
-|[localFileBackupExists](#localFileBackupExists)|ローカルのセーブファイルのバックアップが存在するか確認する|
-|[localFileExists](#localFileExists)|ローカルのセーブファイルが存在するか確認する|
-|[removeLocalFile](#removeLocalFile)|ローカルのセーブファイルを削除する|
-|[saveToWebStorage](#saveToWebStorage)|WebStorage にセーブファイルを保存する|
-|[loadFromWebStorage](#loadFromWebStorage)|WebStorage からセーブファイルを読み込む|
-|[loadFromWebStorageBackup](#loadFromWebStorageBackup)|WebStorage 上にセーブファイルのバックアップを保存する|
-|[webStorageBackupExists](#webStorageBackupExists)|WebStorage 上にセーブファイルのバックアップが存在するか確認する|
-|[webStorageExists](#webStorageExists)|WebStorage 上にセーブファイルが存在するか確認する|
-|[removeWebStorage](#removeWebStorage)|WebStorage からセーブファイルを削除する|
+|[restoreBackup](#restoreBackup)|セーブファイルの内容をバックアップから復元する|
+|[isLocalMode](#isLocalMode)|ローカル環境で実行されているか確認する|
+|[saveToLocalFile](#saveToLocalFile)|セーブファイルを保存する (ローカル)|
+|[loadFromLocalFile](#loadFromLocalFile)|セーブファイルを読み込む (ローカル)|
+|[loadFromLocalBackupFile](#loadFromLocalBackupFile)|セーブファイルのバックアップを読み込む (ローカル)|
+|[localFileBackupExists](#localFileBackupExists)|セーブファイルのバックアップが存在するか確認する (ローカル)|
+|[localFileExists](#localFileExists)|セーブファイルが存在するか確認する (ローカル)|
+|[removeLocalFile](#removeLocalFile)|セーブファイルを削除する (ローカル)|
+|[saveToWebStorage](#saveToWebStorage)|セーブファイルを保存する (WebStorage)|
+|[loadFromWebStorage](#loadFromWebStorage)|セーブファイルを読み込む (WebStorage)|
+|[loadFromWebStorageBackup](#loadFromWebStorageBackup)|セーブファイルのバックアップを読み込むる (WebStorage)|
+|[webStorageBackupExists](#webStorageBackupExists)|セーブファイルのバックアップが存在するか確認する (WebStorage)|
+|[webStorageExists](#webStorageExists)|セーブファイルが存在するか確認する (WebStorage)|
+|[removeWebStorage](#removeWebStorage)|セーブファイルを削除する (WebStorage)|
 |[localFileDirectoryPath](#localFileDirectoryPath)|ローカルファイルのディレクトリパスを取得する|
 |[localFilePath](#localFilePath)|ローカルファイルのパスを取得する|
 |[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
@@ -114,10 +114,17 @@
 
 定義: restoreBackup(savefileId)
 
+セーブファイルの内容をバックアップから復元する
+
+- バックアップファイルが存在しない場合: なにもしない
+- ローカル環境: .bak ファイルから読み込んで復元する。復元後、 .bak ファイルは削除する
+  - 復元 (上書き) されるファイル名: localFilePath(savefileId)
+- Web 環境: 項目名の最後に bak の付く項目から読み込んで復元する。復元後、 bak の項目は削除する
+  - 復元 (上書き) される項目名: webStorageKey(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
-
 
 ***
 
@@ -125,16 +132,30 @@
 
 定義: isLocalMode()
 
+現在実行中のブラウザがローカル環境で実行されているか確認する
+
+#### 戻り値
+
+(boolean)
+
+- ローカル環境: true
+- それ以外: false
+
 ***
 
 ### saveToLocalFile
 
 定義: saveToLocalFile(savefileId, json)
 
+ローカルファイルシステム上にセーブファイルを保存する
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId)
+- データは LZString で圧縮と Base64 文字列化する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
-|json|||
+|json||セーブデータ|
 
 ***
 
@@ -271,7 +292,7 @@ WebStorage からセーブファイルを読み込む
 
 定義: loadFromWebStorageBackup(savefileId)
 
-WebStorage 上にセーブファイルのバックアップを保存する
+WebStorage からセーブファイルのバックアップを読み込む
 
 - 項目名は [webStorageKey](#webStorageKey)(savefileId) + "bak"
 
