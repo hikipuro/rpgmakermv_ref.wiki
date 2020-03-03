@@ -34,7 +34,7 @@ item の構造
 |[get](#get)|ビットマップを取得する|
 |[reserve](#reserve)|ビットマップを予約する|
 |[releaseReservation](#releaseReservation)||
-|[_truncateCache](#_truncateCache)||
+|[_truncateCache](#_truncateCache)|最大サイズから溢れた画像を削除する|
 |[_mustBeHeld](#_mustBeHeld)|キャッシュから削除できるか確認する|
 |[isReady](#isReady)||
 |[getErrorBitmap](#getErrorBitmap)|エラー時の画像を取得する|
@@ -112,6 +112,13 @@ item の構造
 ### _truncateCache
 
 定義: _truncateCache()
+
+最大サイズから溢れた画像を削除する
+
+- _items の項目を新しいもの順に並び替える
+- 並び替えた配列を巡回する
+  - 最大サイズ ([limit](#フィールド)) から width * height を引いていく
+  - 0 より小さくなった後に現れた画像をキャッシュから削除する
 
 ***
 
