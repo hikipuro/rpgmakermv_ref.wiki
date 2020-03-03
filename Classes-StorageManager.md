@@ -239,7 +239,9 @@
 
 #### 戻り値
 
-()
+([config.rpgsave](Json-config.rpgsave) or
+[global.rpgsave](Json-global.rpgsave) or
+[file0.rpgsave](Json-file0.rpgsave))
 
 ***
 
@@ -258,7 +260,9 @@
 
 #### 戻り値
 
-()
+([config.rpgsave](Json-config.rpgsave) or
+[global.rpgsave](Json-global.rpgsave) or
+[file0.rpgsave](Json-file0.rpgsave))
 
 ***
 
@@ -349,7 +353,9 @@ WebStorage からセーブファイルを読み込む
 
 #### 戻り値
 
-()
+([config.rpgsave](Json-config.rpgsave) or
+[global.rpgsave](Json-global.rpgsave) or
+[file0.rpgsave](Json-file0.rpgsave))
 
 ***
 
@@ -367,7 +373,9 @@ WebStorage からセーブファイルのバックアップを読み込む
 
 #### 戻り値
 
-()
+([config.rpgsave](Json-config.rpgsave) or
+[global.rpgsave](Json-global.rpgsave) or
+[file0.rpgsave](Json-file0.rpgsave))
 
 ***
 
