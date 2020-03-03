@@ -16,7 +16,7 @@
 |RPGMAKER_NAME|string|"MV"|(Static) RPGツクールの名前|
 |RPGMAKER_VERSION|string|"1.6.1"|(Static) RPGツクールのバージョン|
 |_id|number|1|(Static) [generateRuntimeId](#generateRuntimeId)() で作成する次のID|
-|_supportPassiveEvent||null|(Static) |
+|_supportPassiveEvent|boolean|null|(Static) ブラウザがパッシブイベントをサポートするか|
 
 ## メソッド
 
@@ -30,7 +30,7 @@
 |[canReadGameFiles](#canReadGameFiles)||
 |[rgbToCssColor](#rgbToCssColor)||
 |[generateRuntimeId](#generateRuntimeId)|ユニークなID番号を作成する|
-|[isSupportPassiveEvent](#isSupportPassiveEvent)||
+|[isSupportPassiveEvent](#isSupportPassiveEvent)|ブラウザがパッシブイベントをサポートするか確認する|
 
 ***
 
@@ -140,4 +140,15 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 ### isSupportPassiveEvent
 
 定義: isSupportPassiveEvent()
+
+ブラウザがパッシブイベントをサポートするか確認する
+
+https://github.com/WICG/EventListenerOptions/blob/gh-pages/explainer.md#feature-detection
+
+#### 戻り値
+
+(boolean)
+
+- サポートする: true
+- サポートしない: false
 
