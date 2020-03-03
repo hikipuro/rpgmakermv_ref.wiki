@@ -12,6 +12,20 @@
 |名前|型|初期値|説明|
 |-|-|-|-|
 |_reuseImages|Array|[]|(Static) iOS用の再利用する画像の配列|
+|_image||null||
+|_url|string|""||
+|_paintOpacity|number|255||
+|_smooth|boolean|false||
+|_loadListeners|Array|[]||
+|_loadingState|string|"none"||
+|_decodeAfterRequest|boolean|false||
+|cacheEntry||null||
+|fontFace|string|"GameFont"||
+|fontSize|number|28||
+|fontItalic|boolean|false||
+|textColor|string|"#ffffff"||
+|outlineColor|string|"rgba(0, 0, 0, 0.5)"||
+|outlineWidth|number|4||
 
 ## メソッド
 
@@ -97,11 +111,15 @@
 
 定義: load(url)
 
+(Static メソッド)
+
 ***
 
 ### snap
 
 定義: snap(stage)
+
+(Static メソッド)
 
 ***
 
