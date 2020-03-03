@@ -48,6 +48,7 @@
 設定データの読み込み
 
 - ローカル環境: save/[config.rpgsave](Json-config.rpgsave) から読み込む
+- Web 環境: WebStorage の "RPG Config" から読み込む
 
 #### 戻り値
 
@@ -60,6 +61,9 @@
 定義: save()
 
 設定データの保存
+
+- ローカル環境: save/[config.rpgsave](Json-config.rpgsave) へ保存する
+- Web 環境: WebStorage の "RPG Config" へ保存する
 
 #### 戻り値
 
