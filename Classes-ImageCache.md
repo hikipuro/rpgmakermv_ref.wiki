@@ -37,7 +37,7 @@ item の構造
 |[_truncateCache](#_truncateCache)||
 |[_mustBeHeld](#_mustBeHeld)|キャッシュから削除できるか確認する|
 |[isReady](#isReady)||
-|[getErrorBitmap](#getErrorBitmap)||
+|[getErrorBitmap](#getErrorBitmap)|エラー時の画像を取得する|
 
 ***
 
@@ -132,6 +132,8 @@ item の構造
 
 #### 戻り値
 
+(boolean)
+
 - 削除可能: false
 - 削除不可能: true
 
@@ -146,4 +148,13 @@ item の構造
 ### getErrorBitmap
 
 定義: getErrorBitmap()
+
+エラー時の画像を取得する
+
+#### 戻り値
+
+([Bitmap](Classes-Bitmap))
+
+- エラー時の画像が見つかった場合: [Bitmap](Classes-Bitmap)
+- 見つからなかった場合: null
 
