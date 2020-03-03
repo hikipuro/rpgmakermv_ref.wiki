@@ -66,7 +66,7 @@
 |[fillAll](#fillAll)|全体を塗りつぶす|
 |[gradientFillRect](#gradientFillRect)|矩形領域をグラデーションで塗りつぶす|
 |[drawCircle](#drawCircle)|円を描く|
-|[drawText](#drawText)||
+|[drawText](#drawText)|テキストを描く|
 |[measureTextWidth](#measureTextWidth)||
 |[adjustTone](#adjustTone)||
 |[rotateHue](#rotateHue)||
@@ -303,6 +303,16 @@
 ### drawText
 
 定義: drawText(text, x, y, maxWidth, lineHeight, align)
+
+テキストを描く
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X座標|
+|y|number|Y座標|
+|maxWidth|number|最大幅|
+|lineHeight|number|1行の高さ|
+|align|string|位置の揃え方 "left", "center", "right" のいずれか|
 
 ***
 
