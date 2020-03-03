@@ -19,7 +19,7 @@
 |-|-|
 |[initialize](#initialize)|初期化|
 |[enqueue](#enqueue)|キューに項目を追加する|
-|[update](#update)||
+|[update](#update)|キューの内容を更新する|
 |[raisePriority](#raisePriority)|指定された項目の優先度を上げる|
 |[clear](#clear)|キューをクリアする|
 
@@ -62,6 +62,15 @@ this._queue.push({
 ### update
 
 定義: update()
+
+キューの内容を更新する
+
+- _queue 配列が空の場合: なにもしない
+- _queue[0].value.[isRequestReady](Classes-Bitmap#isRequestReady)() が true の場合
+  - _queue[0] を配列から取り除く
+  - _queue[1].value.[startRequest](Classes-Bitmap#startRequest)()
+- _queue[0].value.[isRequestReady](Classes-Bitmap#isRequestReady)() が false の場合
+  - _queue[0].value.[startRequest](Classes-Bitmap#startRequest)()
 
 ***
 
