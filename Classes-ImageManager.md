@@ -19,7 +19,7 @@
 |cache|[CacheMap](Classes-CacheMap)|new CacheMap(ImageManager)|(Static) |
 |_imageCache|[ImageCache](Classes-ImageCache)|new ImageCache()|(Static) |
 |_requestQueue|[RequestQueue](Classes-RequestQueue)|new RequestQueue()|(Static) |
-|_systemReservationId|number|Utils.generateRuntimeId()|(Static) |
+|_systemReservationId|number|Utils.[generateRuntimeId](Classes-Utils#generateRuntimeId)()|(Static) |
 
 ## メソッド
 
