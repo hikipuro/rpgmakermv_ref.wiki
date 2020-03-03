@@ -60,7 +60,7 @@
 |[bltImage](#bltImage)||
 |[getPixel](#getPixel)|色を取得する|
 |[getAlphaPixel](#getAlphaPixel)|透明度を取得する|
-|[clearRect](#clearRect)||
+|[clearRect](#clearRect)|矩形領域を消去する|
 |[clear](#clear)||
 |[fillRect](#fillRect)||
 |[fillAll](#fillAll)||
@@ -219,6 +219,15 @@
 ### clearRect
 
 定義: clearRect(x, y, width, height)
+
+矩形領域を消去する
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X座標|
+|y|number|Y座標|
+|width|number|幅|
+|height|number|高さ|
 
 ***
 
