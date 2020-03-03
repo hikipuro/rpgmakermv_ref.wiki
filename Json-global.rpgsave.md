@@ -1,6 +1,7 @@
 global.rpgsave の構造
 
-- save/global.rpgsave に配置されている (ローカル環境の場合)
+- ローカル環境: save/global.rpgsave に配置される
+- Web 環境: WebStorage の "RPG Global"
 - インデックス 0 の項目は null (1 から始まる)
 - 各要素は [SavefileInfo](Objects-SavefileInfo) の構造
 
