@@ -15,10 +15,10 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[enqueue](#enqueue)||
+|[enqueue](#enqueue)|キューに項目を追加する|
 |[update](#update)||
 |[raisePriority](#raisePriority)||
-|[clear](#clear)||
+|[clear](#clear)|キューをクリアする|
 
 ***
 
@@ -32,7 +32,13 @@
 
 ### enqueue
 
-定義: enqueue()
+定義: enqueue(key, value)
+
+キューに項目を追加する
+
+|引数|型|説明|
+|-|-|-|
+|key|string||
 
 ***
 
@@ -44,10 +50,17 @@
 
 ### raisePriority
 
-定義: raisePriority()
+定義: raisePriority(key)
+
+|引数|型|説明|
+|-|-|-|
+|key|string||
+|value|||
 
 ***
 
 ### clear
 
 定義: clear()
+
+キューをクリアする
