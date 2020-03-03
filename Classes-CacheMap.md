@@ -8,6 +8,7 @@
 
 **関連項目**
 - [CacheEntry](Classes-CacheEntry)
+- [ImageManager](Classes-ImageManager)
 
 ## フィールド
 
