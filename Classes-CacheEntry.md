@@ -11,7 +11,15 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|_globalId|string|"RPGMV"|(Static) セーブファイル情報に書き込まれるID|
+|cache||||
+|key|string|||
+|item|string|||
+|cached|boolean|false||
+|touchTicks|number|0||
+|touchSeconds|number|0||
+|ttlTicks|number|0||
+|ttlSeconds|number|0||
+|freedByTTL|boolean|false||
 
 ## メソッド
 
