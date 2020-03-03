@@ -2,6 +2,8 @@
 
 (ver.1.6.2)
 
+セーブデータの管理
+
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
 
 **クラスの属性**
