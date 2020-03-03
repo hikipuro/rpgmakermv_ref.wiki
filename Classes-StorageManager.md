@@ -29,8 +29,8 @@
 |[removeLocalFile](#removeLocalFile)||
 |[saveToWebStorage](#saveToWebStorage)||
 |[loadFromWebStorage](#loadFromWebStorage)||
-|[loadFromWebStorageBackup](#loadFromWebStorageBackup)||
-|[webStorageBackupExists](#webStorageBackupExists)||
+|[loadFromWebStorageBackup](#loadFromWebStorageBackup)|WebStorage 上にセーブファイルのバックアップを保存する|
+|[webStorageBackupExists](#webStorageBackupExists)|WebStorage 上にセーブファイルのバックアップが存在するか確認する|
 |[webStorageExists](#webStorageExists)|WebStorage 上にセーブファイルが存在するか確認する|
 |[removeWebStorage](#removeWebStorage)|WebStorage からセーブファイルを削除|
 |[localFileDirectoryPath](#localFileDirectoryPath)|ローカルファイルのディレクトリパスを取得する|
@@ -213,6 +213,10 @@
 
 定義: loadFromWebStorageBackup(savefileId)
 
+WebStorage 上にセーブファイルのバックアップを保存する
+
+- 項目名は [webStorageKey](#webStorageKey)(savefileId) + "bak"
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -222,6 +226,10 @@
 ### webStorageBackupExists
 
 定義: webStorageBackupExists(savefileId)
+
+WebStorage 上にセーブファイルのバックアップが存在するか確認する
+
+- 項目名は [webStorageKey](#webStorageKey)(savefileId) + "bak"
 
 |引数|型|説明|
 |-|-|-|
