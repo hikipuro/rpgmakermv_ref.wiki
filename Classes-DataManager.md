@@ -181,6 +181,10 @@
 
 作成された空のマップは $dataMap グローバル変数にセットされる
 
+#### 戻り値
+
+なし
+
 ***
 
 ### isMapLoaded
@@ -210,6 +214,10 @@ loadDataFile() で XHR オブジェクトの onload イベントで使用され�
 |-|-|-|
 |object|object|loadDataFile() の name で指定されたグローバル変数の内容|
 
+#### 戻り値
+
+なし
+
 ***
 
 ### extractMetadata
@@ -224,6 +232,10 @@ onLoad() から呼ばれる
 |-|-|-|
 |data|object|展開されたデータを保存するオブジェクト|
 
+#### 戻り値
+
+なし
+
 ***
 
 ### checkError
@@ -233,6 +245,10 @@ onLoad() から呼ばれる
 ファイルの読み込みエラーが発生しているか確認
 
 - 読み込みエラーが発生している場合は例外を投げる
+
+#### 戻り値
+
+なし
 
 ***
 
@@ -372,6 +388,10 @@ $gameMap           = new Game_Map();
 $gamePlayer        = new Game_Player();
 ```
 
+#### 戻り値
+
+なし
+
 ***
 
 ### setupNewGame
@@ -379,6 +399,10 @@ $gamePlayer        = new Game_Player();
 定義: setupNewGame()
 
 ニューゲーム用の設定を行う
+
+#### 戻り値
+
+なし
 
 ***
 
@@ -388,6 +412,10 @@ $gamePlayer        = new Game_Player();
 
 戦闘テスト用の設定を行う
 
+#### 戻り値
+
+なし
+
 ***
 
 ### setupEventTest
@@ -395,6 +423,10 @@ $gamePlayer        = new Game_Player();
 定義: setupEventTest()
 
 イベントテスト用の設定を行う
+
+#### 戻り値
+
+なし
 
 ***
 
@@ -421,6 +453,10 @@ $gamePlayer        = new Game_Player();
 |引数|型|説明|
 |-|-|-|
 |info|[global.rpgsave](Json-global.rpgsave)|グローバル設定|
+
+#### 戻り値
+
+なし
 
 ***
 
@@ -476,6 +512,10 @@ $gamePlayer        = new Game_Player();
 
 セーブ・ロード画面で使用するすべての画像をロードする
 
+#### 戻り値
+
+なし
+
 ***
 
 ### loadSavefileImages
@@ -489,6 +529,10 @@ info.characters, info.faces で指定されいてる画像をロードする
 |引数|型|説明|
 |-|-|-|
 |info|[SavefileInfo](Objects-SavefileInfo)|セーブファイル情報|
+
+#### 戻り値
+
+なし
 
 ***
 
@@ -623,6 +667,10 @@ loadGame() から呼ばれる
 - セーブしたことがない場合は 1
 - 最大ファイル数を超えている場合は一番古いセーブデータの番号
 
+#### 戻り値
+
+なし
+
 ***
 
 ### makeSavefileInfo
@@ -658,3 +706,7 @@ loadGame() から呼ばれる
 |引数|型|説明|
 |-|-|-|
 |contents|[SaveContents](Objects-SaveContents)|セーブファイルの内容|
+
+#### 戻り値
+
+なし
