@@ -59,7 +59,7 @@
 |[blt](#blt)||
 |[bltImage](#bltImage)||
 |[getPixel](#getPixel)|色を取得する|
-|[getAlphaPixel](#getAlphaPixel)||
+|[getAlphaPixel](#getAlphaPixel)|透明度を取得する|
 |[clearRect](#clearRect)||
 |[clear](#clear)||
 |[fillRect](#fillRect)||
@@ -202,6 +202,17 @@
 ### getAlphaPixel
 
 定義: getAlphaPixel(x, y)
+
+透明度を取得する
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X座標|
+|y|number|Y座標|
+
+#### 戻り値
+
+(number) 0 - 255
 
 ***
 
