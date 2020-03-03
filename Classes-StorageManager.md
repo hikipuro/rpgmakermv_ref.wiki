@@ -18,7 +18,7 @@
 |[remove](#remove)||
 |[backup](#backup)||
 |[backupExists](#backupExists)||
-|[cleanBackup](#cleanBackup)||
+|[cleanBackup](#cleanBackup)|セーブファイルのバックアップを削除する|
 |[restoreBackup](#restoreBackup)|セーブファイルの内容をバックアップから復元する|
 |[isLocalMode](#isLocalMode)|ローカル環境で実行されているか確認する|
 |[saveToLocalFile](#saveToLocalFile)|セーブファイルを保存する (ローカル)|
@@ -103,6 +103,14 @@
 ### cleanBackup
 
 定義: cleanBackup(savefileId)
+
+セーブファイルのバックアップを削除する
+
+- バックアップファイルが存在しない場合: なにもしない
+- ローカル環境: .bak ファイルを削除する
+  - ファイル名: localFilePath(savefileId) + ".bak"
+- Web 環境: 項目名の最後に bak の付く項目を削除する
+  - 項目名: webStorageKey(savefileId) + "bak"
 
 |引数|型|説明|
 |-|-|-|
