@@ -10,6 +10,7 @@
 **関連項目**
 - [CacheMap](Classes-CacheMap)
 - [ImageCache](Classes-ImageCache)
+- [RequestQueue](Classes-RequestQueue)
 
 ## フィールド
 
@@ -17,6 +18,8 @@
 |-|-|-|-|
 |cache|[CacheMap](Classes-CacheMap)|new CacheMap(ImageManager)|(Static) |
 |_imageCache|[ImageCache](Classes-ImageCache)|new ImageCache()|(Static) |
+|_requestQueue|[RequestQueue](Classes-RequestQueue)|new RequestQueue()|(Static) |
+|_systemReservationId|number|Utils.generateRuntimeId()|(Static) |
 
 ## メソッド
 
