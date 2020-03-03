@@ -16,7 +16,7 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|cache|[CacheMap](Classes-CacheMap)|new CacheMap(ImageManager)|(Static) |
+|cache|[CacheMap](Classes-CacheMap)|new CacheMap(ImageManager)|(Static) おそらく未使用。画像キャッシュ管理には _imageCache を使用する|
 |_imageCache|[ImageCache](Classes-ImageCache)|new ImageCache()|(Static) |
 |_requestQueue|[RequestQueue](Classes-RequestQueue)|new RequestQueue()|(Static) |
 |_systemReservationId|number|Utils.[generateRuntimeId](Classes-Utils#generateRuntimeId)()|(Static) |
