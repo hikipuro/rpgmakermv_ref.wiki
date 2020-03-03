@@ -95,7 +95,7 @@
 
 |名前|型|説明|
 |-|-|-|
-|config|object|設定データ|
+|config|[config.rpgsave](Json-config.rpgsave)|設定データ|
 
 #### 戻り値
 
