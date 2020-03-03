@@ -17,7 +17,7 @@
 |[initialize](#initialize)|初期化|
 |[enqueue](#enqueue)|キューに項目を追加する|
 |[update](#update)||
-|[raisePriority](#raisePriority)||
+|[raisePriority](#raisePriority)|指定された項目の優先度を上げる|
 |[clear](#clear)|キューをクリアする|
 
 ***
@@ -42,7 +42,8 @@ this._queue = [];
 
 |引数|型|説明|
 |-|-|-|
-|key|string||
+|key|string|項目のキー|
+|value|||
 
 ***
 
@@ -56,10 +57,13 @@ this._queue = [];
 
 定義: raisePriority(key)
 
+引数で指定された項目の優先度を上げる
+
+- _queue 配列の先頭に項目を移動する
+
 |引数|型|説明|
 |-|-|-|
-|key|string||
-|value|||
+|key|string|項目のキー|
 
 ***
 
