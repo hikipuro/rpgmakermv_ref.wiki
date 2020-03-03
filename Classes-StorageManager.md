@@ -27,7 +27,7 @@
 |[localFileBackupExists](#localFileBackupExists)||
 |[localFileExists](#localFileExists)||
 |[removeLocalFile](#removeLocalFile)||
-|[saveToWebStorage](#saveToWebStorage)||
+|[saveToWebStorage](#saveToWebStorage)|WebStorage にセーブファイルを保存する|
 |[loadFromWebStorage](#loadFromWebStorage)|WebStorage からセーブファイルを読み込む|
 |[loadFromWebStorageBackup](#loadFromWebStorageBackup)|WebStorage 上にセーブファイルのバックアップを保存する|
 |[webStorageBackupExists](#webStorageBackupExists)|WebStorage 上にセーブファイルのバックアップが存在するか確認する|
@@ -192,10 +192,15 @@
 
 定義: saveToWebStorage(savefileId, json)
 
+WebStorage にセーブファイルを保存する
+
+- 項目名は [webStorageKey](#webStorageKey)(savefileId)
+- データは LZString で圧縮と Base64 文字列化する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
-|json|||
+|json||セーブデータ|
 
 ***
 
