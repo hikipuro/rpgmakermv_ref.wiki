@@ -55,7 +55,7 @@
 |[isReady](#isReady)||
 |[isError](#isError)||
 |[touch](#touch)||
-|[resize](#resize)||
+|[resize](#resize)|サイズを変更する|
 |[blt](#blt)||
 |[bltImage](#bltImage)||
 |[getPixel](#getPixel)||
@@ -158,6 +158,15 @@
 ### resize
 
 定義: resize(width, height)
+
+サイズを変更する
+
+- 最小サイズ 1x1
+
+|引数|型|説明|
+|-|-|-|
+|width|number|幅|
+|height|number|高さ|
 
 ***
 
