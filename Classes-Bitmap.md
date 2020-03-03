@@ -63,7 +63,7 @@
 |[clearRect](#clearRect)|矩形領域を消去する|
 |[clear](#clear)|全体を消去する|
 |[fillRect](#fillRect)|矩形領域を塗りつぶす|
-|[fillAll](#fillAll)||
+|[fillAll](#fillAll)|全体を塗りつぶす|
 |[gradientFillRect](#gradientFillRect)||
 |[drawCircle](#drawCircle)||
 |[drawText](#drawText)||
@@ -251,13 +251,19 @@
 |y|number|Y座標|
 |width|number|幅|
 |height|number|高さ|
-|color|string|"#000000", "rgb(0,0,0)", "rgba(0,0,0,0)" のいずれかの形式の色|
+|color|string|CSS形式の色|
 
 ***
 
 ### fillAll
 
 定義: fillAll(color)
+
+全体を塗りつぶす
+
+|引数|型|説明|
+|-|-|-|
+|color|string|CSS形式の色|
 
 ***
 
