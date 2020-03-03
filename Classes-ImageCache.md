@@ -35,7 +35,7 @@ item の構造
 |[reserve](#reserve)|ビットマップを予約する|
 |[releaseReservation](#releaseReservation)||
 |[_truncateCache](#_truncateCache)||
-|[_mustBeHeld](#_mustBeHeld)||
+|[_mustBeHeld](#_mustBeHeld)|キャッシュから削除できるか確認する|
 |[isReady](#isReady)||
 |[getErrorBitmap](#getErrorBitmap)||
 
@@ -119,9 +119,21 @@ item の構造
 
 定義: _mustBeHeld(item)
 
+キャッシュから削除できるか確認する
+
+- item.bitmap.isRequestOnly() == true の項目は削除できる
+- item.reservationId が定義されている項目は削除できない
+- item.bitmap.isReady() == false の項目は削除できない
+- それ以外の項目は削除できる
+
 |引数|型|説明|
 |-|-|-|
 |item|object||
+
+#### 戻り値
+
+- 削除可能: false
+- 削除不可能: true
 
 ***
 
