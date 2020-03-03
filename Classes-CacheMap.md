@@ -6,6 +6,18 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|manager||||
+|_inner||{}||
+|_lastRemovedEntries||{}||
+|updateTicks|number|0||
+|lastCheckTTL|number|0||
+|delayCheckTTL|number|100.0||
+|updateSeconds|number|Date.now()||
+
 ## メソッド
 
 |名前|説明|
