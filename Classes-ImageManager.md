@@ -7,6 +7,16 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [CacheMap](Classes-CacheMap)
+- [ImageCache](Classes-ImageCache)
+
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|cache|[CacheMap](Classes-CacheMap)|new CacheMap(ImageManager)|(Static) |
+|_imageCache|[ImageCache](Classes-ImageCache)|new ImageCache()|(Static) |
 
 ## メソッド
 
