@@ -4,6 +4,8 @@
 
 敵グループと戦闘シーンに関連するデータを扱う
 
+- グローバル変数の $gameTroop からインスタンスにアクセスする
+
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
 **クラスの属性**
