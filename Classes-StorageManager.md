@@ -16,7 +16,7 @@
 |[load](#load)||
 |[exists](#exists)||
 |[remove](#remove)||
-|[backup](#backup)||
+|[backup](#backup)|セーブファイルのバックアップを作成する|
 |[backupExists](#backupExists)|セーブファイルのバックアップが存在するか確認する|
 |[cleanBackup](#cleanBackup)|セーブファイルのバックアップを削除する|
 |[restoreBackup](#restoreBackup)|セーブファイルの内容をバックアップから復元する|
@@ -29,7 +29,7 @@
 |[removeLocalFile](#removeLocalFile)|セーブファイルを削除する (ローカル)|
 |[saveToWebStorage](#saveToWebStorage)|セーブファイルを保存する (WebStorage)|
 |[loadFromWebStorage](#loadFromWebStorage)|セーブファイルを読み込む (WebStorage)|
-|[loadFromWebStorageBackup](#loadFromWebStorageBackup)|セーブファイルのバックアップを読み込むる (WebStorage)|
+|[loadFromWebStorageBackup](#loadFromWebStorageBackup)|セーブファイルのバックアップを読み込む (WebStorage)|
 |[webStorageBackupExists](#webStorageBackupExists)|セーブファイルのバックアップが存在するか確認する (WebStorage)|
 |[webStorageExists](#webStorageExists)|セーブファイルが存在するか確認する (WebStorage)|
 |[removeWebStorage](#removeWebStorage)|セーブファイルを削除する (WebStorage)|
@@ -84,6 +84,12 @@
 
 定義: backup(savefileId)
 
+セーブファイルのバックアップを作成する
+
+- 元のセーブファイルが存在しない場合: なにもしない
+- ローカル環境の保存先: [localFilePath](#localFilePath)(savefileId) + ".bak"
+- Web 環境の保存先: [webStorageKey](#webStorageKey)(savefileId) + "bak"
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -102,6 +108,13 @@
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
+
+#### 戻り値
+
+(boolean)
+
+- 存在する: true
+- 存在しない: false
 
 ***
 
