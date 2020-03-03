@@ -5,6 +5,7 @@
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **関連項目**
+- [CacheEntry](Classes-CacheEntry)
 - [RequestQueue](Classes-RequestQueue)
 
 ## フィールド
@@ -20,6 +21,7 @@
 |_loadingState|string|"none"||
 |_decodeAfterRequest|boolean|false||
 |_dirty|boolean|undefined||
+|_defer|boolean|undefined||
 |cacheEntry||null||
 |fontFace|string|"GameFont"||
 |fontSize|number|28||
