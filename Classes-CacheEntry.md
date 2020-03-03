@@ -6,6 +6,7 @@
 
 **関連項目**
 - [CacheMap](Classes-CacheMap)
+- [Bitmap](Classes-Bitmap)
 
 ## フィールド
 
