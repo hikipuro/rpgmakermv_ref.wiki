@@ -66,7 +66,7 @@
 |[fillAll](#fillAll)|全体を塗りつぶす|
 |[gradientFillRect](#gradientFillRect)|矩形領域をグラデーションで塗りつぶす|
 |[drawCircle](#drawCircle)|円を描く|
-|[drawText](#drawText)|テキストを描く|
+|[drawText](#drawText)|テキストをアウトライン付きで描く|
 |[measureTextWidth](#measureTextWidth)||
 |[adjustTone](#adjustTone)||
 |[rotateHue](#rotateHue)||
@@ -74,7 +74,7 @@
 |[addLoadListener](#addLoadListener)||
 |[_makeFontNameText](#_makeFontNameText)||
 |[_drawTextOutline](#_drawTextOutline)|テキストのアウトラインを描く|
-|[_drawTextBody](#_drawTextBody)||
+|[_drawTextBody](#_drawTextBody)|テキストを描く|
 |[_onLoad](#_onLoad)||
 |[decode](#decode)||
 |[_callLoadListeners](#_callLoadListeners)||
@@ -304,7 +304,7 @@
 
 定義: drawText(text, x, y, maxWidth, lineHeight, align)
 
-テキストを描く
+テキストをアウトライン付きで描く
 
 |引数|型|説明|
 |-|-|-|
@@ -359,8 +359,8 @@
 
 テキストのアウトラインを描く
 
-- 色: [outlineColor](#プロパティ) の値
-- アウトラインの太さ: [outlineWidth](#プロパティ) の値
+- テキストの色: [outlineColor](#フィールド) の値
+- アウトラインの太さ: [outlineWidth](#フィールド) の値
 
 |引数|型|説明|
 |-|-|-|
@@ -374,6 +374,17 @@
 ### _drawTextBody
 
 定義: _drawTextBody(text, tx, ty, maxWidth)
+
+テキストを描く
+
+- テキストの色: [textColor](#フィールド) の値
+
+|引数|型|説明|
+|-|-|-|
+|text|string|テキスト|
+|tx|number|X座標|
+|ty|number|Y座標|
+|maxWidth|number|最大幅|
 
 ***
 
