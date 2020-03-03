@@ -12,10 +12,10 @@
 
 |名前|説明|
 |-|-|
-|[save](#save)||
-|[load](#load)||
-|[exists](#exists)||
-|[remove](#remove)||
+|[save](#save)|セーブファイルを保存する|
+|[load](#load)|セーブファイルを読み込む|
+|[exists](#exists)|セーブファイルが存在するか確認する|
+|[remove](#remove)|セーブファイルを削除する|
 |[backup](#backup)|セーブファイルのバックアップを作成する|
 |[backupExists](#backupExists)|セーブファイルのバックアップが存在するか確認する|
 |[cleanBackup](#cleanBackup)|セーブファイルのバックアップを削除する|
@@ -43,16 +43,20 @@
 
 定義: save(savefileId, json)
 
+セーブファイルを保存する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
-|json|||
+|json||セーブデータ|
 
 ***
 
 ### load
 
 定義: load(savefileId)
+
+セーブファイルを読み込む
 
 |引数|型|説明|
 |-|-|-|
@@ -64,6 +68,8 @@
 
 定義: exists(savefileId)
 
+セーブファイルが存在するか確認する
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -73,6 +79,11 @@
 ### remove
 
 定義: remove(savefileId)
+
+セーブファイルを削除する
+
+- ローカル環境: [removeLocalFile](#removeLocalFile)(savefileId)
+- Web 環境: [removeWebStorage](#removeWebStorage)(savefileId)
 
 |引数|型|説明|
 |-|-|-|
