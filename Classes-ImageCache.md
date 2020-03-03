@@ -31,7 +31,7 @@ item の構造
 |-|-|
 |[initialize](#initialize)|初期化|
 |[add](#add)|項目を追加|
-|[get](#get)||
+|[get](#get)|ビットマップを取得する|
 |[reserve](#reserve)||
 |[releaseReservation](#releaseReservation)||
 |[_truncateCache](#_truncateCache)||
@@ -68,9 +68,18 @@ item の構造
 
 定義: get(key)
 
+ビットマップを取得する
+
+- _items[key] から bitmap を読み込む
+- _items[key] が存在しない場合は null を返す
+
 |引数|型|説明|
 |-|-|-|
 |key|string||
+
+#### 戻り値
+
+([Bitmap](Classes-Bitmap))
 
 ***
 
