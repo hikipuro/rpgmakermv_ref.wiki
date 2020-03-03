@@ -26,13 +26,13 @@
 |[loadFromLocalBackupFile](#loadFromLocalBackupFile)||
 |[localFileBackupExists](#localFileBackupExists)||
 |[localFileExists](#localFileExists)||
-|[removeLocalFile](#removeLocalFile)||
+|[removeLocalFile](#removeLocalFile)|ローカルのセーブファイルを削除する|
 |[saveToWebStorage](#saveToWebStorage)|WebStorage にセーブファイルを保存する|
 |[loadFromWebStorage](#loadFromWebStorage)|WebStorage からセーブファイルを読み込む|
 |[loadFromWebStorageBackup](#loadFromWebStorageBackup)|WebStorage 上にセーブファイルのバックアップを保存する|
 |[webStorageBackupExists](#webStorageBackupExists)|WebStorage 上にセーブファイルのバックアップが存在するか確認する|
 |[webStorageExists](#webStorageExists)|WebStorage 上にセーブファイルが存在するか確認する|
-|[removeWebStorage](#removeWebStorage)|WebStorage からセーブファイルを削除|
+|[removeWebStorage](#removeWebStorage)|WebStorage からセーブファイルを削除する|
 |[localFileDirectoryPath](#localFileDirectoryPath)|ローカルファイルのディレクトリパスを取得する|
 |[localFilePath](#localFilePath)|ローカルファイルのパスを取得する|
 |[webStorageKey](#webStorageKey)|WebStorage 用のキーを取得する|
@@ -182,6 +182,10 @@
 
 定義: removeLocalFile(savefileId)
 
+ローカルのセーブファイルを削除する
+
+- ファイル名は [localFilePath](#localFilePath)(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -285,7 +289,7 @@ WebStorage 上にセーブファイルが存在するか確認する
 
 定義: removeWebStorage(savefileId)
 
-WebStorage からセーブファイルを削除
+WebStorage からセーブファイルを削除する
 
 |引数|型|説明|
 |-|-|-|
