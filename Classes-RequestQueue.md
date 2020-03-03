@@ -4,6 +4,9 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+**関連項目**
+- [Bitmap](Classes-Bitmap)
+
 ## フィールド
 
 |名前|型|初期値|説明|
@@ -43,7 +46,7 @@ this._queue = [];
 |引数|型|説明|
 |-|-|-|
 |key|string|項目のキー|
-|value|||
+|value|[Bitmap](Classes-Bitmap)||
 
 ***
 
