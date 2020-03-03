@@ -11,7 +11,7 @@
 
 |名前|型|初期値|説明|
 |-|-|-|-|
-|_queue|Array|undefined||
+|_queue|Array.\<[Bitmap](Classes-Bitmap)\>|undefined|キューの内容|
 
 ## メソッド
 
