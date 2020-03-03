@@ -392,6 +392,8 @@ WebStorage 上にセーブファイルのバックアップが存在するか確
 
 WebStorage 上にセーブファイルが存在するか確認する
 
+- 項目名は [webStorageKey](#webStorageKey)(savefileId)
+
 |引数|型|説明|
 |-|-|-|
 |savefileId|number|セーブファイルの番号|
@@ -410,6 +412,8 @@ WebStorage 上にセーブファイルが存在するか確認する
 定義: removeWebStorage(savefileId)
 
 WebStorage からセーブファイルを削除する
+
+- 項目名は [webStorageKey](#webStorageKey)(savefileId)
 
 |引数|型|説明|
 |-|-|-|
