@@ -27,8 +27,8 @@
 |[isMobileDevice](#isMobileDevice)|実行プラットフォームがモバイルデバイスか確認する|
 |[isMobileSafari](#isMobileSafari)|実行プラットフォームがモバイルSafariか確認する|
 |[isAndroidChrome](#isAndroidChrome)|実行プラットフォームがAndroid Chromeか確認する|
-|[canReadGameFiles](#canReadGameFiles)||
-|[rgbToCssColor](#rgbToCssColor)||
+|[canReadGameFiles](#canReadGameFiles)|ゲームのファイルが読み込み可能か確認する|
+|[rgbToCssColor](#rgbToCssColor)|RGB値をCSS形式の色に変換する|
 |[generateRuntimeId](#generateRuntimeId)|ユニークなID番号を作成する|
 |[isSupportPassiveEvent](#isSupportPassiveEvent)|ブラウザがパッシブイベントをサポートするか確認する|
 
@@ -116,6 +116,15 @@ navigator.userAgent に次の文字列のいずれかが含まれる場合はモ
 ### canReadGameFiles
 
 定義: canReadGameFiles()
+
+ゲームのファイルが読み込み可能か確認する
+
+#### 戻り値
+
+(boolean)
+
+- 読み込み可能: true
+- 読み込み不可能: false
 
 ***
 
