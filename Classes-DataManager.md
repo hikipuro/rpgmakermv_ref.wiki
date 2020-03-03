@@ -208,7 +208,7 @@
 
 ファイルのロードが完了した時の処理
 
-loadDataFile() で XHR オブジェクトの onload イベントで使用される
+[loadDataFile](#loadDataFile)() で XHR オブジェクトの onload イベントで使用される
 
 |引数|型|説明|
 |-|-|-|
@@ -262,6 +262,9 @@ onLoad() から呼ばれる
 return Utils.isOptionValid('btest');
 ```
 
+**関連項目**
+- [Utils.isOptionValid](Classes-Utils#isOptionValid)()
+
 #### 戻り値
 
 (boolean)
@@ -280,6 +283,9 @@ return Utils.isOptionValid('btest');
 ```js
 return Utils.isOptionValid('etest');
 ```
+
+**関連項目**
+- [Utils.isOptionValid](Classes-Utils#isOptionValid)()
 
 #### 戻り値
 
@@ -608,7 +614,7 @@ info.characters, info.faces で指定されいてる画像をロードする
 
 最後にアクセスしたセーブファイルの番号を取得する
 
-_lastAccessedId フィールドの値を返す
+[_lastAccessedId](#フィールド) フィールドの値を返す
 
 #### 戻り値
 
