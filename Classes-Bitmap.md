@@ -4,6 +4,12 @@
 
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|_reuseImages|Array|[]|(Static) iOS用の再利用する画像の配列|
+
 ## メソッド
 
 |名前|説明|
