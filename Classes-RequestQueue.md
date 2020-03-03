@@ -48,7 +48,7 @@ this._queue = [];
 |引数|型|説明|
 |-|-|-|
 |key|string|項目のキー|
-|value|[Bitmap](Classes-Bitmap)||
+|value|[Bitmap](Classes-Bitmap)|項目のデータ|
 
 ```js
 this._queue.push({
