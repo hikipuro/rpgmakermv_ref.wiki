@@ -64,7 +64,12 @@
 
 ### setTimeToLive
 
-定義: setTimeToLive()
+定義: setTimeToLive(ticks, seconds)
+
+|引数|型|説明|
+|-|-|-|
+|ticks|number||
+|seconds|number||
 
 ***
 
