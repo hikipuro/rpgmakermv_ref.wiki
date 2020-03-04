@@ -28,7 +28,7 @@
 |_context|CanvasRenderingContext2D|null|色調変更時に使用する|
 |_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null|色調変更時に使用する|
 |_isPicture|boolean|false||
-|_refreshFrame|boolean|undefined||
+|_refreshFrame|boolean|undefined|_onBitmapLoad() 呼び出し時に表示範囲を更新するか|
 |spriteId|number|Sprite._counter++|スプライトの番号|
 |opaque|boolean|false||
 
