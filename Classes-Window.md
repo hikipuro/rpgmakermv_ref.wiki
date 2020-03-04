@@ -116,6 +116,10 @@
 |width|number|0|(オプション) 幅|
 |height|number|0|(オプション) 高さ|
 
+#### 戻り値
+
+なし
+
 ***
 
 ### isOpen
@@ -128,6 +132,13 @@
 return this._openness >= 255;
 ```
 
+#### 戻り値
+
+(boolean)
+
+- 完全に開いている: true
+- それ以外: false
+
 ***
 
 ### isClosed
@@ -139,6 +150,13 @@ return this._openness >= 255;
 ```js
 return this._openness <= 0;
 ```
+
+#### 戻り値
+
+(boolean)
+
+- 完全に閉じている: true
+- それ以外: false
 
 ***
 
