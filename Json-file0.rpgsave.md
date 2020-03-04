@@ -1,3 +1,7 @@
+# file0.rpgsave
+
+[[JSONデータ一覧](Json)]
+
 file[ファイル番号].rpgsave の構造
 
 - ローカル環境: save/file[ファイル番号].rpgsave に配置される
