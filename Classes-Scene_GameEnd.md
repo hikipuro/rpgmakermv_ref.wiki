@@ -1,5 +1,7 @@
 # Scene_GameEnd クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 ゲーム終了画面
