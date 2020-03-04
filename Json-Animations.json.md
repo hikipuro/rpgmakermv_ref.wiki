@@ -1,3 +1,7 @@
+# Animations.json
+
+[[JSONデータ一覧](Json)]
+
 Animations.json の構造
 
 - データベースのアニメーションのデータ
