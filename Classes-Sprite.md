@@ -26,7 +26,7 @@
 |_colorTone|Array.\<number\>|[0, 0, 0, 0]||
 |_canvas||null||
 |_context||null||
-|_tintTexture||null||
+|_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null||
 |_isPicture|boolean|false||
 |spriteId|number|Sprite._counter++||
 |opaque|boolean|false||
