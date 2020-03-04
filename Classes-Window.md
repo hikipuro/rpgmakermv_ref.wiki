@@ -4,6 +4,8 @@
 
 (ver.1.6.2)
 
+[Window_Base](Classes-Window_Base) の親クラス
+
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **クラスの属性**
