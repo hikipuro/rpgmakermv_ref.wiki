@@ -1,8 +1,10 @@
 # Game_CharacterBase クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
-Game_Character の親クラス。すべてのキャラクタに共通の座標と画像等の基本情報を扱う
+[Game_Character](Classes-Game_Character) の親クラス。すべてのキャラクタに共通の座標と画像等の基本情報を扱う
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
