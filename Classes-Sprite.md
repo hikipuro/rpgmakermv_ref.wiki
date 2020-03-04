@@ -36,14 +36,17 @@
 |名前|型|説明|
 |-|-|-|
 |bitmap|[Bitmap](Classes-Bitmap)||
+|width|number|幅|
+|height|number|高さ|
+|opacity|number|透明度 (0 - 255)|
 
 ## メソッド
 
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[update](#update)||
-|[move](#move)||
+|[update](#update)|スプライトを更新する|
+|[move](#move)|移動する|
 |[setFrame](#setFrame)||
 |[getBlendColor](#getBlendColor)||
 |[setBlendColor](#setBlendColor)||
@@ -73,17 +76,21 @@
 
 定義: update()
 
+スプライトを更新する。毎フレーム呼ばれる
+
 ***
 
 ### move
 
-定義: move()
+定義: move(x, y)
+
+移動する
 
 ***
 
 ### setFrame
 
-定義: setFrame()
+定義: setFrame(x, y, width, height)
 
 ***
 
@@ -95,7 +102,7 @@
 
 ### setBlendColor
 
-定義: setBlendColor()
+定義: setBlendColor(color)
 
 ***
 
@@ -107,13 +114,13 @@
 
 ### setColorTone
 
-定義: setColorTone()
+定義: setColorTone(tone)
 
 ***
 
 ### _onBitmapLoad
 
-定義: _onBitmapLoad()
+定義: _onBitmapLoad(bitmapLoaded)
 
 ***
 
@@ -125,7 +132,7 @@
 
 ### _isInBitmapRect
 
-定義: _isInBitmapRect()
+定義: _isInBitmapRect(x, y, w, h)
 
 ***
 
@@ -137,30 +144,30 @@
 
 ### _createTinter
 
-定義: _createTinter()
+定義: _createTinter(w, h)
 
 ***
 
 ### _executeTint
 
-定義: _executeTint()
+定義: _executeTint(x, y, w, h)
 
 ***
 
 ### _renderCanvas
 
-定義: _renderCanvas()
+定義: _renderCanvas(renderer)
 
 ***
 
 ### _speedUpCustomBlendModes
 
-定義: _speedUpCustomBlendModes()
+定義: _speedUpCustomBlendModes(renderer)
 
 ***
 
 ### _renderWebGL
 
-定義: _renderWebGL()
+定義: _renderWebGL(renderer)
 
 
