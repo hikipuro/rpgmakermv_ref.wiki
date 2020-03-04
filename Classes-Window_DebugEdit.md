@@ -1,5 +1,7 @@
 # Window_DebugEdit クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 デバッグ画面のスイッチと変数
