@@ -54,7 +54,7 @@
 |[setColorTone](#setColorTone)||
 |[_onBitmapLoad](#_onBitmapLoad)||
 |[_refresh](#_refresh)||
-|[_isInBitmapRect](#_isInBitmapRect)||
+|[_isInBitmapRect](#_isInBitmapRect)|矩形領域がビットマップと交差しているか確認する|
 |[_needsTint](#_needsTint)||
 |[_createTinter](#_createTinter)||
 |[_executeTint](#_executeTint)||
@@ -161,6 +161,8 @@
 ### _isInBitmapRect
 
 定義: _isInBitmapRect(x, y, w, h)
+
+矩形領域がビットマップと交差しているか確認する
 
 |引数|型|説明|
 |-|-|-|
