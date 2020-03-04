@@ -19,24 +19,24 @@
 |--------------|-|-|-|
 |_isPlaytest   |boolean|Utils.[isOptionValid](Classes-Utils#isOptionValid)('test')|テストモード|
 |_commonEventId|number|0||
-|_destinationX ||null||
-|_destinationY ||null||
+|_destinationX |number|null|目的地の X 座標|
+|_destinationY |number|null|目的地の Y 座標|
 
 ## メソッド
 
 |名前                      |説明|
 |-------------------------|-|
 |[initialize](#initialize)|初期化|
-|[isPlaytest](#isPlaytest)||
-|[reserveCommonEvent](#reserveCommonEvent)||
-|[clearCommonEvent](#clearCommonEvent)||
-|[isCommonEventReserved](#isCommonEventReserved)||
-|[reservedCommonEvent](#reservedCommonEvent)||
-|[setDestination](#setDestination)||
-|[clearDestination](#clearDestination)||
+|[isPlaytest](#isPlaytest)|テストモードで実行されているか確認する|
+|[reserveCommonEvent](#reserveCommonEvent)|コモンイベントを予約する|
+|[clearCommonEvent](#clearCommonEvent)|コモンイベントの予約をやめる|
+|[isCommonEventReserved](#isCommonEventReserved)|コモンイベントが予約されているか確認する|
+|[reservedCommonEvent](#reservedCommonEvent)|予約されたコモンイベントを取得する|
+|[setDestination](#setDestination)|目的地を設定する|
+|[clearDestination](#clearDestination)|目的地をクリアする|
 |[isDestinationValid](#isDestinationValid)|目的地が有効か確認する|
-|[destinationX](#destinationX)||
-|[destinationY](#destinationY)||
+|[destinationX](#destinationX)|目的地の X 座標を取得する|
+|[destinationY](#destinationY)|目的地の Y 座標を取得する|
 
 ***
 
@@ -52,11 +52,22 @@
 
 定義: isPlaytest()
 
+テストモードで実行されているか確認する
+
+#### 戻り値
+
+(boolean)
+
+- テストモード: true
+- それ以外: false
+
 ***
 
 ### reserveCommonEvent
 
 定義: reserveCommonEvent(commonEventId)
+
+コモンイベントを予約する
 
 ***
 
@@ -64,11 +75,15 @@
 
 定義: clearCommonEvent()
 
+コモンイベントの予約をやめる
+
 ***
 
 ### isCommonEventReserved
 
 定義: isCommonEventReserved()
+
+コモンイベントが予約されているか確認する
 
 ***
 
@@ -76,17 +91,23 @@
 
 定義: reservedCommonEvent()
 
+予約されたコモンイベントを取得する
+
 ***
 
 ### setDestination
 
 定義: setDestination(x, y)
 
+目的地を設定する
+
 ***
 
 ### clearDestination
 
 定義: clearDestination()
+
+目的地をクリアする
 
 ***
 
@@ -109,9 +130,21 @@
 
 定義: destinationX()
 
+目的地の X 座標を取得する
+
+#### 戻り値
+
+(number) 目的地の X 座標
+
 ***
 
 ### destinationY
 
 定義: destinationY()
+
+目的地の Y 座標を取得する
+
+#### 戻り値
+
+(number) 目的地の Y 座標
 
