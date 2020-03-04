@@ -1,5 +1,7 @@
 # ConfigManager クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 設定データの管理
