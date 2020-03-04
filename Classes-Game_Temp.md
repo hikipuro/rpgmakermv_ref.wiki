@@ -15,18 +15,18 @@
 
 ## フィールド
 
-|名前           |初期値|説明|
-|--------------|-|-|
-|_isPlaytest   |||
-|_commonEventId|||
-|_destinationX |||
-|_destinationY |||
+|名前           |型|初期値|説明|
+|--------------|-|-|-|
+|_isPlaytest   |boolean|Utils.[isOptionValid](Classes-Utils#isOptionValid)('test')|テストモード|
+|_commonEventId|number|0||
+|_destinationX ||null||
+|_destinationY ||null||
 
 ## メソッド
 
 |名前                      |説明|
 |-------------------------|-|
-|[initialize](#initialize)||
+|[initialize](#initialize)|初期化|
 |[isPlaytest](#isPlaytest)||
 |[reserveCommonEvent](#reserveCommonEvent)||
 |[clearCommonEvent](#clearCommonEvent)||
@@ -43,6 +43,8 @@
 ### initialize
 
 定義: initialize()
+
+初期化。コンストラクタから呼び出される
 
 ***
 
