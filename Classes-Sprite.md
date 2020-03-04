@@ -52,7 +52,7 @@
 |[setBlendColor](#setBlendColor)||
 |[getColorTone](#getColorTone)||
 |[setColorTone](#setColorTone)||
-|[_onBitmapLoad](#_onBitmapLoad)||
+|[_onBitmapLoad](#_onBitmapLoad)|ビットマップが読み込まれた時に呼ばれる|
 |[_refresh](#_refresh)||
 |[_isInBitmapRect](#_isInBitmapRect)|矩形領域がビットマップと交差しているか確認する|
 |[_needsTint](#_needsTint)||
@@ -146,9 +146,13 @@
 
 定義: _onBitmapLoad(bitmapLoaded)
 
+ビットマップが読み込まれた時に呼ばれる
+
+- [bitmap](#プロパティ) プロパティのセッターで使用される
+
 |引数|型|説明|
 |-|-|-|
-|bitmapLoaded|||
+|bitmapLoaded|[Bitmap](Classes-Bitmap)|読み込み完了したビットマップ|
 
 ***
 
