@@ -58,8 +58,8 @@
 |[_needsTint](#_needsTint)|色調の変更を使用するか確認する|
 |[_createTinter](#_createTinter)|色調変更用の画像を作成する|
 |[_executeTint](#_executeTint)||
-|[_renderCanvas_PIXI](#_renderCanvas_PIXI)||
-|[_renderWebGL_PIXI](#_renderWebGL_PIXI)||
+|[_renderCanvas_PIXI](#_renderCanvas_PIXI)|[PIXI.Sprite](Classes-PIXI.Sprite) の _renderCanvas メソッド|
+|[_renderWebGL_PIXI](#_renderWebGL_PIXI)|[PIXI.Sprite](Classes-PIXI.Sprite) の _renderWebGL メソッド|
 |[_renderCanvas](#_renderCanvas)||
 |[_speedUpCustomBlendModes](#_speedUpCustomBlendModes)||
 |[_renderWebGL](#_renderWebGL)||
