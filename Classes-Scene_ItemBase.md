@@ -1,5 +1,7 @@
 # Scene_ItemBase クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 Scene_Item と Scene_Skill の親クラス
