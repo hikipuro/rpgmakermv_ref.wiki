@@ -1,5 +1,7 @@
 # Window_Options クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 オプション画面
