@@ -36,8 +36,8 @@
 |_windowFrameSprite    |[Sprite](Classes-Sprite)|null      ||
 |_windowContentsSprite |[Sprite](Classes-Sprite)|null      ||
 |_windowArrowSprites   |Array    |[]                       |未使用|
-|_downArrowSprite      |[Sprite](Classes-Sprite)|null      ||
-|_upArrowSprite        |[Sprite](Classes-Sprite)|null      ||
+|_downArrowSprite      |[Sprite](Classes-Sprite)|undefined ||
+|_upArrowSprite        |[Sprite](Classes-Sprite)|undefined ||
 |_windowPauseSignSprite|[Sprite](Classes-Sprite)|null      ||
 |origin                |[Point](Classes-Point) |new Point()||
 |active                |boolean  |true                     ||
@@ -74,7 +74,7 @@
 |[addChildToBack](#addChildToBack)|背景とコンテンツの間に子要素を追加|
 |[updateTransform](#updateTransform)||
 |[_createAllParts](#_createAllParts)||
-|[_onWindowskinLoad](#_onWindowskinLoad)||
+|[_onWindowskinLoad](#_onWindowskinLoad)|ウインドウのスキンが読み込まれた時に呼ばれる|
 |[_refreshAllParts](#_refreshAllParts)||
 |[_refreshBack](#_refreshBack)||
 |[_refreshFrame](#_refreshFrame)||
@@ -201,6 +201,10 @@ return this._openness <= 0;
 ### _onWindowskinLoad
 
 定義: _onWindowskinLoad()
+
+ウインドウのスキンが読み込まれた時に呼ばれる
+
+- [windowskin](#プロパティ) プロパティのセッターで使用される
 
 ***
 
