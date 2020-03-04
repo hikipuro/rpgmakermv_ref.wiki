@@ -1,5 +1,7 @@
 # Sprite_StateIcon クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 ステートアイコンの表示
