@@ -1,3 +1,7 @@
+# CommonEvents.json
+
+[[JSONデータ一覧](Json)]
+
 CommonEvents.json の構造
 
 - データベースのコモンイベントのデータ
