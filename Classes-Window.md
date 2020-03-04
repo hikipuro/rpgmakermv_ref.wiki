@@ -43,6 +43,21 @@
 |upArrowVisible        |boolean|false                       ||
 |pause                 |boolean|false                       ||
 
+## プロパティ
+
+|名前                 |型       |説明|
+|--------------------|---------|-|
+|windowskin          |||
+|contents            |||
+|width               |||
+|height              |||
+|padding             |||
+|margin              |||
+|opacity             |||
+|backOpacity         |||
+|contentsOpacity     |||
+|openness            |||
+
 ## メソッド
 
 |名前|説明|
