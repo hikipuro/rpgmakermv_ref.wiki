@@ -73,7 +73,7 @@
 |[setTone](#setTone)|背景色を変更|
 |[addChildToBack](#addChildToBack)|背景とコンテンツの間に子要素を追加|
 |[updateTransform](#updateTransform)||
-|[_createAllParts](#_createAllParts)||
+|[_createAllParts](#_createAllParts)|ウインドウ表示用のパーツを作成する|
 |[_onWindowskinLoad](#_onWindowskinLoad)|ウインドウのスキンが読み込まれた時に呼ばれる|
 |[_refreshAllParts](#_refreshAllParts)||
 |[_refreshBack](#_refreshBack)||
@@ -196,6 +196,14 @@ return this._openness <= 0;
 
 定義: _createAllParts()
 
+ウインドウ表示用のパーツを作成する
+
+- [initialize](#initialize)() から呼び出される
+
+#### 戻り値
+
+なし
+
 ***
 
 ### _onWindowskinLoad
@@ -205,6 +213,10 @@ return this._openness <= 0;
 ウインドウのスキンが読み込まれた時に呼ばれる
 
 - [windowskin](#プロパティ) プロパティのセッターで使用される
+
+#### 戻り値
+
+なし
 
 ***
 
