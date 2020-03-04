@@ -1,5 +1,7 @@
 # Window_PartyCommand クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 戦闘画面の最初のパーティ全体のコマンド表示 (戦闘・逃げる)
