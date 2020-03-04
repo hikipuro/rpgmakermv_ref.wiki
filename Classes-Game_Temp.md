@@ -34,7 +34,7 @@
 |[reservedCommonEvent](#reservedCommonEvent)||
 |[setDestination](#setDestination)||
 |[clearDestination](#clearDestination)||
-|[isDestinationValid](#isDestinationValid)||
+|[isDestinationValid](#isDestinationValid)|目的地が有効か確認する|
 |[destinationX](#destinationX)||
 |[destinationY](#destinationY)||
 
@@ -56,7 +56,7 @@
 
 ### reserveCommonEvent
 
-定義: reserveCommonEvent()
+定義: reserveCommonEvent(commonEventId)
 
 ***
 
@@ -80,7 +80,7 @@
 
 ### setDestination
 
-定義: setDestination()
+定義: setDestination(x, y)
 
 ***
 
@@ -93,6 +93,15 @@
 ### isDestinationValid
 
 定義: isDestinationValid()
+
+目的地が有効か確認する
+
+#### 戻り値
+
+(boolean)
+
+- 有効な目的地: true
+- 無効な目的地: false
 
 ***
 
