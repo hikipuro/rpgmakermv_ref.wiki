@@ -24,8 +24,8 @@
 |_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()||
 |_blendColor|Array.\<number\>|[0, 0, 0, 0]||
 |_colorTone|Array.\<number\>|[0, 0, 0, 0]||
-|_canvas||null||
-|_context||null||
+|_canvas|HTMLCanvasElement|null||
+|_context|CanvasRenderingContext2D|null||
 |_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null||
 |_isPicture|boolean|false||
 |spriteId|number|Sprite._counter++||
