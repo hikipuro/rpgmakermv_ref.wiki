@@ -49,8 +49,8 @@
 
 |名前                 |型       |説明|
 |--------------------|---------|-|
-|windowskin          |[Bitmap](Classes-Bitmap)||
-|contents            |[Bitmap](Classes-Bitmap)||
+|windowskin          |[Bitmap](Classes-Bitmap)|ウインドウのスキン|
+|contents            |[Bitmap](Classes-Bitmap)|ウインドウのコンテンツ|
 |width               |number|ウインドウの幅|
 |height              |number|ウインドウの高さ|
 |padding             |number|ウインドウの枠とコンテンツの間の隙間|
@@ -75,12 +75,12 @@
 |[updateTransform](#updateTransform)||
 |[_createAllParts](#_createAllParts)|ウインドウ表示用のパーツを作成する|
 |[_onWindowskinLoad](#_onWindowskinLoad)|ウインドウのスキンが読み込まれた時に呼ばれる|
-|[_refreshAllParts](#_refreshAllParts)||
-|[_refreshBack](#_refreshBack)||
-|[_refreshFrame](#_refreshFrame)||
-|[_refreshCursor](#_refreshCursor)||
-|[_refreshContents](#_refreshContents)||
-|[_refreshArrows](#_refreshArrows)||
+|[_refreshAllParts](#_refreshAllParts)|全てのパーツを再描画する|
+|[_refreshBack](#_refreshBack)|背景を再描画する|
+|[_refreshFrame](#_refreshFrame)|枠を再描画する|
+|[_refreshCursor](#_refreshCursor)|カーソルを再描画する|
+|[_refreshContents](#_refreshContents)|コンテンツを再描画する|
+|[_refreshArrows](#_refreshArrows)|矢印を再描画する|
 |[_refreshPauseSign](#_refreshPauseSign)||
 |[_updateCursor](#_updateCursor)||
 |[_updateContents](#_updateContents)||
@@ -224,11 +224,15 @@ return this._openness <= 0;
 
 定義: _refreshAllParts()
 
+全てのパーツを再描画する
+
 ***
 
 ### _refreshBack
 
 定義: _refreshBack()
+
+背景を再描画する
 
 ***
 
@@ -236,11 +240,15 @@ return this._openness <= 0;
 
 定義: _refreshFrame()
 
+枠を再描画する
+
 ***
 
 ### _refreshCursor
 
 定義: _refreshCursor()
+
+カーソルを再描画する
 
 ***
 
@@ -248,11 +256,15 @@ return this._openness <= 0;
 
 定義: _refreshContents()
 
+コンテンツを再描画する
+
 ***
 
 ### _refreshArrows
 
 定義: _refreshArrows()
+
+矢印を再描画する
 
 ***
 
