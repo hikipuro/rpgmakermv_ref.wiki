@@ -1,6 +1,6 @@
 # CacheMap クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_core.js](Classes#rpg_corejs)]
 
 (ver.1.6.2)
 
