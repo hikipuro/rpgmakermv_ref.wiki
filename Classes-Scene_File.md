@@ -1,5 +1,7 @@
 # Scene_File クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 Scene_Save と Scene_Load の親クラス
