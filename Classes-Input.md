@@ -228,3 +228,14 @@
 
 定義: _isEscapeCompatible(keyName)
 
+"escape" と同等のキー名か確認する
+
+|引数|型|説明|
+|-|-|-|
+|keyName|string|キー名|
+
+#### 戻り値
+
+- "cancel" または "menu": true
+- それ以外: false
+
