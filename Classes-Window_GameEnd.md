@@ -1,5 +1,7 @@
 # Window_GameEnd クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 ゲーム終了画面のタイトルへ戻る選択
