@@ -166,19 +166,19 @@
 
 ### _onKeyDown
 
-定義: _onKeyDown()
+定義: _onKeyDown(event)
 
 ***
 
 ### _shouldPreventDefault
 
-定義: _shouldPreventDefault()
+定義: _shouldPreventDefault(keyCode)
 
 ***
 
 ### _onKeyUp
 
-定義: _onKeyUp()
+定義: _onKeyUp(event)
 
 ***
 
@@ -196,7 +196,7 @@
 
 ### _updateGamepadState
 
-定義: _updateGamepadState()
+定義: _updateGamepadState(gamepad)
 
 ***
 
@@ -220,11 +220,11 @@
 
 ### _makeNumpadDirection
 
-定義: _makeNumpadDirection()
+定義: _makeNumpadDirection(x, y)
 
 ***
 
 ### _isEscapeCompatible
 
-定義: _isEscapeCompatible()
+定義: _isEscapeCompatible(keyName)
 
