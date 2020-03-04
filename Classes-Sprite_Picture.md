@@ -1,5 +1,7 @@
 # Sprite_Picture クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 絵の表示
