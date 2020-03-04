@@ -1,5 +1,7 @@
 # Spriteset_Base クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 Spriteset_Map と Spriteset_Battle の親クラス
