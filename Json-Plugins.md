@@ -1,3 +1,7 @@
+# $plugins
+
+[[JSONデータ一覧](Json)]
+
 $plugins の構造
 
 - プラグイン管理のデータ
