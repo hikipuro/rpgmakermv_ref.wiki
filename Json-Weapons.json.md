@@ -1,3 +1,7 @@
+# Weapons.json
+
+[[JSONデータ一覧](Json)]
+
 Weapons.json の構造
 
 - データベースの武器のデータ
