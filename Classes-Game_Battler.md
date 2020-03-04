@@ -1,8 +1,10 @@
 # Game_Battler クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
-Game_Actor と Game_Enemy の親クラス。スプライトとアクションを扱う
+[Game_Actor](Classes-Game_Actor) と [Game_Enemy](Classes-Game_Enemy) の親クラス。スプライトとアクションを扱う
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
