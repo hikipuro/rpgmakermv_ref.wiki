@@ -1,3 +1,7 @@
+# MapInfos.json
+
+[[JSONデータ一覧](Json)]
+
 MapInfos.json の構造
 
 - data/MapInfos.json に配置されている
