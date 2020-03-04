@@ -1,8 +1,10 @@
 # Game_Unit クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
-Game_Party と Game_Troop の親クラス
+[Game_Party](Classes-Game_Party) と [Game_Troop](Classes-Game_Troop) の親クラス
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
