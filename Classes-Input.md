@@ -73,6 +73,14 @@
 }
 ```
 
+## プロパティ
+
+|名前               |型       |説明|
+|------------------|---------|-|
+|dir4              |number   |(読み込み専用) |
+|dir8              |number   |(読み込み専用) |
+|date              |number   |(読み込み専用) |
+
 ## メソッド
 
 |名前|説明|
@@ -122,25 +130,25 @@
 
 ### isPressed
 
-定義: isPressed()
+定義: isPressed(keyName)
 
 ***
 
 ### isTriggered
 
-定義: isTriggered()
+定義: isTriggered(keyName)
 
 ***
 
 ### isRepeated
 
-定義: isRepeated()
+定義: isRepeated(keyName)
 
 ***
 
 ### isLongPressed
 
-定義: isLongPressed()
+定義: isLongPressed(keyName)
 
 ***
 
