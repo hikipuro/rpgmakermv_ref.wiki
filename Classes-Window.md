@@ -30,13 +30,13 @@
 |_padding            |number  |18                       ||
 |_margin             |number  |4                        ||
 |_colorTone          |Array.\<number\> |[0, 0, 0]       ||
-|_windowSpriteContainer|      |null                        ||
-|_windowBackSprite     |      |null                        ||
-|_windowCursorSprite   |      |null                        ||
-|_windowFrameSprite    |      |null                        ||
-|_windowContentsSprite |      |null                        ||
+|_windowSpriteContainer|[PIXI.Container](Classes-PIXI.Container)|null                        ||
+|_windowBackSprite     |[Sprite](Classes-Sprite)|null                        ||
+|_windowCursorSprite   |[Sprite](Classes-Sprite)|null                        ||
+|_windowFrameSprite    |[Sprite](Classes-Sprite)|null                        ||
+|_windowContentsSprite |[Sprite](Classes-Sprite)|null                        ||
 |_windowArrowSprites   |      |[]                          ||
-|_windowPauseSignSprite|      |null                        ||
+|_windowPauseSignSprite|[Sprite](Classes-Sprite)|null                        ||
 |origin                |[Point](Classes-Point) |new Point()                 ||
 |active                |boolean|true                        ||
 |downArrowVisible      |boolean|false                       ||
