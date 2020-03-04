@@ -1,5 +1,7 @@
 # Window_MenuActor クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 アイテムとスキルを使用する対象のアクター選択
