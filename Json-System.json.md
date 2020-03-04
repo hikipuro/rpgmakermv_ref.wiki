@@ -1,3 +1,7 @@
+# System.json
+
+[[JSONデータ一覧](Json)]
+
 System.json の構造
 
 - データベースのシステム・タイプ・用語のデータ
