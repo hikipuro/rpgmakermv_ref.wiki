@@ -13,10 +13,19 @@
 
 |名前               |型       |初期値      |説明|
 |------------------|---------|-----------|-|
-|keyRepeatWait     |number   |24         |キーリピート時の待ち時間 (フレーム数)|
-|keyRepeatInterval |number   |6          |キーリピートの間隔 (フレーム数)|
-|keyMapper         |object   |※1        |キーボードのキー番号とキー名を紐付けるテーブル|
-|gamepadMapper     |object   |※2        |ゲームパッドのボタン番号とキー名を紐付けるテーブル|
+|keyRepeatWait     |number   |24         |(Static) キーリピート時の待ち時間 (フレーム数)|
+|keyRepeatInterval |number   |6          |(Static) キーリピートの間隔 (フレーム数)|
+|keyMapper         |object   |※1        |(Static) キーボードのキー番号とキー名を紐付けるテーブル|
+|gamepadMapper     |object   |※2        |(Static) ゲームパッドのボタン番号とキー名を紐付けるテーブル|
+|_currentState     |object   |{}         ||
+|_previousState    |object   |{}         ||
+|_gamepadStates    |Array    |[]         ||
+|_latestButton     |         |null       ||
+|_pressedTime      |number   |0          ||
+|_dir4             |number   |0          ||
+|_dir8             |number   |0          ||
+|_preferredAxis    |string   |""         ||
+|_date             |number   |0          ||
 
 ※1
 ```js
