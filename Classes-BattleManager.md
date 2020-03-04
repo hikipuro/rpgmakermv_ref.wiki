@@ -1,5 +1,7 @@
 # BattleManager クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 戦闘シーンの管理
