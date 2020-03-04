@@ -1,5 +1,7 @@
 # Window_ShopStatus クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 ショップ画面ですでに持っている量とアクターの装備状態を表示
