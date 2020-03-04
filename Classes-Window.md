@@ -21,7 +21,7 @@
 |名前                 |型       |初期値                    |説明|
 |--------------------|---------|-------------------------|-|
 |_isWindow           |boolean  |true                    ||
-|_windowskin         |   |null                    ||
+|_windowskin         |[Bitmap](Classes-Bitmap)|null                    ||
 |_width              |number  |0                        ||
 |_height             |number  |0                        ||
 |_cursorRect         |[Rectangle](Classes-Rectangle)|new Rectangle()       ||
