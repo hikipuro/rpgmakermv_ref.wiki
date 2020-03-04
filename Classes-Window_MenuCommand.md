@@ -1,5 +1,7 @@
 # Window_MenuCommand クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 メニュー画面のコマンド選択
