@@ -9,6 +9,12 @@
 **クラスの属性**
 - 継承元: [PIXI.Sprite](Classes-PIXI.Sprite)
 
+## フィールド
+
+|名前|型|初期値|説明|
+|-|-|-|-|
+|voidFilter|[PIXI.filters.VoidFilter](Classes-PIXI.filters.VoidFilter)|new PIXI.filters.VoidFilter()|(Static) |
+
 ## メソッド
 
 |名前|説明|
