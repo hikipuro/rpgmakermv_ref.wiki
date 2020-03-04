@@ -1,6 +1,6 @@
 # Window クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_core.js](Classes#rpg_corejs)]
 
 (ver.1.6.2)
 
@@ -12,6 +12,7 @@
 - 継承元: [PIXI.Container](Classes-PIXI.Container)
 
 **関連項目**
+- [Window_Base](Classes-Window_Base)
 - [Point](Classes-Point)
 - [Rectangle](Classes-Rectangle)
 
