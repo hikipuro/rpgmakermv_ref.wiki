@@ -19,23 +19,23 @@
 |-|-|-|-|
 |voidFilter|[PIXI.filters.VoidFilter](Classes-PIXI.filters.VoidFilter)|new PIXI.filters.VoidFilter()|(Static) |
 |_counter|number|0|(Static) 作成されたスプライトの数|
-|_bitmap|[Bitmap](Classes-Bitmap)|||
+|_bitmap|[Bitmap](Classes-Bitmap)||スプライトのビットマップ|
 |_frame|[Rectangle](Classes-Rectangle)|new Rectangle()||
 |_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()||
 |_blendColor|Array.\<number\>|[0, 0, 0, 0]||
 |_colorTone|Array.\<number\>|[0, 0, 0, 0]||
-|_canvas|HTMLCanvasElement|null||
-|_context|CanvasRenderingContext2D|null||
-|_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null||
+|_canvas|HTMLCanvasElement|null|色調変更時に使用する|
+|_context|CanvasRenderingContext2D|null|色調変更時に使用する|
+|_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null|色調変更時に使用する|
 |_isPicture|boolean|false||
-|spriteId|number|Sprite._counter++||
+|spriteId|number|Sprite._counter++|スプライトの番号|
 |opaque|boolean|false||
 
 ## プロパティ
 
 |名前|型|説明|
 |-|-|-|
-|bitmap|[Bitmap](Classes-Bitmap)||
+|bitmap|[Bitmap](Classes-Bitmap)|スプライトのビットマップ|
 |width|number|幅|
 |height|number|高さ|
 |opacity|number|透明度 (0 - 255)|
