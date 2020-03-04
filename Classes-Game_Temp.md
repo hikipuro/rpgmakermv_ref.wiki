@@ -18,7 +18,7 @@
 |名前           |型|初期値|説明|
 |--------------|-|-|-|
 |_isPlaytest   |boolean|Utils.[isOptionValid](Classes-Utils#isOptionValid)('test')|テストモード|
-|_commonEventId|number|0||
+|_commonEventId|number|0|予約されたコモンイベントの番号|
 |_destinationX |number|null|目的地の X 座標|
 |_destinationY |number|null|目的地の Y 座標|
 
