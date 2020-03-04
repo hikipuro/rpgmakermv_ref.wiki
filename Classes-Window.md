@@ -18,30 +18,32 @@
 
 ## フィールド
 
-|名前                 |型       |初期値                    |説明|
-|--------------------|---------|-------------------------|-|
-|_isWindow           |boolean  |true                    ||
-|_windowskin         |[Bitmap](Classes-Bitmap)|null                    ||
-|_width              |number  |0                        ||
-|_height             |number  |0                        ||
-|_cursorRect         |[Rectangle](Classes-Rectangle)|new Rectangle()       ||
-|_openness           |number  |255                      ||
-|_animationCount     |number  |0                        ||
-|_padding            |number  |18                       ||
-|_margin             |number  |4                        ||
-|_colorTone          |Array.\<number\> |[0, 0, 0]       ||
-|_windowSpriteContainer|[PIXI.Container](Classes-PIXI.Container)|null                        ||
-|_windowBackSprite     |[Sprite](Classes-Sprite)|null                        ||
-|_windowCursorSprite   |[Sprite](Classes-Sprite)|null                        ||
-|_windowFrameSprite    |[Sprite](Classes-Sprite)|null                        ||
-|_windowContentsSprite |[Sprite](Classes-Sprite)|null                        ||
-|_windowArrowSprites   |      |[]                          ||
-|_windowPauseSignSprite|[Sprite](Classes-Sprite)|null                        ||
-|origin                |[Point](Classes-Point) |new Point()                 ||
-|active                |boolean|true                        ||
-|downArrowVisible      |boolean|false                       ||
-|upArrowVisible        |boolean|false                       ||
-|pause                 |boolean|false                       ||
+|名前                   |型       |初期値                    |説明|
+|----------------------|---------|-------------------------|-|
+|_isWindow             |boolean  |true                     ||
+|_windowskin           |[Bitmap](Classes-Bitmap)|null      ||
+|_width                |number   |0                        ||
+|_height               |number   |0                        ||
+|_cursorRect           |[Rectangle](Classes-Rectangle)|new Rectangle()||
+|_openness             |number   |255                      ||
+|_animationCount       |number   |0                        ||
+|_padding              |number   |18                       ||
+|_margin               |number   |4                        ||
+|_colorTone            |Array.\<number\> |[0, 0, 0]        ||
+|_windowSpriteContainer|[PIXI.Container](Classes-PIXI.Container)|null||
+|_windowBackSprite     |[Sprite](Classes-Sprite)|null      ||
+|_windowCursorSprite   |[Sprite](Classes-Sprite)|null      ||
+|_windowFrameSprite    |[Sprite](Classes-Sprite)|null      ||
+|_windowContentsSprite |[Sprite](Classes-Sprite)|null      ||
+|_windowArrowSprites   |Array    |[]                       |未使用|
+|_downArrowSprite      |[Sprite](Classes-Sprite)|null      ||
+|_upArrowSprite        |[Sprite](Classes-Sprite)|null      ||
+|_windowPauseSignSprite|[Sprite](Classes-Sprite)|null      ||
+|origin                |[Point](Classes-Point) |new Point()||
+|active                |boolean  |true                     ||
+|downArrowVisible      |boolean  |false                    ||
+|upArrowVisible        |boolean  |false                    ||
+|pause                 |boolean  |false                    ||
 
 ## プロパティ
 
