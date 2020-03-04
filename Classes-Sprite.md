@@ -53,9 +53,9 @@
 |[getColorTone](#getColorTone)||
 |[setColorTone](#setColorTone)||
 |[_onBitmapLoad](#_onBitmapLoad)|ビットマップが読み込まれた時に呼ばれる|
-|[_refresh](#_refresh)||
+|[_refresh](#_refresh)|再描画する|
 |[_isInBitmapRect](#_isInBitmapRect)|矩形領域がビットマップと交差しているか確認する|
-|[_needsTint](#_needsTint)||
+|[_needsTint](#_needsTint)|色調の変化を使用するか確認する|
 |[_createTinter](#_createTinter)||
 |[_executeTint](#_executeTint)||
 |[_renderCanvas](#_renderCanvas)||
@@ -160,6 +160,8 @@
 
 定義: _refresh()
 
+再描画する
+
 ***
 
 ### _isInBitmapRect
@@ -180,6 +182,15 @@
 ### _needsTint
 
 定義: _needsTint()
+
+色調の変化を使用するか確認する
+
+#### 戻り値
+
+(boolean)
+
+- 色調の変化を使用する: true
+- それ以外: false
 
 ***
 
