@@ -70,6 +70,10 @@
 
 初期化。コンストラクタから呼ばれる
 
+|引数|型|説明|
+|-|-|-|
+|bitmap|[Bitmap](Classes-Bitmap)||
+
 ***
 
 ### update
@@ -86,11 +90,23 @@
 
 移動する
 
+|引数|型|説明|
+|-|-|-|
+|x|number|X 座標|
+|y|number|Y 座標|
+
 ***
 
 ### setFrame
 
 定義: setFrame(x, y, width, height)
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X 座標|
+|y|number|Y 座標|
+|width|number|幅|
+|height|number|高さ|
 
 ***
 
@@ -104,6 +120,10 @@
 
 定義: setBlendColor(color)
 
+|引数|型|説明|
+|-|-|-|
+|color|Array||
+
 ***
 
 ### getColorTone
@@ -116,11 +136,19 @@
 
 定義: setColorTone(tone)
 
+|引数|型|説明|
+|-|-|-|
+|tone|Array||
+
 ***
 
 ### _onBitmapLoad
 
 定義: _onBitmapLoad(bitmapLoaded)
+
+|引数|型|説明|
+|-|-|-|
+|bitmapLoaded|||
 
 ***
 
@@ -134,6 +162,13 @@
 
 定義: _isInBitmapRect(x, y, w, h)
 
+|引数|型|説明|
+|-|-|-|
+|x|number|X 座標|
+|y|number|Y 座標|
+|w|number|幅|
+|h|number|高さ|
+
 ***
 
 ### _needsTint
@@ -146,11 +181,23 @@
 
 定義: _createTinter(w, h)
 
+|引数|型|説明|
+|-|-|-|
+|w|number|幅|
+|h|number|高さ|
+
 ***
 
 ### _executeTint
 
 定義: _executeTint(x, y, w, h)
+
+|引数|型|説明|
+|-|-|-|
+|x|number|X 座標|
+|y|number|Y 座標|
+|w|number|幅|
+|h|number|高さ|
 
 ***
 
@@ -158,16 +205,28 @@
 
 定義: _renderCanvas(renderer)
 
+|引数|型|説明|
+|-|-|-|
+|renderer|||
+
 ***
 
 ### _speedUpCustomBlendModes
 
 定義: _speedUpCustomBlendModes(renderer)
 
+|引数|型|説明|
+|-|-|-|
+|renderer|||
+
 ***
 
 ### _renderWebGL
 
 定義: _renderWebGL(renderer)
+
+|引数|型|説明|
+|-|-|-|
+|renderer|||
 
 
