@@ -1,5 +1,7 @@
 # Window_NameInput クラス
 
+[[クラス一覧](Classes) / [rpg_windows.js](Classes#rpg_windowsjs)]
+
 (ver.1.6.2)
 
 名前入力画面で文字を選択する
