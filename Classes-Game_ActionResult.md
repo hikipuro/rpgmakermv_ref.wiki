@@ -1,5 +1,7 @@
 # Game_ActionResult クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 戦闘シーンのアクションの結果を扱う
