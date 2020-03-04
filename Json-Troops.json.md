@@ -1,3 +1,7 @@
+# Troops.json
+
+[[JSONデータ一覧](Json)]
+
 Troops.json の構造
 
 - データベースの敵グループのデータ
