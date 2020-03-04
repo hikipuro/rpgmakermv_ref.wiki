@@ -20,8 +20,8 @@
 |voidFilter|[PIXI.filters.VoidFilter](Classes-PIXI.filters.VoidFilter)|new PIXI.filters.VoidFilter()|(Static) |
 |_counter|number|0|(Static) 作成されたスプライトの数|
 |_bitmap|[Bitmap](Classes-Bitmap)||スプライトのビットマップ|
-|_frame|[Rectangle](Classes-Rectangle)|new Rectangle()||
-|_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()||
+|_frame|[Rectangle](Classes-Rectangle)|new Rectangle()|スプライトの表示範囲|
+|_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()|実際に表示されるスプライトの表示範囲|
 |_blendColor|Array.\<number\>|[0, 0, 0, 0]||
 |_colorTone|Array.\<number\>|[0, 0, 0, 0]||
 |_canvas|HTMLCanvasElement|null|色調変更時に使用する|
