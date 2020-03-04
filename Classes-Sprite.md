@@ -48,11 +48,11 @@
 |[initialize](#initialize)|初期化|
 |[update](#update)|スプライトを更新する|
 |[move](#move)|移動する|
-|[setFrame](#setFrame)||
+|[setFrame](#setFrame)|表示範囲を設定する|
 |[getBlendColor](#getBlendColor)|ブレンドカラーを取得する|
 |[setBlendColor](#setBlendColor)|ブレンドカラーを設定する|
-|[getColorTone](#getColorTone)||
-|[setColorTone](#setColorTone)||
+|[getColorTone](#getColorTone)|トーンカラーを取得する|
+|[setColorTone](#setColorTone)|トーンカラーを設定する|
 |[_onBitmapLoad](#_onBitmapLoad)|ビットマップが読み込まれた時に呼ばれる|
 |[_refresh](#_refresh)|再描画する|
 |[_isInBitmapRect](#_isInBitmapRect)|矩形領域がビットマップと交差しているか確認する|
@@ -104,6 +104,8 @@
 
 定義: setFrame(x, y, width, height)
 
+表示範囲を設定する
+
 |引数|型|説明|
 |-|-|-|
 |x|number|X 座標|
@@ -141,15 +143,23 @@
 
 定義: getColorTone()
 
+トーンカラーを取得する
+
+#### 戻り値
+
+(Array.\<number\>) [r, g, b, gray] (0 - 255)
+
 ***
 
 ### setColorTone
 
 定義: setColorTone(tone)
 
+トーンカラーを設定する
+
 |引数|型|説明|
 |-|-|-|
-|tone|Array||
+|tone|Array.\<number\>|[r, g, b, gray] (0 - 255)|
 
 ***
 
