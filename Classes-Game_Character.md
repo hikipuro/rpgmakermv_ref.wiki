@@ -1,8 +1,10 @@
 # Game_Character クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
-Game_Player, Game_Follower, Game_Vehicle, Game_Event の親クラス
+[Game_Player](Classes-Game_Player), [Game_Follower](Classes-Game_Follower), [Game_Vehicle](Classes-Game_Vehicle), [Game_Event](Classes-Game_Event) の親クラス
 
 定義場所: [rpg_objects.js](Classes#rpg_objectsjs)
 
