@@ -9,12 +9,17 @@
 **クラスの属性**
 - 継承元: [PIXI.Sprite](Classes-PIXI.Sprite)
 
+**関連項目**
+- [Bitmap](Classes-Bitmap)
+- [Rectangle](Classes-Rectangle)
+
 ## フィールド
 
 |名前|型|初期値|説明|
 |-|-|-|-|
 |voidFilter|[PIXI.filters.VoidFilter](Classes-PIXI.filters.VoidFilter)|new PIXI.filters.VoidFilter()|(Static) |
-|_bitmap||||
+|_counter|number|0|(Static) 作成されたスプライトの数|
+|_bitmap|[Bitmap](Classes-Bitmap)|||
 |_frame|[Rectangle](Classes-Rectangle)|new Rectangle()||
 |_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()||
 |_blendColor|Array.\<number\>|[0, 0, 0, 0]||
@@ -25,6 +30,12 @@
 |_isPicture|boolean|false||
 |spriteId|number|Sprite._counter++||
 |opaque|boolean|false||
+
+## プロパティ
+
+|名前|型|説明|
+|-|-|-|
+|bitmap|[Bitmap](Classes-Bitmap)||
 
 ## メソッド
 
