@@ -1,3 +1,9 @@
+# Actors.json
+
+[JSONデータ一覧](Json)
+
+***
+
 ![](https://hikipuro.github.io/rpgmakermv_ref/images/actor001.png)
 
 Actors.json の構造
