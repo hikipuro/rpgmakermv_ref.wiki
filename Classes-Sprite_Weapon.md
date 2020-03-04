@@ -1,5 +1,7 @@
 # Sprite_Weapon クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 攻撃時の武器表示
