@@ -47,16 +47,16 @@
 
 |名前                 |型       |説明|
 |--------------------|---------|-|
-|windowskin          |||
-|contents            |||
-|width               |||
-|height              |||
-|padding             |||
-|margin              |||
-|opacity             |||
-|backOpacity         |||
-|contentsOpacity     |||
-|openness            |||
+|windowskin          |[Bitmap](Classes-Bitmap)||
+|contents            |[Bitmap](Classes-Bitmap)||
+|width               |number||
+|height              |number||
+|padding             |number||
+|margin              |number||
+|opacity             |number||
+|backOpacity         |number||
+|contentsOpacity     |number||
+|openness            |number||
 
 ## メソッド
 
