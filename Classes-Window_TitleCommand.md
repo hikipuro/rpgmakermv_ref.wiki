@@ -23,7 +23,7 @@
 |-|-|
 |[initialize](#initialize)|初期化|
 |[initCommandPosition](#initCommandPosition)||
-|[windowWidth](#windowWidth)||
+|[windowWidth](#windowWidth)|ウインドウの幅を取得する|
 |[updatePlacement](#updatePlacement)||
 |[makeCommandList](#makeCommandList)||
 |[isContinueEnabled](#isContinueEnabled)||
@@ -49,6 +49,12 @@
 ### windowWidth
 
 定義: windowWidth()
+
+ウインドウの幅を取得する
+
+#### 戻り値
+
+(number) 240
 
 ***
 
