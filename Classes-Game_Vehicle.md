@@ -1,5 +1,7 @@
 # Game_Vehicle クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 乗り物を扱う
