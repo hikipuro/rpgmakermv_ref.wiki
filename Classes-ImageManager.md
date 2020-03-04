@@ -1,5 +1,7 @@
 # ImageManager クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 定義場所: [rpg_managers.js](Classes#rpg_managersjs)
