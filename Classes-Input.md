@@ -104,7 +104,7 @@
 |[_signX](#_signX)||
 |[_signY](#_signY)||
 |[_makeNumpadDirection](#_makeNumpadDirection)||
-|[_isEscapeCompatible](#_isEscapeCompatible)||
+|[_isEscapeCompatible](#_isEscapeCompatible)|"escape" と同等のキー名か確認する|
 
 ***
 
@@ -132,11 +132,19 @@
 
 定義: isPressed(keyName)
 
+|引数|型|説明|
+|-|-|-|
+|keyName|string|キー名|
+
 ***
 
 ### isTriggered
 
 定義: isTriggered(keyName)
+
+|引数|型|説明|
+|-|-|-|
+|keyName|string|キー名|
 
 ***
 
@@ -144,11 +152,19 @@
 
 定義: isRepeated(keyName)
 
+|引数|型|説明|
+|-|-|-|
+|keyName|string|キー名|
+
 ***
 
 ### isLongPressed
 
 定義: isLongPressed(keyName)
+
+|引数|型|説明|
+|-|-|-|
+|keyName|string|キー名|
 
 ***
 
@@ -173,6 +189,10 @@
 ### _shouldPreventDefault
 
 定義: _shouldPreventDefault(keyCode)
+
+|引数|型|説明|
+|-|-|-|
+|keyCode||キーコード|
 
 ***
 
@@ -221,6 +241,11 @@
 ### _makeNumpadDirection
 
 定義: _makeNumpadDirection(x, y)
+
+|引数|型|説明|
+|-|-|-|
+|x|number||
+|y|number||
 
 ***
 
