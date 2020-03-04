@@ -1,3 +1,7 @@
+# Skills.json
+
+[[JSONデータ一覧](Json)]
+
 Skills.json の構造
 
 - データベースのスキルのデータ
