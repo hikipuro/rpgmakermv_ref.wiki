@@ -1,5 +1,7 @@
 # Game_Followers クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 フォロワーの配列を扱う
