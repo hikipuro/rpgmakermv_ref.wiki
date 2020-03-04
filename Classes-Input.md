@@ -86,8 +86,8 @@
 |名前|説明|
 |-|-|
 |[initialize](#initialize)|初期化|
-|[clear](#clear)||
-|[update](#update)||
+|[clear](#clear)|入力データをクリアする|
+|[update](#update)|入力データを更新する|
 |[isPressed](#isPressed)||
 |[isTriggered](#isTriggered)||
 |[isRepeated](#isRepeated)||
@@ -120,11 +120,15 @@
 
 定義: clear()
 
+入力データをクリアする
+
 ***
 
 ### update
 
 定義: update()
+
+入力データを更新する
 
 ***
 
