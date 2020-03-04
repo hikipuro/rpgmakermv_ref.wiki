@@ -1,6 +1,6 @@
 # Graphics クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_core.js](Classes#rpg_corejs)]
 
 (ver.1.6.2)
 
@@ -11,6 +11,8 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [Sprite](Classes-Sprite)
 
 ## メソッド
 
@@ -181,6 +183,8 @@ FPSMeter 用
 
 'difference' ブレンドモードをサポートするか確認
 
+- [Sprite](Classes-Sprite) の色調変更時に確認される
+
 ***
 
 ### canUseSaturationBlend
@@ -188,6 +192,8 @@ FPSMeter 用
 定義: canUseSaturationBlend()
 
 'saturation' ブレンドモードをサポートするか確認
+
+- [Sprite](Classes-Sprite) の色調変更時に確認される
 
 ***
 
