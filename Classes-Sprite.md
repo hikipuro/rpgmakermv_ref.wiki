@@ -55,8 +55,8 @@
 |[_onBitmapLoad](#_onBitmapLoad)|ビットマップが読み込まれた時に呼ばれる|
 |[_refresh](#_refresh)|再描画する|
 |[_isInBitmapRect](#_isInBitmapRect)|矩形領域がビットマップと交差しているか確認する|
-|[_needsTint](#_needsTint)|色調の変化を使用するか確認する|
-|[_createTinter](#_createTinter)||
+|[_needsTint](#_needsTint)|色調の変更を使用するか確認する|
+|[_createTinter](#_createTinter)|色調変更用の画像を作成する|
 |[_executeTint](#_executeTint)||
 |[_renderCanvas](#_renderCanvas)||
 |[_speedUpCustomBlendModes](#_speedUpCustomBlendModes)||
@@ -183,13 +183,13 @@
 
 定義: _needsTint()
 
-色調の変化を使用するか確認する
+色調の変更を使用するか確認する
 
 #### 戻り値
 
 (boolean)
 
-- 色調の変化を使用する: true
+- 色調の変更を使用する: true
 - それ以外: false
 
 ***
@@ -197,6 +197,8 @@
 ### _createTinter
 
 定義: _createTinter(w, h)
+
+色調変更用の画像を作成する
 
 |引数|型|説明|
 |-|-|-|
