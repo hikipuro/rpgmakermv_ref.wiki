@@ -22,8 +22,8 @@
 |_bitmap|[Bitmap](Classes-Bitmap)||スプライトのビットマップ|
 |_frame|[Rectangle](Classes-Rectangle)|new Rectangle()|スプライトの表示範囲|
 |_realFrame|[Rectangle](Classes-Rectangle)|new Rectangle()|実際に表示されるスプライトの表示範囲|
-|_blendColor|Array.\<number\>|[0, 0, 0, 0]||
-|_colorTone|Array.\<number\>|[0, 0, 0, 0]||
+|_blendColor|Array.\<number\>|[0, 0, 0, 0]|ブレンドカラー [r, g, b, a]|
+|_colorTone|Array.\<number\>|[0, 0, 0, 0]|トーンカラー [r, g, b, gray]|
 |_canvas|HTMLCanvasElement|null|色調変更時に使用する|
 |_context|CanvasRenderingContext2D|null|色調変更時に使用する|
 |_tintTexture|[PIXI.BaseTexture](Classes-PIXI.BaseTexture)|null|色調変更時に使用する|
@@ -49,8 +49,8 @@
 |[update](#update)|スプライトを更新する|
 |[move](#move)|移動する|
 |[setFrame](#setFrame)||
-|[getBlendColor](#getBlendColor)||
-|[setBlendColor](#setBlendColor)||
+|[getBlendColor](#getBlendColor)|ブレンドカラーを取得する|
+|[setBlendColor](#setBlendColor)|ブレンドカラーを設定する|
 |[getColorTone](#getColorTone)||
 |[setColorTone](#setColorTone)||
 |[_onBitmapLoad](#_onBitmapLoad)|ビットマップが読み込まれた時に呼ばれる|
@@ -117,15 +117,23 @@
 
 定義: getBlendColor()
 
+ブレンドカラーを取得する
+
+#### 戻り値
+
+(Array.\<number\>) [r, g, b, a] (0 - 255)
+
 ***
 
 ### setBlendColor
 
 定義: setBlendColor(color)
 
+ブレンドカラーを設定する
+
 |引数|型|説明|
 |-|-|-|
-|color|Array||
+|color|Array.\<number\>|[r, g, b, a] (0 - 255)|
 
 ***
 
