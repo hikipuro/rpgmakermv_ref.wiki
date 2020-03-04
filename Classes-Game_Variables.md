@@ -1,5 +1,7 @@
 # Game_Variables クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 変数を扱う
