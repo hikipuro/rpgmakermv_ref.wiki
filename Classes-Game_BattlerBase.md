@@ -1,5 +1,7 @@
 # Game_BattlerBase クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 Game_Battler の親クラス。主にパラメータ計算を行う
