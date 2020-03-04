@@ -21,11 +21,11 @@
 |名前                   |型       |初期値                    |説明|
 |----------------------|---------|-------------------------|-|
 |_isWindow             |boolean  |true                     ||
-|_windowskin           |[Bitmap](Classes-Bitmap)|null      ||
-|_width                |number   |0                        ||
-|_height               |number   |0                        ||
+|_windowskin           |[Bitmap](Classes-Bitmap)|null      |ウインドウのスキン|
+|_width                |number   |0                        |ウインドウの幅|
+|_height               |number   |0                        |ウインドウの高さ|
 |_cursorRect           |[Rectangle](Classes-Rectangle)|new Rectangle()||
-|_openness             |number   |255                      ||
+|_openness             |number   |255                      |ウインドウの開いている量 (0 - 255)|
 |_animationCount       |number   |0                        ||
 |_padding              |number   |18                       ||
 |_margin               |number   |4                        ||
@@ -51,14 +51,14 @@
 |--------------------|---------|-|
 |windowskin          |[Bitmap](Classes-Bitmap)||
 |contents            |[Bitmap](Classes-Bitmap)||
-|width               |number||
-|height              |number||
-|padding             |number||
-|margin              |number||
-|opacity             |number||
-|backOpacity         |number||
-|contentsOpacity     |number||
-|openness            |number||
+|width               |number|ウインドウの幅|
+|height              |number|ウインドウの高さ|
+|padding             |number|ウインドウの枠とコンテンツの間の隙間|
+|margin              |number|背景のマージン|
+|opacity             |number|表示内容以外の透明度 (0 - 255)|
+|backOpacity         |number|背景の透明度 (0 - 255)|
+|contentsOpacity     |number|コンテンツの透明度 (0 - 255)|
+|openness            |number|ウインドウの開いている量 (0 - 255)|
 
 ## メソッド
 
