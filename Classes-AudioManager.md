@@ -1,5 +1,7 @@
 # AudioManager クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 BGM, BGS, ME, SE を管理
