@@ -1,5 +1,7 @@
 # Game_SelfSwitches クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 セルフスイッチを扱う
