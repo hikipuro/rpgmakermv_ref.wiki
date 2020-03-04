@@ -1,5 +1,7 @@
 # Sprite_Battler クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 Sprite_Actor と Sprite_Enemy の親クラス
