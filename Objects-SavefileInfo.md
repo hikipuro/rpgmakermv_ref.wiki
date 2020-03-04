@@ -1,3 +1,7 @@
+# SavefileInfo
+
+[[オブジェクト一覧](Objects)]
+
 SavefileInfo の構造
 
 ```js
