@@ -1,5 +1,7 @@
 # Sprite_Destination クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 タッチ入力の行き先の場所を表示
