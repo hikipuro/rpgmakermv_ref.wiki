@@ -9,6 +9,61 @@
 **クラスの属性**
 - Static クラス
 
+## フィールド
+
+|名前               |型       |初期値      |説明|
+|------------------|---------|-----------|-|
+|keyRepeatWait     |number   |24         |キーリピート時の待ち時間 (フレーム数)|
+|keyRepeatInterval |number   |6          |キーリピートの間隔 (フレーム数)|
+|keyMapper         |object   |※1        |キーボードのキー番号とキー名を紐付けるテーブル|
+|gamepadMapper     |object   |※2        |ゲームパッドのボタン番号とキー名を紐付けるテーブル|
+
+※1
+```js
+{
+  9: 'tab',       // tab
+  13: 'ok',       // enter
+  16: 'shift',    // shift
+  17: 'control',  // control
+  18: 'control',  // alt
+  27: 'escape',   // escape
+  32: 'ok',       // space
+  33: 'pageup',   // pageup
+  34: 'pagedown', // pagedown
+  37: 'left',     // left arrow
+  38: 'up',       // up arrow
+  39: 'right',    // right arrow
+  40: 'down',     // down arrow
+  45: 'escape',   // insert
+  81: 'pageup',   // Q
+  87: 'pagedown', // W
+  88: 'escape',   // X
+  90: 'ok',       // Z
+  96: 'escape',   // numpad 0
+  98: 'down',     // numpad 2
+  100: 'left',    // numpad 4
+  102: 'right',   // numpad 6
+  104: 'up',      // numpad 8
+  120: 'debug'    // F9
+}
+```
+
+※2
+```js
+{
+  0: 'ok',       // A
+  1: 'cancel',   // B
+  2: 'shift',    // X
+  3: 'menu',     // Y
+  4: 'pageup',   // LB
+  5: 'pagedown', // RB
+  12: 'up',      // D-pad up
+  13: 'down',    // D-pad down
+  14: 'left',    // D-pad left
+  15: 'right',   // D-pad right
+}
+```
+
 ## メソッド
 
 |名前|説明|
