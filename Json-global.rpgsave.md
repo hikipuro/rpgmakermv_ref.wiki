@@ -1,3 +1,7 @@
+# global.rpgsave
+
+[[JSONデータ一覧](Json)]
+
 global.rpgsave の構造
 
 - ローカル環境: save/global.rpgsave に配置される
