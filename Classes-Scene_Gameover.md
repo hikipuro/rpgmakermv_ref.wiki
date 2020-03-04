@@ -1,5 +1,7 @@
 # Scene_Gameover クラス
 
+[[クラス一覧](Classes)]
+
 (ver.1.6.2)
 
 ゲームオーバー画面
