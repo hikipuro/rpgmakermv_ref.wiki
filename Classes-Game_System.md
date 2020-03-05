@@ -26,15 +26,15 @@
 |[isCJK](#isCJK)|ゲームが日本語、中国語、韓国語のいずれかに当てはまるか確認する|
 |[isRussian](#isRussian)|ゲームがロシア語か確認する|
 |[isSideView](#isSideView)|サイドビュー戦闘を使用するか確認する|
-|[isSaveEnabled](#isSaveEnabled)||
-|[disableSave](#disableSave)||
-|[enableSave](#enableSave)||
-|[isMenuEnabled](#isMenuEnabled)||
-|[disableMenu](#disableMenu)||
-|[enableMenu](#enableMenu)||
-|[isEncounterEnabled](#isEncounterEnabled)||
-|[disableEncounter](#disableEncounter)||
-|[enableEncounter](#enableEncounter)||
+|[isSaveEnabled](#isSaveEnabled)|セーブできるか確認する|
+|[disableSave](#disableSave)|セーブを無効にする|
+|[enableSave](#enableSave)|セーブを有効にする|
+|[isMenuEnabled](#isMenuEnabled)|メニューを開くことができるか確認する|
+|[disableMenu](#disableMenu)|メニューを無効にする|
+|[enableMenu](#enableMenu)|メニューを有効にする|
+|[isEncounterEnabled](#isEncounterEnabled)|敵に遭遇するか確認する|
+|[disableEncounter](#disableEncounter)|敵の遭遇を無効にする|
+|[enableEncounter](#enableEncounter)|敵の遭遇を有効にする|
 |[isFormationEnabled](#isFormationEnabled)||
 |[disableFormation](#disableFormation)||
 |[enableFormation](#enableFormation)||
@@ -178,11 +178,22 @@
 
 定義: isSaveEnabled()
 
+セーブできるか確認する
+
+#### 戻り値
+
+(boolean)
+
+- セーブ可能: true
+- それ以外: false
+
 ***
 
 ### disableSave
 
 定義: disableSave()
+
+セーブを無効にする
 
 ***
 
@@ -190,11 +201,22 @@
 
 定義: enableSave()
 
+セーブを有効にする
+
 ***
 
 ### isMenuEnabled
 
 定義: isMenuEnabled()
+
+メニューを開くことができるか確認する
+
+#### 戻り値
+
+(boolean)
+
+- メニューを開くことができる: true
+- それ以外: false
 
 ***
 
@@ -202,11 +224,15 @@
 
 定義: disableMenu()
 
+メニューを無効にする
+
 ***
 
 ### enableMenu
 
 定義: enableMenu()
+
+メニューを有効にする
 
 ***
 
@@ -214,17 +240,30 @@
 
 定義: isEncounterEnabled()
 
+敵に遭遇するか確認する
+
+#### 戻り値
+
+(boolean)
+
+- 敵に遭遇する: true
+- それ以外: false
+
 ***
 
 ### disableEncounter
 
 定義: disableEncounter()
 
+敵の遭遇を無効にする
+
 ***
 
 ### enableEncounter
 
 定義: enableEncounter()
+
+敵の遭遇を有効にする
 
 ***
 
