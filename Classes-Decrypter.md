@@ -19,7 +19,7 @@
 |[cutArrayHeader](#cutArrayHeader)||
 |[decryptArrayBuffer](#decryptArrayBuffer)||
 |[createBlobUrl](#createBlobUrl)||
-|[extToEncryptExt](#extToEncryptExt)||
+|[extToEncryptExt](#extToEncryptExt)|ファイル名を暗号化されたファイルの拡張子に置き換える|
 |[readEncryptionkey](#readEncryptionkey)||
 
 ***
@@ -62,7 +62,17 @@
 
 ### extToEncryptExt
 
-定義: extToEncryptExt()
+定義: extToEncryptExt(url)
+
+ファイル名を暗号化されたファイルの拡張子に置き換える
+
+- .ogg: .rpgmvo に置き換え
+- .m4a: .rpgmvm に置き換え
+- .png: .rpgmvp に置き換え
+
+|引数|型|説明|
+|-|-|-|
+|url|string|ファイルのURL|
 
 ***
 
