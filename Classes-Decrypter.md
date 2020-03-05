@@ -1,6 +1,6 @@
 # Decrypter クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_core.js](Classes#rpg_corejs)]
 
 (ver.1.6.2)
 
@@ -8,6 +8,21 @@
 
 **クラスの属性**
 - Static クラス
+
+## フィールド
+
+|名前                |型       |初期値               |説明|
+|-------------------|---------|--------------------|-|
+|hasEncryptedImages |boolean  |false               ||
+|hasEncryptedAudio  |boolean  |false               ||
+|_requestImgFile    |Array    |[]                  ||
+|_headerlength      |number   |16                  ||
+|_xhrOk             |number   |400                 ||
+|_encryptionKey     |string   |""                  ||
+|_ignoreList        |Array.\<string\> |["img/system/Window.png"]||
+|SIGNATURE          |string   |"5250474d56000000"  ||
+|VER                |string   |"000301"            ||
+|REMAIN             |string   |"0000000000"        ||
 
 ## メソッド
 
@@ -26,37 +41,37 @@
 
 ### checkImgIgnore
 
-定義: checkImgIgnore()
+定義: checkImgIgnore(url)
 
 ***
 
 ### decryptImg
 
-定義: decryptImg()
+定義: decryptImg(url, bitmap)
 
 ***
 
 ### decryptHTML5Audio
 
-定義: decryptHTML5Audio()
+定義: decryptHTML5Audio(url, bgm, pos)
 
 ***
 
 ### cutArrayHeader
 
-定義: cutArrayHeader()
+定義: cutArrayHeader(arrayBuffer, length)
 
 ***
 
 ### decryptArrayBuffer
 
-定義: decryptArrayBuffer()
+定義: decryptArrayBuffer(arrayBuffer)
 
 ***
 
 ### createBlobUrl
 
-定義: createBlobUrl()
+定義: createBlobUrl(arrayBuffer)
 
 ***
 
