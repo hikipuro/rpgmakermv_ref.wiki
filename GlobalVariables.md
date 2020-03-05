@@ -38,6 +38,7 @@ RPGツクールMVでは、次のグローバル変数が定義されています
 |$gameMap         |[Game_Map](Classes-Game_Map)                  |※3|
 |$gamePlayer      |[Game_Player](Classes-Game_Player)            |※3|
 |$testEvent       |[Event.json](Json-Event.json)                 |※1 Event.json もしくは Test_Event.json|
+|$plugins         |[$plugins](Json-Plugins)                      |プラグインの設定内容|
 
 - ※1: DataManager.loadDatabase()で初期化される項目
 - ※2: DataManager.loadMapData()で初期化される項目
