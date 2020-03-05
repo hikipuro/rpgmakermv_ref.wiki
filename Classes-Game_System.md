@@ -77,7 +77,7 @@
 |[onBattleStart](#onBattleStart)||
 |[onBattleWin](#onBattleWin)||
 |[onBattleEscape](#onBattleEscape)||
-|[onBeforeSave](#onBeforeSave)||
+|[onBeforeSave](#onBeforeSave)|セーブする直前に呼び出される|
 |[onAfterLoad](#onAfterLoad)||
 |[playtime](#playtime)||
 |[playtimeText](#playtimeText)||
@@ -407,6 +407,10 @@
 ### onBeforeSave
 
 定義: onBeforeSave()
+
+セーブする直前に呼び出される
+
+- Scene_Save.[onSavefileOk](Classes-Scene_Save#onSavefileOk) から呼び出される
 
 ***
 
