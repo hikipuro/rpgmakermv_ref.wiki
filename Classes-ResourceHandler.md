@@ -9,6 +9,20 @@
 **クラスの属性**
 - Static クラス
 
+**関連項目**
+- [Bitmap](Classes-Bitmap)
+- [Graphics](Classes-Graphics)
+- [Input](Classes-Input)
+- [WebAudio](Classes-WebAudio)
+- [DataManager](Classes-DataManager)
+
+## フィールド
+
+|名前                   |型               |初期値                  |説明|
+|----------------------|-----------------|-----------------------|-|
+|_reloaders            |Array            |[]                     |(Static) |
+|_defaultRetryInterval |Array.\<number\> |[500, 1000, 3000]      |(Static) |
+
 ## メソッド
 
 |名前|説明|
@@ -21,7 +35,7 @@
 
 ### createLoader
 
-定義: createLoader()
+定義: createLoader(url, retryMethod, resignMethod, retryInterval)
 
 ***
 
