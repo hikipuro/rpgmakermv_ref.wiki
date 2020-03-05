@@ -44,8 +44,8 @@
 |引数|型|デフォルト値|説明|
 |-|-|-|-|
 |url|string||リソースのURL|
-|retryMethod|function||再実行メソッド|
-|resignMethod|function||(オプション) 再割り当てメソッド|
+|retryMethod|function||再読み込みメソッド|
+|resignMethod|function|undefined|(オプション) 読み込みエラー時に実行されるメソッド|
 |retryInterval|Array.\<number\>|_defaultRetryInterval|(オプション) 再実行の回数と間隔 (ミリ秒)|
 
 #### 戻り値
