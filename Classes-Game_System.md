@@ -17,26 +17,26 @@
 
 ## フィールド
 
-|名前                   |型       |初期値                    |説明|
-|----------------------|---------|-------------------------|-|
-|_saveEnabled          |boolean  |true                     ||
-|_menuEnabled          |boolean  |true                     ||
-|_encounterEnabled     |boolean  |true                     ||
-|_formationEnabled     |boolean  |true                     ||
-|_battleCount          |number   |0                        ||
-|_winCount             |number   |0                        ||
-|_escapeCount          |number   |0                        ||
-|_saveCount            |number   |0                        ||
-|_versionId            |number   |0                        ||
-|_framesOnSave         |number   |0                        ||
-|_bgmOnSave            |         |null                     ||
-|_bgsOnSave            |         |null                     ||
-|_windowTone           |         |null                     ||
-|_battleBgm            |         |null                     ||
-|_victoryMe            |         |null                     ||
-|_defeatMe             |         |null                     ||
-|_savedBgm             |         |null                     ||
-|_walkingBgm           |         |null                     ||
+|名前                   |型       |初期値  |説明|
+|----------------------|---------|-------|-|
+|_saveEnabled          |boolean  |true   ||
+|_menuEnabled          |boolean  |true   ||
+|_encounterEnabled     |boolean  |true   ||
+|_formationEnabled     |boolean  |true   ||
+|_battleCount          |number   |0      ||
+|_winCount             |number   |0      ||
+|_escapeCount          |number   |0      ||
+|_saveCount            |number   |0      ||
+|_versionId            |number   |0      ||
+|_framesOnSave         |number   |0      ||
+|_bgmOnSave            |object   |null   ||
+|_bgsOnSave            |object   |null   ||
+|_windowTone           |object   |null   ||
+|_battleBgm            |object   |null   ||
+|_victoryMe            |object   |null   ||
+|_defeatMe             |object   |null   ||
+|_savedBgm             |object   |null   ||
+|_walkingBgm           |object   |null   ||
 
 ## メソッド
 
