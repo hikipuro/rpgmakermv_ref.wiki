@@ -15,6 +15,28 @@
 - [System.json](Json-System.json)
 - [SaveContents](Objects-SaveContents)
 
+## フィールド
+
+|名前                   |型       |初期値                    |説明|
+|----------------------|---------|-------------------------|-|
+|_saveEnabled          |boolean  |true                     ||
+|_menuEnabled          |boolean  |true                     ||
+|_encounterEnabled     |boolean  |true                     ||
+|_formationEnabled     |boolean  |true                     ||
+|_battleCount          |number   |0                        ||
+|_winCount             |number   |0                        ||
+|_escapeCount          |number   |0                        ||
+|_saveCount            |number   |0                        ||
+|_versionId            |number   |0                        ||
+|_framesOnSave         |number   |0                        ||
+|_bgmOnSave            |         |null                     ||
+|_bgsOnSave            |         |null                     ||
+|_windowTone           |         |null                     ||
+|_battleBgm            |         |null                     ||
+|_victoryMe            |         |null                     ||
+|_defeatMe             |         |null                     ||
+|_savedBgm             |         |null                     ||
+|_walkingBgm           |         |null                     ||
 
 ## メソッド
 
