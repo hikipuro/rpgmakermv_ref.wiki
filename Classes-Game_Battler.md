@@ -1,6 +1,6 @@
 # Game_Battler クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_objects.js](Classes#rpg_objectsjs)]
 
 (ver.1.6.2)
 
