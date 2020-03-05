@@ -4,6 +4,10 @@
 
 (ver.1.6.2)
 
+リソースの読み込み用
+
+- リソースの読み込みに失敗した時に、読み込み処理を再実行する
+
 定義場所: [rpg_core.js](Classes#rpg_corejs)
 
 **クラスの属性**
@@ -36,6 +40,17 @@
 ### createLoader
 
 定義: createLoader(url, retryMethod, resignMethod, retryInterval)
+
+|引数|型|デフォルト値|説明|
+|-|-|-|-|
+|url|string||リソースのURL|
+|retryMethod|function||再実行メソッド|
+|resignMethod|function||(オプション) 再割り当てメソッド|
+|retryInterval|Array.\<number\>|_defaultRetryInterval|(オプション) 再実行の回数と間隔 (ミリ秒)|
+
+#### 戻り値
+
+(function) リソースの読み込みメソッド
 
 ***
 
