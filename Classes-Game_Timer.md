@@ -1,6 +1,6 @@
 # Game_Timer クラス
 
-[[クラス一覧](Classes)]
+[[クラス一覧](Classes) / [rpg_objects.js](Classes#rpg_objectsjs)]
 
 (ver.1.6.2)
 
@@ -12,6 +12,7 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [SaveContents](Objects-SaveContents)
 
 
 ## メソッド
