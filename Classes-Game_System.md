@@ -13,6 +13,7 @@
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
 - [System.json](Json-System.json)
+- [SaveContents](Objects-SaveContents)
 
 
 ## メソッド
