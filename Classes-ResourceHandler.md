@@ -22,16 +22,22 @@
 
 ## フィールド
 
-|名前                   |型               |初期値                  |説明|
-|----------------------|-----------------|-----------------------|-|
-|_reloaders            |Array            |[]                     |(Static) |
-|_defaultRetryInterval |Array.\<number\> |[500, 1000, 3000]      |(Static) |
+|名前                   |型                |初期値                  |説明|
+|----------------------|------------------|-----------------------|-|
+|_reloaders            |Array.\<function\>|[]                     |(Static) |
+|_defaultRetryInterval |Array.\<number\>  |[500, 1000, 3000]      |(Static) デフォルトの再読み込み間隔 ※1|
+
+※1
+- 1回目の再読み込み: 0.5秒待つ
+- 2回目の再読み込み: 1秒待つ
+- 3回目の再読み込み: 3秒待つ
+- 4回目の再読み込み: エラー (resignMethod を呼び出す)
 
 ## メソッド
 
 |名前|説明|
 |-|-|
-|[createLoader](#createLoader)||
+|[createLoader](#createLoader)|リソースの再読み込み用メソッドを作成する|
 |[exists](#exists)||
 |[retry](#retry)||
 
@@ -41,12 +47,16 @@
 
 定義: createLoader(url, retryMethod, resignMethod, retryInterval)
 
+リソースの再読み込み用メソッドを作成する
+
+- onerror 等に戻り値をセットすることで再読み込みを実行する
+
 |引数|型|デフォルト値|説明|
 |-|-|-|-|
 |url|string||リソースのURL|
 |retryMethod|function||再読み込みメソッド|
 |resignMethod|function|undefined|(オプション) 読み込みエラー時に実行されるメソッド|
-|retryInterval|Array.\<number\>|_defaultRetryInterval|(オプション) 再実行の回数と間隔 (ミリ秒)|
+|retryInterval|Array.\<number\>|[_defaultRetryInterval](#フィールド)|(オプション) 再実行の回数と間隔 (ミリ秒)|
 
 #### 戻り値
 
