@@ -12,17 +12,19 @@
 
 **関連項目**
 - [グローバル変数一覧](GlobalVariables)
+- [System.json](Json-System.json)
 
 
 ## メソッド
 
 |名前|説明|
 |-|-|
-|[isJapanese](#isJapanese)||
-|[isChinese](#isChinese)||
-|[isKorean](#isKorean)||
-|[isCJK](#isCJK)||
-|[isRussian](#isRussian)||
+|[initialize](#initialize)|初期化|
+|[isJapanese](#isJapanese)|ゲームが日本語か確認する|
+|[isChinese](#isChinese)|ゲームが中国語か確認する|
+|[isKorean](#isKorean)|ゲームが韓国語か確認する|
+|[isCJK](#isCJK)|ゲームが日本語、中国語、韓国語のいずれかに当てはまるか確認する|
+|[isRussian](#isRussian)|ゲームがロシア語か確認する|
 |[isSideView](#isSideView)||
 |[isSaveEnabled](#isSaveEnabled)||
 |[disableSave](#disableSave)||
@@ -64,9 +66,26 @@
 
 ***
 
+### initialize
+
+定義: initialize()
+
+初期化。コンストラクタから呼び出される
+
 ### isJapanese
 
 定義: isJapanese()
+
+ゲームが日本語か確認する
+
+- $dataSystem.locale の値を確認する
+
+#### 戻り値
+
+(boolean)
+
+- 日本語: true
+- それ以外: false
 
 ***
 
@@ -74,11 +93,33 @@
 
 定義: isChinese()
 
+ゲームが中国語か確認する
+
+- $dataSystem.locale の値を確認する
+
+#### 戻り値
+
+(boolean)
+
+- 中国語: true
+- それ以外: false
+
 ***
 
 ### isKorean
 
 定義: isKorean()
+
+ゲームが韓国語か確認する
+
+- $dataSystem.locale の値を確認する
+
+#### 戻り値
+
+(boolean)
+
+- 韓国語: true
+- それ以外: false
 
 ***
 
@@ -86,11 +127,33 @@
 
 定義: isCJK()
 
+ゲームが日本語、中国語、韓国語のいずれかに当てはまるか確認する
+
+- $dataSystem.locale の値を確認する
+
+#### 戻り値
+
+(boolean)
+
+- 日本語、中国語、韓国語のいずれか: true
+- それ以外: false
+
 ***
 
 ### isRussian
 
 定義: isRussian()
+
+ゲームがロシア語か確認する
+
+- $dataSystem.locale の値を確認する
+
+#### 戻り値
+
+(boolean)
+
+- ロシア語: true
+- それ以外: false
 
 ***
 
