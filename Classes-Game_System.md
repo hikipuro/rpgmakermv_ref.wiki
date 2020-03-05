@@ -25,7 +25,7 @@
 |[isKorean](#isKorean)|ゲームが韓国語か確認する|
 |[isCJK](#isCJK)|ゲームが日本語、中国語、韓国語のいずれかに当てはまるか確認する|
 |[isRussian](#isRussian)|ゲームがロシア語か確認する|
-|[isSideView](#isSideView)||
+|[isSideView](#isSideView)|サイドビュー戦闘を使用するか確認する|
 |[isSaveEnabled](#isSaveEnabled)||
 |[disableSave](#disableSave)||
 |[enableSave](#enableSave)||
@@ -71,6 +71,8 @@
 定義: initialize()
 
 初期化。コンストラクタから呼び出される
+
+***
 
 ### isJapanese
 
@@ -160,6 +162,15 @@
 ### isSideView
 
 定義: isSideView()
+
+サイドビュー戦闘を使用するか確認する
+
+#### 戻り値
+
+(boolean)
+
+- サイドビュー: true
+- それ以外: false
 
 ***
 
